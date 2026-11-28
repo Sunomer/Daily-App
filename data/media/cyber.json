@@ -1,5 +1,77 @@
 [
  {
+  "id": "dcfad7be2c",
+  "title": "Cyberattack on U.S. Air Force",
+  "source": "KTVN",
+  "date": "5 hours ago",
+  "first": "2026-11-28T13:21+01:00",
+  "link": "https://www.2news.com/news/national/cyberattack-on-u-s-air-force/video_4ef0e007-531f-5c3a-ab39-b0986413c283.html",
+  "snippet": "The attack has potentially jeopardized sensitive information."
+ },
+ {
+  "id": "105d4be88a",
+  "title": "AFP Confirms Cyberattack on News Platform Used by Media Clients Worldwide",
+  "source": "Howl.Link",
+  "date": "10 hours ago",
+  "first": "2026-11-28T13:21+01:00",
+  "link": "https://t.co/Jwy3WJmkIz",
+  "snippet": "Agence France-Presse took AFP Forum offline after an overnight intrusion. The attackers are unknown and no data theft is confirmed."
+ },
+ {
+  "id": "732fc2f930",
+  "title": "1Password data breach included some customer info, internal source code",
+  "source": "CSO Online",
+  "date": "9 hours ago",
+  "first": "2026-11-28T13:21+01:00",
+  "link": "https://www.csoonline.com/article/4254142/1password-data-breach-included-some-customer-info-internal-source-code.html",
+  "snippet": "1Password is reassuring customers that their password vaults are safe after the theft of both account records for a subset of its users and source code from..."
+ },
+ {
+  "id": "f6cb0041e3",
+  "title": "Cybersecurity's Customer Risk Extends Beyond the Data Breach",
+  "source": "CX Today",
+  "date": "18 minutes ago",
+  "first": "2026-11-28T13:21+01:00",
+  "link": "https://cxtoday.com/cybersecuritys-customer-risk-extends-beyond-the-data-breach",
+  "snippet": "Why CX leaders should care: SAP, 1Password and DWP show cyber incidents can spread beyond the breach, hitting services, supply chains and trust."
+ },
+ {
+  "id": "d11cfa68b6",
+  "title": "RansomwareRadar — Real-Time Ransomware Tracker & Threat Intelligence",
+  "source": "SOCRadar",
+  "date": "9 hours ago",
+  "first": "2026-11-28T13:21+01:00",
+  "link": "https://socradar.io/free-tools/ransomware-intelligence",
+  "snippet": "Live ransomware attack intelligence dashboard. Total victims, active ransomware groups, countries affected, and recent attack feed."
+ },
+ {
+  "id": "a804527abf",
+  "title": "Was AFP hacked? What the AFP Forum cyberattack means and what the news agency has said",
+  "source": "Nacionale",
+  "date": "8 hours ago",
+  "first": "2026-11-28T13:21+01:00",
+  "link": "https://www.nacionale.com/en/articles/was-afp-hacked-afp-forum-cyberattack-what-it-means-news-agency",
+  "snippet": "AFP says a cyberattack hit AFP Forum, its client platform, early on November 26. What it affects, what AFP has said, and its 2024 breach."
+ },
+ {
+  "id": "a442c95c89",
+  "title": "Booba Ransomware Attack on Water Plant Reveals Monitoring Blind Spot",
+  "source": "Security Affairs",
+  "date": "1 hour ago",
+  "first": "2026-11-28T13:21+01:00",
+  "link": "https://securityaffairs.com/204166/cyber-crime/booba-ransomware-attack-on-water-plant-reveals-monitoring-blind-spot.html",
+  "snippet": "Booba ransomware spread from a US water plant to local government systems, exposing a critical security gap between two networks."
+ },
+ {
+  "id": "b14aaff9c8",
+  "title": "Hong Kong construction sector cyberattack affects 85% of registered workers",
+  "source": "South China Morning Post",
+  "date": "2 hours ago",
+  "first": "2026-11-28T13:21+01:00",
+  "link": "https://amp.scmp.com/news/hong-kong/society/article/3376132/hong-kong-construction-sector-hit-cyberattack-affecting-85-registered-workers",
+  "snippet": "Preliminary investigation shows personal data of about 500000 workers may be exposed after Construction Industry Council app breach."
+ },
+ {
   "id": "7cdcb3469b",
   "title": "US air force’s computer system hit by cyberattack",
   "source": "The Times",
@@ -421,86 +493,5 @@
   "first": "2026-11-25T14:29+01:00",
   "link": "https://www.hungarianconservative.com/articles/current/cyberattack-targets-us-intelligence-agencies-open-source-system/",
   "snippet": "The CIA and at least two other US intelligence agencies have suffered a cyber intrusion that exposed some unclassified information, according to US..."
- },
- {
-  "id": "d6912c8914",
-  "title": "An unclassified CIA system was breached in a cyberattack, AP source says",
-  "source": "AP News",
-  "date": "3 hours ago",
-  "first": "2026-11-25T01:06+01:00",
-  "link": "https://apnews.com/article/cia-cyberattack-unclassified-system-bfa6d3b02e3b0e2779dfb613c900bd77",
-  "snippet": "An unclassified CIA system was breached in a cyberattack, according to a person familiar with the incident who spoke to The Associated Press on condition of..."
- },
- {
-  "id": "2f99e3ac26",
-  "title": "Colorado says cyberattack took down myColorado app, warns 150,000 had data stolen",
-  "source": "The Record from Recorded Future News",
-  "date": "3 hours ago",
-  "first": "2026-11-25T01:06+01:00",
-  "link": "https://therecord.media/mycolorado-app-down-data-breach",
-  "snippet": "Cybercriminals likely stole data from 150000 users of myColorado, which residents typically use for digital identification, document storage and accessing..."
- },
- {
-  "id": "7264939423",
-  "title": "Teachers On Reserve Data Breach Reported; Attorneys Investigate",
-  "source": "ClassAction.org",
-  "date": "2 hours ago",
-  "first": "2026-11-25T01:06+01:00",
-  "link": "https://www.classaction.org/data-breach-lawsuits/teachers-on-reserve-november-2026",
-  "snippet": "Were you impacted by the Teachers On Reserve data breach? Learn more about the incident and why attorneys are looking into a class action."
- },
- {
-  "id": "b8e3b657df",
-  "title": "An unclassified CIA system was breached in a cyberattack, reports say",
-  "source": "WPBF",
-  "date": "3 hours ago",
-  "first": "2026-11-25T01:06+01:00",
-  "link": "https://www.wpbf.com/article/unclassified-cia-system-breached-cyberattack/74523336",
-  "snippet": "An unclassified CIA system handling open source intelligence was breached in a cyberattack, according to reports and U.S. officials."
- },
- {
-  "id": "d2d857f872",
-  "title": "Report: CIA System Was Breached in Cyberattack",
-  "source": "Newser",
-  "date": "2 hours ago",
-  "first": "2026-11-25T01:06+01:00",
-  "link": "https://www.newser.com/story/400581/report-cia-system-was-breached-in-cyberattack.html",
-  "snippet": "An unclassified CIA system was breached in a cyberattack, according to a person familiar with the incident who spoke to the AP . The breach did not involve..."
- },
- {
-  "id": "5c8608cad5",
-  "title": "Cyberattack compromises unclassified CIA system / Daily Sabah",
-  "source": "Daily Sabah",
-  "date": "3 hours ago",
-  "first": "2026-11-25T01:06+01:00",
-  "link": "https://www.dailysabah.com/world/americas/cyberattack-compromises-unclassified-cia-system",
-  "snippet": "A cyberattack has compromised an unclassified system belonging to the U.S. Central Intelligence Agency (CIA), a person familiar with the breach told The..."
- },
- {
-  "id": "952321fffe",
-  "title": "Is the Counter Ransomware Initiative Keeping Up With Ransomware?",
-  "source": "Lawfare",
-  "date": "8 hours ago",
-  "first": "2026-11-25T01:06+01:00",
-  "link": "https://www.lawfaremedia.org/article/is-the-counter-ransomware-initiative-keeping-up-with-ransomware",
-  "snippet": "The Counter Ransomware Initiative met quietly in Singapore last month, raising questions about whether it has the momentum to meet an evolving threat."
- },
- {
-  "id": "a804231123",
-  "title": "CIA system breached in latest cyberattack targeting US intelligence agencies, report says",
-  "source": "The Independent",
-  "date": "3 hours ago",
-  "first": "2026-11-25T01:06+01:00",
-  "link": "https://www.independent.co.uk/news/world/americas/cia-cyber-attack-dni-breach-fbi-b3090993.html",
-  "snippet": "The CIA was breached in the latest cyberattack targeting the United States' intelligence agencies, according to multiple reports. An unclassified CIA system..."
- },
- {
-  "id": "da2b76bfda",
-  "title": "An unclassified CIA system was breached in a cyberattack, reports say",
-  "source": "WISN",
-  "date": "3 hours ago",
-  "first": "2026-11-25T01:06+01:00",
-  "link": "https://www.wisn.com/article/unclassified-cia-system-breached-cyberattack/74523336",
-  "snippet": "An unclassified CIA system handling open source intelligence was breached in a cyberattack, according to reports and U.S. officials."
  }
 ]
