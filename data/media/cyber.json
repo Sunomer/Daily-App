@@ -1,5 +1,68 @@
 [
  {
+  "id": "d95039d49d",
+  "title": "Cyberattack on SAT administrator College Board exposed user data, organization says",
+  "source": "Reuters",
+  "date": "14 hours ago",
+  "first": "2026-11-29T13:35+01:00",
+  "link": "https://www.reuters.com/world/us/cyberattack-sat-administrator-college-board-exposed-user-data-organization-says-2026-11-28/",
+  "snippet": "The College Board, which administers the SAT college admissions exam, said hackers accessed systems used to create new accounts and submit financial ​aid..."
+ },
+ {
+  "id": "5392bba7d3",
+  "title": "College Board hacked as cyberattack exposes user data, disrupts financial aid service",
+  "source": "Fox News",
+  "date": "10 hours ago",
+  "first": "2026-11-29T13:35+01:00",
+  "link": "https://www.foxnews.com/us/college-board-hacked-cyberattack-exposes-user-data-disrupts-financial-aid-service",
+  "snippet": "The College Board said hackers breached its systems, exposing some users' personal information and disrupting its CSS Profile financial aid application..."
+ },
+ {
+  "id": "ce5144eace",
+  "title": "UK's biggest-spending government department confirms it was hit by a cyberattack",
+  "source": "Tech Xplore",
+  "date": "1 hour ago",
+  "first": "2026-11-29T13:35+01:00",
+  "link": "https://techxplore.com/news/2026-11-uk-biggest-department-cyberattack.html",
+  "snippet": "Britain's biggest-spending government department confirmed Saturday that the cyber incident that prompted it to take its systems offline over the past..."
+ },
+ {
+  "id": "6805988a76",
+  "title": "College Board cyberattack exposes user data, disrupts financial aid service",
+  "source": "FOX 5 New York",
+  "date": "9 hours ago",
+  "first": "2026-11-29T13:35+01:00",
+  "link": "https://www.fox5ny.com/news/college-board-cyberattack-exposes-user-data-disrupts-financial-aid-service",
+  "snippet": "The nonprofit that administers the SAT college admissions exam, Advanced Placement exams and a widely used financial aid application service students rely..."
+ },
+ {
+  "id": "4aa32ac6cf",
+  "title": "UK’s biggest-spending government department confirms it was hit by a cyberattack",
+  "source": "WYMT",
+  "date": "12 hours ago",
+  "first": "2026-11-29T13:35+01:00",
+  "link": "https://www.wymt.com/2026/11/29/uks-biggest-spending-government-department-confirms-it-was-hit-by-cyberattack/",
+  "snippet": "Britain's biggest-spending government department confirmed on Saturday that the cyber incident that prompted it to take its systems offline over the past..."
+ },
+ {
+  "id": "9562f51962",
+  "title": "City to conduct forensic audit to determine financial loss due to cyberattack",
+  "source": "Vicksburg Daily News",
+  "date": "5 hours ago",
+  "first": "2026-11-29T13:35+01:00",
+  "link": "https://vicksburgnews.com/city-to-conduct-forensic-audit-to-determine-financial-loss-due-to-cyberattack/",
+  "snippet": "financial loss: Vicksburg is conducting a forensic audit to assess the financial loss from a recent cyberattack. Learn more here."
+ },
+ {
+  "id": "acb1207214",
+  "title": "Biggest cyberattack in Flanders yet: Data could be used for fraud years later",
+  "source": "The Brussels Times",
+  "date": "6 hours ago",
+  "first": "2026-11-29T13:35+01:00",
+  "link": "https://www.brusselstimes.com/2427155/biggest-cyberattack-in-flanders-yet-data-could-be-used-for-fraud-years-later",
+  "snippet": "Up to 1.2 million Flemish residents may be affected. Cybersecurity expert Eddy Willems explains the fraud risk, the role of AI and what went wrong."
+ },
+ {
   "id": "495ebf060c",
   "title": "Cyberattack hits U.K. work and pensions department, some systems still offline",
   "source": "CBS News",
@@ -439,59 +502,5 @@
   "first": "2026-11-26T14:08+01:00",
   "link": "https://www.itpro.com/cyber-resilience/ransomware/ransomware-recovery-exec-accused-of-defrauding-victims",
   "snippet": "A security company lied about being able to decrypt ransomware, according to US lawmakers, and instead just paid the ransom. The US Department of Justice..."
- },
- {
-  "id": "d21d3f727d",
-  "title": "The US Government Is Under AI Cyberattack",
-  "source": "Forbes",
-  "date": "6 hours ago",
-  "first": "2026-11-26T00:47+01:00",
-  "link": "https://www.forbes.com/sites/the-wiretap/2026/11/25/us-government-under-ai-cyberattack/",
-  "snippet": "Hackers are using an AI tool called Artex to target a variety of U.S. governments, in what are believed to be largely automated cyberattacks."
- },
- {
-  "id": "5075297e1d",
-  "title": "Major outages affect US since Vanderbilt cyberattack began",
-  "source": "The Vanderbilt Hustler",
-  "date": "2 hours ago",
-  "first": "2026-11-26T00:47+01:00",
-  "link": "https://vanderbilthustler.com/2026/11/25/major-outages-affect-us-since-vanderbilt-cyberattack-began/",
-  "snippet": "The country has seen a slew of major tech outages in the past week. While the outages are unrelated to the ongoing cyberattack against Vanderbilt,..."
- },
- {
-  "id": "c7c1cebe22",
-  "title": "DOJ accuses former cyber executive of defrauding ransomware victims by secretly paying hackers",
-  "source": "TechCrunch",
-  "date": "6 hours ago",
-  "first": "2026-11-26T00:47+01:00",
-  "link": "https://techcrunch.com/2026/11/25/doj-accuses-former-cyber-executive-of-defrauding-ransomware-victims-by-secretly-paying-hackers/",
-  "snippet": "U.S. prosecutors accused the former executive of defrauding victims of ransomware by paying the hackers, charging victims more, and pocketing the..."
- },
- {
-  "id": "dd3fc7f32e",
-  "title": "Jacksonville University Data Breach? Attorneys Investigate Reports",
-  "source": "ClassAction.org",
-  "date": "7 hours ago",
-  "first": "2026-11-26T00:47+01:00",
-  "link": "https://www.classaction.org/data-breach-lawsuits/jacksonville-university-november-2026",
-  "snippet": "Suspect your information could have been exposed in the alleged Jacksonville University data breach? Read more about the possible attack and what you can..."
- },
- {
-  "id": "4fcf01c313",
-  "title": "Florida ransomware recovery CEO indicted for allegedly paying hacker ransoms",
-  "source": "The Record from Recorded Future News",
-  "date": "6 hours ago",
-  "first": "2026-11-26T00:47+01:00",
-  "link": "https://therecord.media/ransomware-doj-indictment-recovery",
-  "snippet": "The CEO of a ransomware recovery firm was indicted by a federal grand jury over allegations he lied about his services and paid out ransoms to..."
- },
- {
-  "id": "af36670016",
-  "title": "Unclassified CIA system breached in cyberattack",
-  "source": "The Hill",
-  "date": "10 hours ago",
-  "first": "2026-11-26T00:47+01:00",
-  "link": "https://thehill.com/policy/national-security/6242068-cia-cyberattack-breach-report/",
-  "snippet": "Following FAA and tech outages, a report reveals a CIA system breach targeting publicly accessible data."
  }
 ]
