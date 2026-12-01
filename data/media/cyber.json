@@ -358,59 +358,5 @@
   "first": "2026-11-28T13:21+01:00",
   "link": "https://amp.scmp.com/news/hong-kong/society/article/3376132/hong-kong-construction-sector-hit-cyberattack-affecting-85-registered-workers",
   "snippet": "Preliminary investigation shows personal data of about 500000 workers may be exposed after Construction Industry Council app breach."
- },
- {
-  "id": "7cdcb3469b",
-  "title": "US air force’s computer system hit by cyberattack",
-  "source": "The Times",
-  "date": "8 hours ago",
-  "first": "2026-11-28T00:44+01:00",
-  "link": "https://www.thetimes.com/us/american-politics/article/us-air-force-cloud-one-breach-hacked-grf0pkdk6",
-  "snippet": "The breaching of the Cloud One platform will raise fears that hackers can breach even the Pentagon's most secure defences using AI."
- },
- {
-  "id": "5224a7e391",
-  "title": "Air Force's cloud computing platform hacked in latest cyberattack on federal assets",
-  "source": "WRAL",
-  "date": "5 hours ago",
-  "first": "2026-11-28T00:44+01:00",
-  "link": "https://www.wral.com/news/ap/air-force-cloud-computing-platform-hacked-latest-cyberattack-federal-assets-november-2026/",
-  "snippet": "The Air Force's cloud computing platform has been hacked in a breach that could have exposed sensitive military information. NBC News reported that a U.S...."
- },
- {
-  "id": "bd85d55b17",
-  "title": "Ransomware Attacks Spike 23% in October with Recovery Taking Weeks",
-  "source": "The HIPAA Journal",
-  "date": "6 hours ago",
-  "first": "2026-11-28T00:44+01:00",
-  "link": "https://www.hipaajournal.com/ransomware-attacks-spike-23-recovery-taking-weeks/",
-  "snippet": "A recent analysis of ransomware attacks has revealed that while the digital forensic investigation is often completed within 48 hours of an attack,..."
- },
- {
-  "id": "b8e91a880e",
-  "title": "Cyber Attack News: SAP Source Code Leak, UK Pension Administration Breach and Booba Ransomware Attack on Water Treatment Facility",
-  "source": "Cybersecurity Insiders",
-  "date": "8 hours ago",
-  "first": "2026-11-28T00:44+01:00",
-  "link": "https://www.cybersecurity-insiders.com/cyber-attack-news-sap-source-code-leak-uk-pension-administration-breach-and-booba-ransomware-attack-on-water-treatment-facility/",
-  "snippet": "Recent reports highlight three significant incidents involving German software giant SAP, Britain's pension administration systems, and a ransomware attack…"
- },
- {
-  "id": "8efbf07e2f",
-  "title": "Hackers Breach U.S. Air Force Cloud in Latest High-Profile Cyberattack",
-  "source": "The Information",
-  "date": "6 hours ago",
-  "first": "2026-11-28T00:44+01:00",
-  "link": "https://www.theinformation.com/briefings/hackers-breach-u-s-air-force-cloud-latest-high-profile-cyberattack",
-  "snippet": "The U.S. Air Force in recent weeks discovered that cyberattackers breached Cloud One, an internal cloud computing platform it uses to run applications that..."
- },
- {
-  "id": "724ddf06e3",
-  "title": "myColorado app cyberattack affects 100,000 users; Hundreds without power on Thanksgiving",
-  "source": "KGNU",
-  "date": "7 hours ago",
-  "first": "2026-11-28T00:44+01:00",
-  "link": "https://kgnu.org/mycolorado-app-cyberattack-affects-100000-users-hundreds-without-power-on-thanksgiving/",
-  "snippet": "State IT staff are working to notify everyone whose data was affected by a cyberattack on the myColorado app last week. Currently, the state estimates that..."
  }
 ]

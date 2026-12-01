@@ -1,9 +1,9 @@
 # Kandydaci – Cyberataki
 
-Ostatni przebieg: 2026-11-30 15:27 (Europe/Warsaw), słot: poludnie
-SerpAPI (Google News, 24 h): 1 wyszukiwań w tym przebiegu, 10 nowych pozycji, błędy: brak
-Zużycie SerpAPI w tym miesiącu: 135 z 250
-Pozycji w pliku (ostatnie 72 h): 46
+Ostatni przebieg: 2026-12-01 07:07 (Europe/Warsaw), słot: rano
+SerpAPI (Google News, 24 h): 1 wyszukiwań w tym przebiegu, 0 nowych pozycji, błędy: HTTP 503 – We couldn't get valid results for this search. Please try again later.
+Zużycie SerpAPI w tym miesiącu: 3 z 250
+Pozycji w pliku (ostatnie 72 h): 40
 
 Format: id | tytuł | źródło | data w Google | pierwszy raz (Europe/Warsaw) | link | fragment
 
@@ -47,9 +47,3 @@ d11cfa68b6 | RansomwareRadar — Real-Time Ransomware Tracker & Threat Intellige
 a804527abf | Was AFP hacked? What the AFP Forum cyberattack means and what the news agency has said | Nacionale | 8 hours ago | 2026-11-28T13:21+01:00 | https://www.nacionale.com/en/articles/was-afp-hacked-afp-forum-cyberattack-what-it-means-news-agency | AFP says a cyberattack hit AFP Forum, its client platform, early on November 26. What it affects, what AFP has said, and its 2024 breach.
 a442c95c89 | Booba Ransomware Attack on Water Plant Reveals Monitoring Blind Spot | Security Affairs | 1 hour ago | 2026-11-28T13:21+01:00 | https://securityaffairs.com/204166/cyber-crime/booba-ransomware-attack-on-water-plant-reveals-monitoring-blind-spot.html | Booba ransomware spread from a US water plant to local government systems, exposing a critical security gap between two networks.
 b14aaff9c8 | Hong Kong construction sector cyberattack affects 85% of registered workers | South China Morning Post | 2 hours ago | 2026-11-28T13:21+01:00 | https://amp.scmp.com/news/hong-kong/society/article/3376132/hong-kong-construction-sector-hit-cyberattack-affecting-85-registered-workers | Preliminary investigation shows personal data of about 500000 workers may be exposed after Construction Industry Council app breach.
-7cdcb3469b | US air force’s computer system hit by cyberattack | The Times | 8 hours ago | 2026-11-28T00:44+01:00 | https://www.thetimes.com/us/american-politics/article/us-air-force-cloud-one-breach-hacked-grf0pkdk6 | The breaching of the Cloud One platform will raise fears that hackers can breach even the Pentagon's most secure defences using AI.
-5224a7e391 | Air Force's cloud computing platform hacked in latest cyberattack on federal assets | WRAL | 5 hours ago | 2026-11-28T00:44+01:00 | https://www.wral.com/news/ap/air-force-cloud-computing-platform-hacked-latest-cyberattack-federal-assets-november-2026/ | The Air Force's cloud computing platform has been hacked in a breach that could have exposed sensitive military information. NBC News reported that a U.S....
-bd85d55b17 | Ransomware Attacks Spike 23% in October with Recovery Taking Weeks | The HIPAA Journal | 6 hours ago | 2026-11-28T00:44+01:00 | https://www.hipaajournal.com/ransomware-attacks-spike-23-recovery-taking-weeks/ | A recent analysis of ransomware attacks has revealed that while the digital forensic investigation is often completed within 48 hours of an attack,...
-b8e91a880e | Cyber Attack News: SAP Source Code Leak, UK Pension Administration Breach and Booba Ransomware Attack on Water Treatment Facility | Cybersecurity Insiders | 8 hours ago | 2026-11-28T00:44+01:00 | https://www.cybersecurity-insiders.com/cyber-attack-news-sap-source-code-leak-uk-pension-administration-breach-and-booba-ransomware-attack-on-water-treatment-facility/ | Recent reports highlight three significant incidents involving German software giant SAP, Britain's pension administration systems, and a ransomware attack…
-8efbf07e2f | Hackers Breach U.S. Air Force Cloud in Latest High-Profile Cyberattack | The Information | 6 hours ago | 2026-11-28T00:44+01:00 | https://www.theinformation.com/briefings/hackers-breach-u-s-air-force-cloud-latest-high-profile-cyberattack | The U.S. Air Force in recent weeks discovered that cyberattackers breached Cloud One, an internal cloud computing platform it uses to run applications that...
-724ddf06e3 | myColorado app cyberattack affects 100,000 users; Hundreds without power on Thanksgiving | KGNU | 7 hours ago | 2026-11-28T00:44+01:00 | https://kgnu.org/mycolorado-app-cyberattack-affects-100000-users-hundreds-without-power-on-thanksgiving/ | State IT staff are working to notify everyone whose data was affected by a cyberattack on the myColorado app last week. Currently, the state estimates that...
