@@ -1,5 +1,185 @@
 [
  {
+  "id": "3b0e828cec",
+  "title": "Trump Family’s Ties to Nvidia Draw Questions and Criticism",
+  "source": "The New York Times",
+  "date": "6 minutes ago",
+  "first": "2026-12-02T08:16+01:00",
+  "link": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html",
+  "snippet": "The Trump family is invested in data center and artificial intelligence firms that have partnerships with Nvidia, creating new concerns about conflicts of..."
+ },
+ {
+  "id": "7ebe8a9d12",
+  "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
+  "source": "CNBC",
+  "date": "5 hours ago",
+  "first": "2026-12-02T08:16+01:00",
+  "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+  "snippet": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony."
+ },
+ {
+  "id": "20e238831e",
+  "title": "Nvidia CEO Says He Doesn’t Think He Gave Alice Huang Sensitive Information",
+  "source": "WSJ",
+  "date": "5 hours ago",
+  "first": "2026-12-02T08:16+01:00",
+  "link": "https://www.wsj.com/politics/national-security/jensen-huang-says-he-didnt-give-sensitive-nvidia-information-to-alice-huang-5da20168",
+  "snippet": "Jensen Huang appeared on Capitol Hill to address allegations the company knew about chip smuggling into China."
+ },
+ {
+  "id": "e3e6998cf2",
+  "title": "\"Willful blindness\": GOP chair rips Nvidia CEO Jensen Huang after 12-hour House grilling",
+  "source": "Axios",
+  "date": "4 hours ago",
+  "first": "2026-12-02T08:16+01:00",
+  "link": "https://www.axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling",
+  "snippet": "The embattled executive \"recanted\" China chip smuggling stance, top House Republican says."
+ },
+ {
+  "id": "ff9bfd5be0",
+  "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+  "source": "NVIDIA Developer",
+  "date": "11 hours ago",
+  "first": "2026-12-02T08:16+01:00",
+  "link": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+  "snippet": "Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet."
+ },
+ {
+  "id": "0f23ec2a40",
+  "title": "Nvidia's \"bulldog\" lawyer ran $10 million lobbying push for chip sales to China, overruling national security concerns",
+  "source": "CBS News",
+  "date": "6 hours ago",
+  "first": "2026-12-02T08:16+01:00",
+  "link": "https://www.cbsnews.com/news/nvidia-tim-teter-china-chip-sales-lobbying/",
+  "snippet": "Nvidia general counsel Tim Teter has led an aggressive lobbying effort to sell more chips to China. Sources said he spoke multiple times a day with..."
+ },
+ {
+  "id": "d99457877c",
+  "title": "Huang Says Nvidia Chips Were Diverted to China, Reversing Denials",
+  "source": "Bloomberg.com",
+  "date": "3 hours ago",
+  "first": "2026-12-02T08:16+01:00",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china",
+  "snippet": "Nvidia Corp. Chief Executive Officer Jensen Huang said under oath that his company's highly prized AI chips were diverted into China, reversing years of..."
+ },
+ {
+  "id": "5f5ed1dba8",
+  "title": "Nvidia wants to shake up its board. Replacing Jensen Huang's inner circle won't be easy.",
+  "source": "Yahoo Finance",
+  "date": "8 hours ago",
+  "first": "2026-12-02T08:16+01:00",
+  "link": "https://finance.yahoo.com/markets/article/nvidia-wants-to-shake-up-its-board-replacing-jensen-huangs-inner-circle-wont-be-easy-230000375.html",
+  "snippet": "Resetting a public company board is like aging a bourbon — it takes time to get it right. Keep this in mind amid new reports that Nvidia (NVDA) is looking..."
+ },
+ {
+  "id": "d2119bd370",
+  "title": "Jensen Huang was ‘naive’ and ‘blind’ to risks as he pursued affair, lawmakers say",
+  "source": "The Washington Post",
+  "date": "14 minutes ago",
+  "first": "2026-12-02T08:16+01:00",
+  "link": "https://www.washingtonpost.com/technology/2026/12/01/nvidia-signals-new-stance-washington-ahead-huangs-testimony/",
+  "snippet": "In a marathon interview that ended late Tuesday, Nvidia's CEO said he couldn't recall key details but acknowledged his firm's role in America's national..."
+ },
+ {
+  "id": "3c1f3807ad",
+  "title": "Read Nvidia CEO Jensen Huang's full prepared statement for closed-door session with lawmakers",
+  "source": "PBS",
+  "date": "13 hours ago",
+  "first": "2026-12-02T08:16+01:00",
+  "link": "https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers",
+  "snippet": "Nvidia CEO Jensen Huang insisted during closed-door testimony Tuesday that he did not think Alice Huang was “a Chinese intelligence asset or a spy” during..."
+ },
+ {
+  "id": "2726ba6ee4",
+  "title": "Did Rockstar Downgrade GTA 6's Visuals? We Put the Game to the Test",
+  "source": "Digital Foundry",
+  "date": "16 hours ago",
+  "first": "2026-12-02T08:16+01:00",
+  "link": "https://www.digitalfoundry.net/news/2026/12/did-rockstar-downgrade-gta-6s-visuals-we-put-the-game-to-the-test",
+  "snippet": "Mythbuster. - <video url=\" first topic of this week's Q+A show covered the widespread concern over reported downgrades to the graphics of GTA 6 following ."
+ },
+ {
+  "id": "7cd86551fc",
+  "title": "The GTA 6 Album Is No. 1 In America, No Game Soundtrack Had Even Cracked The Billboard Top 20",
+  "source": "Yahoo News Singapore",
+  "date": "57 minutes ago",
+  "first": "2026-12-02T08:16+01:00",
+  "link": "https://sg.news.yahoo.com/gta-6-album-no-1-061959935.html",
+  "snippet": "GTA 6: The Album debuted at No. 1 on the Billboard 200 with 165000 units, the first game soundtrack to top the chart. Here are the numbers and the songs..."
+ },
+ {
+  "id": "dd9a12da96",
+  "title": "Built for Leonida: A complete GTA 6 setup at three budgets",
+  "source": "Gadget Flow",
+  "date": "11 hours ago",
+  "first": "2026-12-02T08:16+01:00",
+  "link": "https://thegadgetflow.com/blog/built-for-leonida-a-complete-gta-6-setup-at-three-budgets/",
+  "snippet": "GTA 6 PS5 setup guide: three builds at around $500, $1500 and no limit, covering TV, headset, chair, controller and lighting. Prices checked Nov 2026."
+ },
+ {
+  "id": "f03e37c20f",
+  "title": "I Tracked Down All 60 Birds in GTA 6: A Birder’s Guide to Vi...",
+  "source": "Kottke.org",
+  "date": "10 hours ago",
+  "first": "2026-12-02T08:16+01:00",
+  "link": "https://kottke.org/26/12/0050076-i-tracked-down-all-60-bir",
+  "snippet": "I Tracked Down All 60 Birds in GTA 6: A Birder's Guide to Vice City's Wildlife. “The game makes birding easy: Looking at any bird through the in-game binoc."
+ },
+ {
+  "id": "e27f56cc2d",
+  "title": "GTA 6 Streaming on Steam Deck: Better Than It Has Any Right to Be",
+  "source": "IGN",
+  "date": "13 hours ago",
+  "first": "2026-12-02T08:16+01:00",
+  "link": "https://www.ign.com/articles/gta-6-steam-deck-streaming-impressions",
+  "snippet": "After 20 hours of streaming GTA 6 to a Steam Deck from an Xbox Series S, here is how performance, 60fps streaming, and visuals hold up."
+ },
+ {
+  "id": "536cf7cd01",
+  "title": "Pinche Pindayho: The Most Relatable Latino Moments In GTA 6",
+  "source": "But Why Tho?",
+  "date": "7 hours ago",
+  "first": "2026-12-02T08:16+01:00",
+  "link": "https://butwhytho.net/2026/12/the-most-latino-moments-in-gta-6/",
+  "snippet": "GTA 6 is the most relatable Latino game that a AAA publisher has put out, and it's not just because Lucia Caminos is a protagonist."
+ },
+ {
+  "id": "7e66dd15fa",
+  "title": "GTA 6 fan died before playing the game. His family has one request for Rockstar",
+  "source": "Cleveland.com",
+  "date": "11 hours ago",
+  "first": "2026-12-02T08:16+01:00",
+  "link": "https://www.cleveland.com/news/2026/12/gta-6-fan-died-before-playing-the-game-his-family-has-one-request-for-rockstar.html",
+  "snippet": "A GTA 6 fan died before getting to play the long-awaited game. Now his family is asking Rockstar Games to add his special headstone as a tribute."
+ },
+ {
+  "id": "daca8e2dac",
+  "title": "GTA 6 Online may feature RVs and police raids on players.",
+  "source": "GameGPU",
+  "date": "1 hour ago",
+  "first": "2026-12-02T08:16+01:00",
+  "link": "https://en.gamegpu.com/news/igry/v-gta-6-online-mogut-dobavit-zhilye-avtodoma-i-politsejskie-oblavy-na-igrokov",
+  "snippet": "A new leak from an early build of GTA 6 Online has revealed details about legitimate professions, RVs, pets, police property raids, a level cap of 250,..."
+ },
+ {
+  "id": "1bf4438454",
+  "title": "Carjacking Suspect Identifies Himself as GTA 6 Protagonist When Caught Red-Handed",
+  "source": "Comic Book Resources",
+  "date": "2 hours ago",
+  "first": "2026-12-02T08:16+01:00",
+  "link": "https://www.cbr.com/gta-6-virginia-crime-spree/",
+  "snippet": "A man charged with multiple felonies after an alleged crime spree is identifying himself as GTA 6 protagonist Jason Duval."
+ },
+ {
+  "id": "0416528d6a",
+  "title": "I Beat GTA 6 and Still Missed Its Best Secrets. Here's How to See Everything",
+  "source": "PCMag Middle East",
+  "date": "3 hours ago",
+  "first": "2026-12-02T08:16+01:00",
+  "link": "https://me.pcmag.com/en/games/38743/i-beat-gta-6-and-still-missed-its-best-secrets-heres-how-to-see-everything",
+  "snippet": "Rolling credits on GTA 6, after more than 100 hours of playtime, convinced me I knew Leonida inside and out, but IGN's interactive map reveals just how..."
+ },
+ {
   "id": "da2fed584b",
   "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
   "source": "CNBC",
