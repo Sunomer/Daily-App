@@ -1,5 +1,95 @@
 [
  {
+  "id": "3e4488a3a9",
+  "title": "Britain to ban ransom payments, tighten cyberattack reporting rules",
+  "source": "Reuters",
+  "date": "27 minutes ago",
+  "first": "2026-12-03T13:02+01:00",
+  "link": "https://www.reuters.com/legal/government/britain-ban-ransom-payments-tighten-cyberattack-reporting-rules-2026-12-03/",
+  "snippet": "Britain on Thursday said it would ban hospitals, councils, schools and critical national infrastructure operators from paying ransoms to hackers in a bid..."
+ },
+ {
+  "id": "a547c05261",
+  "title": "Cook County cyberattack news: Attorneys scramble as cybersecurity incident forces paper-only Cook County court operations",
+  "source": "ABC7 Chicago",
+  "date": "3 hours ago",
+  "first": "2026-12-03T13:02+01:00",
+  "link": "https://abc7chicago.com/post/attorneys-scramble-cybersecurity-incidents-forces-cook-county-courts-use-paper-filing/20103116/",
+  "snippet": "The Circuit Court of Cook County system operates on software provided by Tyler Technologies, which faced scrutiny over a property tax refund freeze."
+ },
+ {
+  "id": "1264dbf91a",
+  "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
+  "source": "The Record from Recorded Future News",
+  "date": "17 hours ago",
+  "first": "2026-12-03T13:02+01:00",
+  "link": "https://therecord.media/accenture-foxconn-ransomware-cyber",
+  "snippet": "The technology companies Foxconn and Accenture each confirmed separate cybersecurity breaches following claims made by two ransomware gangs about stolen..."
+ },
+ {
+  "id": "1d57e0dd38",
+  "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+  "source": "BleepingComputer",
+  "date": "3 hours ago",
+  "first": "2026-12-03T13:02+01:00",
+  "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+  "snippet": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack."
+ },
+ {
+  "id": "6a66680c59",
+  "title": "Cyberattack blamed for outages of Cook County's online court system, GIS mapping service",
+  "source": "CBS News",
+  "date": "14 hours ago",
+  "first": "2026-12-03T13:02+01:00",
+  "link": "https://www.cbsnews.com/chicago/news/cook-county-court-cyberattack-gis-mapping-service-ransomware/",
+  "snippet": "Cook County officials have confirmed that a cyberattack took down its online court system, which has been out since last week, and that ransomware was..."
+ },
+ {
+  "id": "d9590614b3",
+  "title": "Takedowns alone won’t eliminate ransomware. Here’s why.",
+  "source": "Dark Reading",
+  "date": "5 hours ago",
+  "first": "2026-12-03T13:02+01:00",
+  "link": "https://www.darkreading.com/cybersecurity-operations/takedowns-alone-won-t-eliminate-ransomware-here-s-why-",
+  "snippet": "Sponsored by NordLayer. According to the new NordLayer Intelligence ransomware report, ransomware incidents rose nearly 50% between July and September 2026,..."
+ },
+ {
+  "id": "e5ee7743ec",
+  "title": "U.K. Plans to Penalize Hospitals and Schools Who Pay Ransomware Attackers",
+  "source": "Gizmodo",
+  "date": "2 hours ago",
+  "first": "2026-12-03T13:02+01:00",
+  "link": "https://gizmodo.com/u-k-plans-to-penalize-hospitals-and-schools-who-pay-ransomware-attackers-2000848442",
+  "snippet": "The new rules say publicly-funded organizations like schools, hospitals, train companies, and power plants can be fined or sanctioned for giving in."
+ },
+ {
+  "id": "89fdf5e41d",
+  "title": "Beyond the Headlines: What the Alleged FIFA Data Breach Reveals About Cyber Threat Intelligence",
+  "source": "Cybersecurity Insiders",
+  "date": "2 hours ago",
+  "first": "2026-12-03T13:02+01:00",
+  "link": "https://www.cybersecurity-insiders.com/beyond-the-headlines-what-the-alleged-fifa-data-breach-reveals-about-cyber-threat-intelligence/",
+  "snippet": "On November 20, 2026, the Handsome Boy Hacking Club named FIFA on its leak site. A day later, it offered an archive advertised as a 12.2 GB export of…"
+ },
+ {
+  "id": "f1f4cb5041",
+  "title": "Government to make UK hardest place in the world to conduct ransomware cyber attacks by introducing first-of-its-kind ban",
+  "source": "GOV.UK",
+  "date": "2 hours ago",
+  "first": "2026-12-03T13:02+01:00",
+  "link": "https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban",
+  "snippet": "Schools, councils and hospitals will be banned from paying ransomware demands under plans to be unveiled by Security Minister Dan Jarvis later this month in..."
+ },
+ {
+  "id": "3b7431de91",
+  "title": "Lifestance health data breach impacts 2.1 million patients",
+  "source": "SC Media",
+  "date": "12 hours ago",
+  "first": "2026-12-03T13:02+01:00",
+  "link": "https://www.scworld.com/brief/lifestance-health-data-breach-impacts-2-1-million-patients",
+  "snippet": "Based on information from TechCrunch, a hacking group has claimed responsibility for a significant data breach affecting 2.1 million users of the telehealth..."
+ },
+ {
   "id": "4785ee3ea0",
   "title": "Google says the first autonomous AI cyberattack has happened. Expect a lot more like it.",
   "source": "Mashable",
@@ -178,122 +268,5 @@
   "first": "2026-11-30T15:27+01:00",
   "link": "https://siliconangle.com/2026/11/30/commvault-adds-ransomware-detection-and-ai-agent-access-to-clumio-cloudrecover-for-aws/",
   "snippet": "Data protection provider Commvault Systems Inc. today unveiled new capabilities for Clumio CloudRecover, its fully managed, cloud-native recovery service..."
- },
- {
-  "id": "012b1aba0d",
-  "title": "College Board breach: Cyberattack on Thanksgiving affects student data",
-  "source": "Mashable",
-  "date": "2 hours ago",
-  "first": "2026-11-29T23:16+01:00",
-  "link": "https://mashable.com/tech/college-board-breach-cyberattack-student-data-thanksgiving-2026",
-  "snippet": "College Board, the nonprofit organization that administers tests such as the SAT and offers registration and financial aid tools for students, has suffered..."
- },
- {
-  "id": "b42ecc95f7",
-  "title": "FIFA says cyberattack accessed 'personal and business information'",
-  "source": "Scripps News",
-  "date": "2 hours ago",
-  "first": "2026-11-29T23:16+01:00",
-  "link": "https://www.scrippsnews.com/sports/fifa-says-cyberattack-accessed-personal-and-business-information",
-  "snippet": "FILE - FIFA President Gianni Infantino, center, wearing a Texas belt buckle, adjusts his pants as France Football Federation president, Philippe Diallo,..."
- },
- {
-  "id": "c93ae715bd",
-  "title": "Wake-Up Call: Unreported Ransomware Is Surging",
-  "source": "GovTech",
-  "date": "12 hours ago",
-  "first": "2026-11-29T23:16+01:00",
-  "link": "https://www.govtech.com/blogs/lohrmann-on-cybersecurity/wake-up-call-unreported-ransomware-is-surging",
-  "snippet": "BlackFog released its 2026 third quarter report on ransomware attacks this past week. The trends are required reading for government technology and cyber..."
- },
- {
-  "id": "3f6bcce09e",
-  "title": "Important Notice of Data Breach for ECM/HOME Team Clients",
-  "source": "Nevada County (.gov)",
-  "date": "17 hours ago",
-  "first": "2026-11-29T23:16+01:00",
-  "link": "http://www.nevadacountyca.gov/m/newsflash/Home/Detail/9006",
-  "snippet": "What Happened? On October 16th 2026 Nevada County Behavioral Health discovered that the Release of Information (ROI) form used by its Enhanced Care..."
- },
- {
-  "id": "ca076fde9a",
-  "title": "UK’s biggest-spending government department confirms it was hit by a cyberattack",
-  "source": "South China Morning Post",
-  "date": "1 hour ago",
-  "first": "2026-11-29T23:16+01:00",
-  "link": "https://amp.scmp.com/news/world/europe/article/3376213/uks-biggest-spending-government-department-confirms-it-was-hit-cyberattack",
-  "snippet": "The Department for Work and Pensions, which pays benefits to millions, reported 'an attempt to gain unauthorised access to our systems'"
- },
- {
-  "id": "8de006a55f",
-  "title": "RuneScape data breach exposes millions of player emails and login information",
-  "source": "Beinsure",
-  "date": "51 minutes ago",
-  "first": "2026-11-29T23:16+01:00",
-  "link": "https://beinsure.com/news/runescape-data-breach-exposes-millions/",
-  "snippet": "Jagex confirms a RuneScape cyberattack that exposed millions of email addresses and potentially hashed passwords, forcing service outages and authentication..."
- },
- {
-  "id": "d95039d49d",
-  "title": "Cyberattack on SAT administrator College Board exposed user data, organization says",
-  "source": "Reuters",
-  "date": "14 hours ago",
-  "first": "2026-11-29T13:35+01:00",
-  "link": "https://www.reuters.com/world/us/cyberattack-sat-administrator-college-board-exposed-user-data-organization-says-2026-11-28/",
-  "snippet": "The College Board, which administers the SAT college admissions exam, said hackers accessed systems used to create new accounts and submit financial ​aid..."
- },
- {
-  "id": "5392bba7d3",
-  "title": "College Board hacked as cyberattack exposes user data, disrupts financial aid service",
-  "source": "Fox News",
-  "date": "10 hours ago",
-  "first": "2026-11-29T13:35+01:00",
-  "link": "https://www.foxnews.com/us/college-board-hacked-cyberattack-exposes-user-data-disrupts-financial-aid-service",
-  "snippet": "The College Board said hackers breached its systems, exposing some users' personal information and disrupting its CSS Profile financial aid application..."
- },
- {
-  "id": "ce5144eace",
-  "title": "UK's biggest-spending government department confirms it was hit by a cyberattack",
-  "source": "Tech Xplore",
-  "date": "1 hour ago",
-  "first": "2026-11-29T13:35+01:00",
-  "link": "https://techxplore.com/news/2026-11-uk-biggest-department-cyberattack.html",
-  "snippet": "Britain's biggest-spending government department confirmed Saturday that the cyber incident that prompted it to take its systems offline over the past..."
- },
- {
-  "id": "6805988a76",
-  "title": "College Board cyberattack exposes user data, disrupts financial aid service",
-  "source": "FOX 5 New York",
-  "date": "9 hours ago",
-  "first": "2026-11-29T13:35+01:00",
-  "link": "https://www.fox5ny.com/news/college-board-cyberattack-exposes-user-data-disrupts-financial-aid-service",
-  "snippet": "The nonprofit that administers the SAT college admissions exam, Advanced Placement exams and a widely used financial aid application service students rely..."
- },
- {
-  "id": "4aa32ac6cf",
-  "title": "UK’s biggest-spending government department confirms it was hit by a cyberattack",
-  "source": "WYMT",
-  "date": "12 hours ago",
-  "first": "2026-11-29T13:35+01:00",
-  "link": "https://www.wymt.com/2026/11/29/uks-biggest-spending-government-department-confirms-it-was-hit-by-cyberattack/",
-  "snippet": "Britain's biggest-spending government department confirmed on Saturday that the cyber incident that prompted it to take its systems offline over the past..."
- },
- {
-  "id": "9562f51962",
-  "title": "City to conduct forensic audit to determine financial loss due to cyberattack",
-  "source": "Vicksburg Daily News",
-  "date": "5 hours ago",
-  "first": "2026-11-29T13:35+01:00",
-  "link": "https://vicksburgnews.com/city-to-conduct-forensic-audit-to-determine-financial-loss-due-to-cyberattack/",
-  "snippet": "financial loss: Vicksburg is conducting a forensic audit to assess the financial loss from a recent cyberattack. Learn more here."
- },
- {
-  "id": "acb1207214",
-  "title": "Biggest cyberattack in Flanders yet: Data could be used for fraud years later",
-  "source": "The Brussels Times",
-  "date": "6 hours ago",
-  "first": "2026-11-29T13:35+01:00",
-  "link": "https://www.brusselstimes.com/2427155/biggest-cyberattack-in-flanders-yet-data-could-be-used-for-fraud-years-later",
-  "snippet": "Up to 1.2 million Flemish residents may be affected. Cybersecurity expert Eddy Willems explains the fraud risk, the role of AI and what went wrong."
  }
 ]
