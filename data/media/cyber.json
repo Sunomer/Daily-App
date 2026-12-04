@@ -1,5 +1,95 @@
 [
  {
+  "id": "4a1ae17562",
+  "title": "myColorado digital ID app restored 2 weeks after cyberattack",
+  "source": "The Colorado Sun",
+  "date": "10 hours ago",
+  "first": "2026-12-04T09:46+01:00",
+  "link": "https://coloradosun.com/2026/12/03/mycolorado-digital-id-cyberattack-hack/",
+  "snippet": "The 100000 users whose data was breached are being sent letters in the mail. Details of the attack or future security of data were not shared."
+ },
+ {
+  "id": "0eb56a34d5",
+  "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+  "source": "CNBC",
+  "date": "13 hours ago",
+  "first": "2026-12-04T09:46+01:00",
+  "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+  "snippet": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic's research has added urgency to post-quantum migration."
+ },
+ {
+  "id": "79570cc633",
+  "title": "Cyberattack hits Australian retailer's database holding about 14M customer records",
+  "source": "Anadolu Ajansı",
+  "date": "19 minutes ago",
+  "first": "2026-12-04T09:46+01:00",
+  "link": "https://www.aa.com.tr/en/economy/cyberattack-hits-australian-retailers-database-holding-about-14m-customer-records/4147468",
+  "snippet": "Australian retailer Woolworths Group said on Friday that cybercriminals gained access to a database containing about 14 million Australian member and..."
+ },
+ {
+  "id": "e96eadfaed",
+  "title": "Port of Rotterdam Authority investigates data breach",
+  "source": "SC Media",
+  "date": "8 hours ago",
+  "first": "2026-12-04T09:46+01:00",
+  "link": "https://www.scworld.com/brief/port-of-rotterdam-authority-investigates-data-breach",
+  "snippet": "The Port of Rotterdam Authority is investigating a recent cyberattack that resulted in unauthorized access to sensitive employee information,..."
+ },
+ {
+  "id": "91e9a15e3c",
+  "title": "UK to enact ransomware payments ban for public sector and critical infrastructure",
+  "source": "Cybersecurity Dive",
+  "date": "16 hours ago",
+  "first": "2026-12-04T09:46+01:00",
+  "link": "https://www.cybersecuritydive.com/news/uk-ransomware-payments-ban-public-sector-critical-infrastructure/876283/",
+  "snippet": "The government will also require mandatory reporting of attacks for large and medium-sized businesses."
+ },
+ {
+  "id": "8bb42a01d0",
+  "title": "DoorDash says it was hit by cyberattack that used AI",
+  "source": "USA Today",
+  "date": "8 hours ago",
+  "first": "2026-12-04T09:46+01:00",
+  "link": "https://www.usatoday.com/story/tech/2026/12/03/doordash-cyberattack-ai/93076671007/",
+  "snippet": "DoorDash said that hackers using AI accessed customer information in November, but not sensitive data such as passwords."
+ },
+ {
+  "id": "c7c62d4ce6",
+  "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+  "source": "BleepingComputer",
+  "date": "8 hours ago",
+  "first": "2026-12-04T09:46+01:00",
+  "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+  "snippet": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information."
+ },
+ {
+  "id": "f998a7d78b",
+  "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+  "source": "SecurityWeek",
+  "date": "21 hours ago",
+  "first": "2026-12-04T09:46+01:00",
+  "link": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
+  "snippet": "Accenture says INC ransomware's data theft claims relate only to one client's service delivery environment, not its own systems."
+ },
+ {
+  "id": "3d5c273d8d",
+  "title": "DoorDash Hit by AI-Enabled Cyberattack as Hackers Access Customer Data; Company Says It 'Shut Down' Unaut",
+  "source": "Benzinga",
+  "date": "4 hours ago",
+  "first": "2026-12-04T09:46+01:00",
+  "link": "https://www.benzinga.com/markets/tech/26/12/63861376/doordash-ai-cyberattack-data-breach",
+  "snippet": "On Thursday, DoorDash said hackers used AI tools to access customers' personal information in a November cyberattack."
+ },
+ {
+  "id": "b40cce75d5",
+  "title": "DoorDash says AI-powered cyberattack accessed some user information",
+  "source": "wtol.com",
+  "date": "7 hours ago",
+  "first": "2026-12-04T09:46+01:00",
+  "link": "https://www.wtol.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+  "snippet": "WASHINGTON — A cyberattack using artificial intelligence tools gained access to some information about DoorDash users last month, DoorDash said Thursday."
+ },
+ {
   "id": "3e4488a3a9",
   "title": "Britain to ban ransom payments, tighten cyberattack reporting rules",
   "source": "Reuters",
@@ -178,95 +268,5 @@
   "first": "2026-12-02T08:16+01:00",
   "link": "https://thinkadvisor.com/2026/12/01/osaic-data-breach-affects-thousands-of-clients/",
   "snippet": "Osaic Wealth experienced a data breach last month affecting at least tens of thousands of clients, with financial account and Social Security numbers..."
- },
- {
-  "id": "337ff1e238",
-  "title": "How to protect your personal information after the Vanderbilt cyberattack",
-  "source": "The Vanderbilt Hustler",
-  "date": "27 minutes ago",
-  "first": "2026-11-30T15:27+01:00",
-  "link": "https://vanderbilthustler.com/2026/11/30/how-to-protect-your-personal-information-after-the-vanderbilt-cyberattack/",
-  "snippet": "The Hustler gathered practical tips from cybersecurity experts so you can protect yourself now and in the future."
- },
- {
-  "id": "0715aeece2",
-  "title": "Czechia suspends government portals, digital ID service after cyberattack",
-  "source": "The Record from Recorded Future News",
-  "date": "1 hour ago",
-  "first": "2026-11-30T15:27+01:00",
-  "link": "https://therecord.media/czechia-cyberattack-europe-hackers",
-  "snippet": "Czech authorities took three major digital government services offline over the weekend following an attempted cyberattack, amid reports of similar..."
- },
- {
-  "id": "268832e3da",
-  "title": "DWP Cyberattack: Can Public Services Survive Shutdowns?",
-  "source": "Cyber Magazine",
-  "date": "4 hours ago",
-  "first": "2026-11-30T15:27+01:00",
-  "link": "https://cybermagazine.com/news/dwp-cyberattack-can-public-services-survive-shutdowns",
-  "snippet": "Illumio's Trevor Dearing says precautionary shutdowns following the DWP cyberattack are 'a symptom of limited containment'"
- },
- {
-  "id": "642b18cea6",
-  "title": "UK pensions department deploys extra staff to cope with cyberattack fallout",
-  "source": "Reuters",
-  "date": "5 hours ago",
-  "first": "2026-11-30T15:27+01:00",
-  "link": "https://www.reuters.com/world/uk/uk-pensions-department-deploys-extra-staff-cope-with-cyberattack-fallout-2026-11-30/",
-  "snippet": "The British government department impacted by a cyberattack last week said on Monday it had deployed extra staff to ​answer calls from those who need to use..."
- },
- {
-  "id": "9413ce11cc",
-  "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
-  "source": "SecurityWeek",
-  "date": "6 hours ago",
-  "first": "2026-11-30T15:27+01:00",
-  "link": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
-  "snippet": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack."
- },
- {
-  "id": "a2fb95aaad",
-  "title": "Boston Scientific Notifies Customers About Personal Data Breach",
-  "source": "Infosecurity Magazine",
-  "date": "4 hours ago",
-  "first": "2026-11-30T15:27+01:00",
-  "link": "https://www.infosecurity-magazine.com/news/boston-scientific-customers/",
-  "snippet": "Medical device giant Boston Scientific disclosed a customer data breach after a six-month probe linked unauthorized access to a vishing-based attack."
- },
- {
-  "id": "28d123e52c",
-  "title": "SAT, college aid hub probes possible cyberattack",
-  "source": "Axios",
-  "date": "1 hour ago",
-  "first": "2026-11-30T15:27+01:00",
-  "link": "https://www.axios.com/2026/11/30/college-board-possible-cyberattack-ai",
-  "snippet": "College Board, the nonprofit behind the SAT and other resources for college applicants, reported a possible AI-powered breach affecting users and paused its..."
- },
- {
-  "id": "29167a5745",
-  "title": "British welfare, pensions agency down after likely cyberattack",
-  "source": "upi",
-  "date": "4 hours ago",
-  "first": "2026-11-30T15:27+01:00",
-  "link": "https://www.upi.com/Top_News/World-News/2026/11/30/benefits-agency-outage-ongoing/9511796030495/",
-  "snippet": "A major outage caused by a cyberattack on the main welfare benefits and pensions agency continued into a fourth day with online services still offline."
- },
- {
-  "id": "c40e278a7b",
-  "title": "College Board investigates potential AI cyberattack that exposed user data",
-  "source": "WSOC TV",
-  "date": "1 hour ago",
-  "first": "2026-11-30T15:27+01:00",
-  "link": "https://www.wsoctv.com/news/local/college-board-investigates-potential-ai-cyberattack-that-exposed-user-data/IHYGBI6L6JF6ZGCVH4RS4LYQLI/",
-  "snippet": "College Board, the nonprofit organization that creates and administers the SAT and AP exams, is investigating a possible AI cyberattack that exposed user..."
- },
- {
-  "id": "de8e2ae22f",
-  "title": "Commvault adds ransomware detection and AI agent access to Clumio CloudRecover for AWS",
-  "source": "SiliconANGLE",
-  "date": "58 minutes ago",
-  "first": "2026-11-30T15:27+01:00",
-  "link": "https://siliconangle.com/2026/11/30/commvault-adds-ransomware-detection-and-ai-agent-access-to-clumio-cloudrecover-for-aws/",
-  "snippet": "Data protection provider Commvault Systems Inc. today unveiled new capabilities for Clumio CloudRecover, its fully managed, cloud-native recovery service..."
  }
 ]
