@@ -1,5 +1,95 @@
 [
  {
+  "id": "b74f09ff42",
+  "title": "DoorDash uncovered cyberattack that employed automated AI tools",
+  "source": "Cybersecurity Dive",
+  "date": "1 hour ago",
+  "first": "2026-12-04T19:21+01:00",
+  "link": "https://www.cybersecuritydive.com/news/doordash-november-cyberattack-automated-ai-tools/876429/",
+  "snippet": "The food delivery platform said passwords and payment card data remains secure, but additional measures are being taken to harden company systems."
+ },
+ {
+  "id": "44c1082cc1",
+  "title": "Roche boots up response protocols as it becomes latest pharma victim of potential cyberattack",
+  "source": "Fierce Pharma",
+  "date": "2 hours ago",
+  "first": "2026-12-04T19:21+01:00",
+  "link": "https://www.fiercepharma.com/pharma/roche-boots-response-protocols-it-becomes-latest-life-sci-victim-potential-cyberattack",
+  "snippet": "Amid a spate of cybersecurity incidents across pharma and medtech this year, Roche has become the latest target of a potential attack, prompting the Swiss..."
+ },
+ {
+  "id": "1abe9a17d4",
+  "title": "UK plans ransomware payment ban across public sector, critical infrastructure, mandatory incident reporting",
+  "source": "Industrial Cyber",
+  "date": "7 hours ago",
+  "first": "2026-12-04T19:21+01:00",
+  "link": "https://industrialcyber.co/ransomware/uk-plans-ransomware-payment-ban-across-public-sector-critical-infrastructure-mandatory-incident-reporting/",
+  "snippet": "The U.K. government announced plans to introduce a ban on ransomware payments across the public sector and critical national infrastructure (CNI),..."
+ },
+ {
+  "id": "ea0beedac3",
+  "title": "Mid Michigan Medical Billing Service Settles Class Action Data Breach Lawsuit",
+  "source": "The HIPAA Journal",
+  "date": "25 minutes ago",
+  "first": "2026-12-04T19:21+01:00",
+  "link": "https://www.hipaajournal.com/mid-michigan-medical-billing-service-data-breach-settlement/",
+  "snippet": "Mid Michigan Medical Billing Service has agreed to a settlement to resolve a consolidated class action lawsuit stemming from a March 2025 data breach."
+ },
+ {
+  "id": "0c86bfdf0d",
+  "title": "Roche hit by cyberattack, with hackers seeking ransom",
+  "source": "pharmaphorum",
+  "date": "8 hours ago",
+  "first": "2026-12-04T19:21+01:00",
+  "link": "https://pharmaphorum.com/news/roche-hit-cyberattack-hackers-seeking-ransom",
+  "snippet": "Roche has confirmed a cyberattack, after hackers from a group calling itself Inception claimed to have stolen hundreds of gigabytes of company data."
+ },
+ {
+  "id": "f05b480a68",
+  "title": "Pharmalittle: We're reading about a cyberattack at Roche, FDA scrutiny of mRNA vaccines, and more",
+  "source": "STAT",
+  "date": "4 hours ago",
+  "first": "2026-12-04T19:21+01:00",
+  "link": "https://www.statnews.com/pharmalot/2026/12/04/roche-cyberattack-fda-scrutiny-of-mrna-vaccines/",
+  "snippet": "Institutional investors filed shareholder proposals asking five drugmakers to disclose R&D costs used to set prices for newly launched drugs."
+ },
+ {
+  "id": "2948ab18c0",
+  "title": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack",
+  "source": "WSJ",
+  "date": "6 hours ago",
+  "first": "2026-12-04T19:21+01:00",
+  "link": "https://www.wsj.com/tech/cybersecurity/doordash-says-customer-data-exposed-by-ai-enabled-cyberattack-61839607",
+  "snippet": "The delivery platform said the cyberattack mainly exposed customers' contact information."
+ },
+ {
+  "id": "a16a22d077",
+  "title": "Texas investigating cyberattack on state environmental agency",
+  "source": "The Record from Recorded Future News",
+  "date": "3 hours ago",
+  "first": "2026-12-04T19:21+01:00",
+  "link": "https://therecord.media/texas-cyberattack-environmental-outage",
+  "snippet": "Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency's..."
+ },
+ {
+  "id": "561bc92b36",
+  "title": "Roche Activates Cybersecurity Response Protocols Following Claims of Potential Data Breach",
+  "source": "Yahoo Finance",
+  "date": "7 hours ago",
+  "first": "2026-12-04T19:21+01:00",
+  "link": "https://finance.yahoo.com/healthcare/articles/roche-activates-cybersecurity-response-protocols-105711527.html",
+  "snippet": "Swiss pharmaceutical group Roche (USOTC:RHHBY) announced on Friday that it had activated its cybersecurity incident response procedures following reports of..."
+ },
+ {
+  "id": "f826bc33c8",
+  "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+  "source": "The Hacker News",
+  "date": "11 hours ago",
+  "first": "2026-12-04T19:21+01:00",
+  "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+  "snippet": "The U.K. plans to ban ransomware payments by public sector and critical infrastructure entities and mandate 72-hour attack reporting for businesses."
+ },
+ {
   "id": "4a1ae17562",
   "title": "myColorado digital ID app restored 2 weeks after cyberattack",
   "source": "The Colorado Sun",
