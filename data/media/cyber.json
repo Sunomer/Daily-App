@@ -1,5 +1,86 @@
 [
  {
+  "id": "3b4f4b5c2b",
+  "title": "UK Moves to Ban Ransomware Payments by Public Sector and Critical Infrastructure Operators",
+  "source": "Homeland Security Today",
+  "date": "7 hours ago",
+  "first": "2026-12-05T23:28+01:00",
+  "link": "https://www.hstoday.us/subject-matter-areas/cybersecurity/uk-moves-to-ban-ransomware-payments-by-public-sector-and-critical-infrastructure-operators/",
+  "snippet": "The United Kingdom is taking a new approach to combating ransomware by targeting the financial model that makes cyber extortion profitable, with plans to..."
+ },
+ {
+  "id": "006c9a4e91",
+  "title": "Cook County cyberattack news update: Odyssey system to be restored as Cook County court online portal remains offline",
+  "source": "ABC7 Chicago",
+  "date": "8 hours ago",
+  "first": "2026-12-05T23:28+01:00",
+  "link": "https://abc7chicago.com/post/cook-county-cyberattack-news-update-odyssey-system-restored-court-online-portal-remains-offline/20121463/",
+  "snippet": "The Cook County, Illinois Odyssey system is expected to be restored as the online court portal remains offline following a cyberattack."
+ },
+ {
+  "id": "5c1628eb53",
+  "title": "Carmel High School cancels classes Monday amid cyberattack probe",
+  "source": "Chicago Tribune",
+  "date": "3 hours ago",
+  "first": "2026-12-05T23:28+01:00",
+  "link": "https://www.chicagotribune.com/2026/12/05/carmel-high-school-cancels-classes-monday-amid-cyberattack-probe/",
+  "snippet": "Classes are canceled Monday at Carmel Catholic High School in Mundelein after the school was hit with a cyberattack that affected its computer systems."
+ },
+ {
+  "id": "9c7ad7e800",
+  "title": "N0N Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+  "source": "SOCRadar",
+  "date": "12 hours ago",
+  "first": "2026-12-05T23:28+01:00",
+  "link": "https://socradar.io/free-tools/ransomware-intelligence/groups/n0n",
+  "snippet": "Description. n0n is a financially motivated cyber extortion group that emerged in September 2026, focusing on data theft and extortion without relying on..."
+ },
+ {
+  "id": "1d23445de5",
+  "title": "Greek authorities investigate cyberattack on government information systems",
+  "source": "Anadolu Ajansı",
+  "date": "6 hours ago",
+  "first": "2026-12-05T23:28+01:00",
+  "link": "https://www.aa.com.tr/en/europe/greek-authorities-investigate-cyberattack-on-government-information-systems/4149079",
+  "snippet": "Incident, which took place earlier this week, reportedly being treated as serious by government officials / Anadolu."
+ },
+ {
+  "id": "a8bf147de1",
+  "title": "Greece takes down tax site after cyberattack",
+  "source": "Arab News",
+  "date": "6 hours ago",
+  "first": "2026-12-05T23:28+01:00",
+  "link": "https://www.arabnews.com/world/greece-takes-down-tax-site-after-cyberattack-3015357",
+  "snippet": "ATHENS: Greece on Saturday said it had taken down its tax website for an “upgrade” after a cyberattack on the state's core digital services website that is..."
+ },
+ {
+  "id": "8a81ca2c63",
+  "title": "Osaic Wealth data breach hits 36,009 South Carolinians; Social Security numbers accessed",
+  "source": "WLTX",
+  "date": "4 hours ago",
+  "first": "2026-12-05T23:28+01:00",
+  "link": "https://www.wltx.com/article/money/consumer/osaic-wealth-data-breach-36009-south-carolinians-social-security-numbers-accessed/101-711947d9-5b80-46be-b22b-eea1c5bd1d10",
+  "snippet": "COLUMBIA, S.C. — More than 36,000 South Carolinians had their names, Social Security numbers and account numbers exposed in a data breach at the financial..."
+ },
+ {
+  "id": "7492c3e7b6",
+  "title": "DoorDash Data Breach: How Hackers Use AI And What Consumers Must Do Now",
+  "source": "Forbes",
+  "date": "6 hours ago",
+  "first": "2026-12-05T23:28+01:00",
+  "link": "https://www.forbes.com/sites/steveweisman/2026/12/05/doordash-data-breach-how-hackers-use-ai--what-consumers-must-do-now/",
+  "snippet": "DoorDash disclosed a new AI enabled data breach in which hackers used AI to access customer information. Learn the steps to take to protect yourself from..."
+ },
+ {
+  "id": "4c8e60c63a",
+  "title": "Gov. Walz authorizes state disaster aid for Winona County cyberattacks",
+  "source": "MPR News",
+  "date": "9 hours ago",
+  "first": "2026-12-05T23:28+01:00",
+  "link": "https://www.mprnews.org/story/2026/12/05/gov-walz-authorizes-state-disaster-aid-for-winona-county-cyberattacks",
+  "snippet": "Minnesota Gov. Tim Walz announced Friday that the state will provide disaster aid for Winona County to recover from two ransomware attacks on the county's..."
+ },
+ {
   "id": "2c4d9c64d1",
   "title": "DWP Cyberattack and FIFA Data Breach: Top Stories This Week",
   "source": "Cyber Magazine",
