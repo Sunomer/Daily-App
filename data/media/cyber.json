@@ -1,5 +1,77 @@
 [
  {
+  "id": "2c4d9c64d1",
+  "title": "DWP Cyberattack and FIFA Data Breach: Top Stories This Week",
+  "source": "Cyber Magazine",
+  "date": "4 hours ago",
+  "first": "2026-12-05T13:37+01:00",
+  "link": "https://cybermagazine.com/news/dwp-cyberattack-and-fifa-data-breach-top-stories-this-week",
+  "snippet": "Cyber Magazine rounds up the top stories of this week featuring a new chapter of attacks hitting major infrastructures like that of FIFA and UK's DWP."
+ },
+ {
+  "id": "7a84de21a6",
+  "title": "Hackers target Carmel Catholic High School in Mundelein with ransomware, school cancels classes as it investigates",
+  "source": "Lake and McHenry County Scanner",
+  "date": "13 hours ago",
+  "first": "2026-12-05T13:37+01:00",
+  "link": "https://www.lakemchenryscanner.com/2026/12/04/hackers-target-carmel-catholic-high-school-in-mundelein-with-ransomware-school-cancels-classes-as-it-investigates/",
+  "snippet": "Carmel Catholic High School in Mundelein has canceled classes Monday after hackers hit the school with ransomware as officials work to find out whether any..."
+ },
+ {
+  "id": "08b0bff5ee",
+  "title": "Cyberattack raises data security fears",
+  "source": "eKathimerini.com",
+  "date": "3 hours ago",
+  "first": "2026-12-05T13:37+01:00",
+  "link": "https://www.ekathimerini.com/news/1323568/cyberattack-raises-data-security-fears/",
+  "snippet": "A cyberattack on the General Secretariat for Information Systems is being treated as a serious incident by government officials, with investigators still..."
+ },
+ {
+  "id": "3eb2dc4013",
+  "title": "NRG Energy discloses data breach affecting customers",
+  "source": "Reuters",
+  "date": "15 hours ago",
+  "first": "2026-12-05T13:37+01:00",
+  "link": "https://www.reuters.com/legal/litigation/nrg-energy-discloses-data-breach-affecting-customers-2026-12-04/",
+  "snippet": "NRG Energy said on Friday in an SEC filing that an ​unauthorized third party obtained company ‌data, including customer names, addresses and dates of birth."
+ },
+ {
+  "id": "ff91f33bbb",
+  "title": "DoorDash impacted by an AI cyberattack: Here’s what to know",
+  "source": "The Hill",
+  "date": "16 hours ago",
+  "first": "2026-12-05T13:37+01:00",
+  "link": "https://thehill.com/policy/technology/6260030-doordash-ai-cybersecurity-breach-what-to-know/",
+  "snippet": "Delivery giant DoorDash announced that it was hit by a cybersecurity attack last month."
+ },
+ {
+  "id": "52e63ea837",
+  "title": "Infor Data Breach? Attorneys Investigate Hackers' Claims",
+  "source": "ClassAction.org",
+  "date": "15 hours ago",
+  "first": "2026-12-05T13:37+01:00",
+  "link": "https://www.classaction.org/data-breach-lawsuits/infor-december-2026",
+  "snippet": "Suspect your information could have been exposed in the alleged Infor data breach? Read more about the possible cyberattack and what you can do."
+ },
+ {
+  "id": "ac03aa1ecf",
+  "title": "NRG Energy suffers cyberattack involving customer data, SEC filing confirms",
+  "source": "WFAA",
+  "date": "9 hours ago",
+  "first": "2026-12-05T13:37+01:00",
+  "link": "https://www.wfaa.com/article/money/nrg-energy-suffers-cyberattack-involving-customer-data-filing-confirms/287-f75a7a4d-1b57-4c6a-93d5-fb1f84f5d79b",
+  "snippet": "DALLAS — A Friday filing by NRG Energy with the Securities and Exchange Commission notes that the company recently became aware of a \"cybersecurity..."
+ },
+ {
+  "id": "5ad0fcc994",
+  "title": "Paramount Hit With Class Action Over Employee Data Breach",
+  "source": "The Hollywood Reporter",
+  "date": "17 hours ago",
+  "first": "2026-12-05T13:37+01:00",
+  "link": "https://www.hollywoodreporter.com/business/business-news/paramount-hit-class-action-employee-data-breach-1236769728/",
+  "snippet": "The stolen data includes a directory of roughly 99000 company employees, payroll records, social security numbers, home addresses and dates of birth."
+ },
+ {
   "id": "b74f09ff42",
   "title": "DoorDash uncovered cyberattack that employed automated AI tools",
   "source": "Cybersecurity Dive",
@@ -268,95 +340,5 @@
   "first": "2026-12-03T13:02+01:00",
   "link": "https://www.scworld.com/brief/lifestance-health-data-breach-impacts-2-1-million-patients",
   "snippet": "Based on information from TechCrunch, a hacking group has claimed responsibility for a significant data breach affecting 2.1 million users of the telehealth..."
- },
- {
-  "id": "4785ee3ea0",
-  "title": "Google says the first autonomous AI cyberattack has happened. Expect a lot more like it.",
-  "source": "Mashable",
-  "date": "3 hours ago",
-  "first": "2026-12-02T08:16+01:00",
-  "link": "https://mashable.com/tech/google-says-first-autonomous-ai-cyberattack-has-happened",
-  "snippet": "Google Threat Intelligence has uncovered a fully autonomous AI cyberattack and detailed exactly how it went down."
- },
- {
-  "id": "342de25ba5",
-  "title": "Cyberattack Impacting Cook County Court System Was ‘Ransomware Issue,’ Clerk Says",
-  "source": "WTTW News",
-  "date": "6 hours ago",
-  "first": "2026-12-02T08:16+01:00",
-  "link": "https://news.wttw.com/2026/12/01/cyberattack-impacting-cook-county-court-system-was-ransomware-issue-clerk-says",
-  "snippet": "Clerk Mariyana Spyropoulos said her office is continuing to investigate the outages after being made aware of a disruption to the court system's CCC Portal..."
- },
- {
-  "id": "98743a6893",
-  "title": "Canada confirms government data stolen in cyberattack as Carney warns of AI threat",
-  "source": "AP News",
-  "date": "9 hours ago",
-  "first": "2026-12-02T08:16+01:00",
-  "link": "https://apnews.com/article/canada-cyberattack-carney-artificial-intelligence-ai-data-compromised-4cc18333bebf1a7a27f72a5de243c35c",
-  "snippet": "Prime Minister Mark Carney warns that advances in artificial intelligence pose a growing threat to national security."
- },
- {
-  "id": "c73adc9b24",
-  "title": "How the FBI helps Ransomware victims negotiate a Crisis",
-  "source": "Cybersecurity Insiders",
-  "date": "27 minutes ago",
-  "first": "2026-12-02T08:16+01:00",
-  "link": "https://www.cybersecurity-insiders.com/how-the-fbi-helps-ransomware-victims-negotiate-a-crisis/",
-  "snippet": "The Federal Bureau of Investigation (FBI) plays an important role in helping victims manage ransomware attack situations, understand their options, and…"
- },
- {
-  "id": "0f902a9d06",
-  "title": "Ransomware Groups Attack Medical Practices in California, Alabama, and North Carolina",
-  "source": "The HIPAA Journal",
-  "date": "12 hours ago",
-  "first": "2026-12-02T08:16+01:00",
-  "link": "https://www.hipaajournal.com/ransomware-valley-health-team-new-century-opthalmology-internal-medicine-cullman/",
-  "snippet": "Valley Health Team in California, New Century Ophthalmology in North Carolina, and Internal Medicine and Pediatrics of Cullman in Alabama have announced..."
- },
- {
-  "id": "5db10adc36",
-  "title": "Town Employees Work Around Disruptions After Ransomware Attack",
-  "source": "East Greenwich News",
-  "date": "4 hours ago",
-  "first": "2026-12-02T08:16+01:00",
-  "link": "https://eastgreenwichnews.com/town-employees-work-around-disruptions-after-ransomware-attack/",
-  "snippet": "It's unclear when the attack began and if any personal data was affected. Inside East Greenwich Town Hall, employees are finding ways to keep municipal..."
- },
- {
-  "id": "83ec82cc2f",
-  "title": "Doctors Imaging Group data breach class action settlement",
-  "source": "Top Class Actions",
-  "date": "3 hours ago",
-  "first": "2026-12-02T08:16+01:00",
-  "link": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/doctors-imaging-group-data-breach-class-action-settlement/",
-  "snippet": "Doctors Imaging Group has agreed to a class action settlement to resolve claims that it failed to protect consumers from a 2024 data breach."
- },
- {
-  "id": "33032edad2",
-  "title": "NEW DETAILS: Waterbury school district hit by attempted ransomware attack; 1,500 employee accounts breached",
-  "source": "fox61.com",
-  "date": "10 hours ago",
-  "first": "2026-12-02T08:16+01:00",
-  "link": "https://www.fox61.com/article/news/education/waterbury-school-district-hit-by-attempted-ransomware-attack-1500-employee-accounts-breached/520-9ee828b2-1af9-43d1-af0f-f78c03901670",
-  "snippet": "WATERBURY, Conn. — City and school leaders in Waterbury are working to determine what information may have been leaked after a series of cybersecurity..."
- },
- {
-  "id": "4f292ad634",
-  "title": "Osaic Confirms Data Breach Impacting More than 270,000 Customers",
-  "source": "plansponsor",
-  "date": "9 hours ago",
-  "first": "2026-12-02T08:16+01:00",
-  "link": "https://www.plansponsor.com/osaic-confirms-data-breach-impacting-more-than-270000-customers/",
-  "snippet": "Social Security numbers and account information were among the data accessed by an unauthorized party."
- },
- {
-  "id": "ba81073061",
-  "title": "Osaic Data Breach Affects Thousands of Clients",
-  "source": "ThinkAdvisor",
-  "date": "11 hours ago",
-  "first": "2026-12-02T08:16+01:00",
-  "link": "https://thinkadvisor.com/2026/12/01/osaic-data-breach-affects-thousands-of-clients/",
-  "snippet": "Osaic Wealth experienced a data breach last month affecting at least tens of thousands of clients, with financial account and Social Security numbers..."
  }
 ]
