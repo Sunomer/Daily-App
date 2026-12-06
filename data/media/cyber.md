@@ -1,8 +1,8 @@
 # Kandydaci – Cyberataki
 
-Ostatni przebieg: 2026-12-06 13:37 (Europe/Warsaw), słot: poludnie
-SerpAPI (Google News, 24 h): 1 wyszukiwań w tym przebiegu, 9 nowych pozycji, błędy: brak
-Zużycie SerpAPI w tym miesiącu: 22 z 250
+Ostatni przebieg: 2026-12-06 23:28 (Europe/Warsaw), słot: wieczor
+SerpAPI (Google News, 24 h): 1 wyszukiwań w tym przebiegu, 0 nowych pozycji, błędy: HTTP 503 – We couldn't get valid results for this search. Please try again later.
+Zużycie SerpAPI w tym miesiącu: 25 z 250
 Pozycji w pliku (ostatnie 72 h): 46
 
 Format: id | tytuł | źródło | data w Google | pierwszy raz (Europe/Warsaw) | link | fragment
