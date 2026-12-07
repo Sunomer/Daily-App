@@ -1,5 +1,95 @@
 [
  {
+  "id": "da4de0ad5f",
+  "title": "South Korean battery maker LGES partially resumes production after cyberattack",
+  "source": "Reuters",
+  "date": "6 hours ago",
+  "first": "2026-12-07T15:13+01:00",
+  "link": "https://www.reuters.com/world/asia-pacific/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack-2026-12-07/",
+  "snippet": "South ‌Korean battery maker LG Energy Solution (LGES) said on Monday it had resumed production at 7 of its 15 facilities worldwide after a cyberattack..."
+ },
+ {
+  "id": "a6cc0fc5e8",
+  "title": "South Korea’s LG battery plants hit by cyberattack: What we know",
+  "source": "Al Jazeera",
+  "date": "4 hours ago",
+  "first": "2026-12-07T15:13+01:00",
+  "link": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know",
+  "snippet": "The incident comes amid a wave of global attacks as AI advances increase vulnerabilities worldwide."
+ },
+ {
+  "id": "061caf6ca8",
+  "title": "Battery Maker LG Energy Halts Global Output After Cyberattack",
+  "source": "Bloomberg.com",
+  "date": "7 hours ago",
+  "first": "2026-12-07T15:13+01:00",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-07/lg-energy-halts-all-global-output-after-cyberattack-shares-drop",
+  "snippet": "South Korean battery maker LG Energy Solution Ltd. resumed production at around half of its global facilities after halting output due to a cyberattack,..."
+ },
+ {
+  "id": "4df7c60d90",
+  "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+  "source": "The Record from Recorded Future News",
+  "date": "1 hour ago",
+  "first": "2026-12-07T15:13+01:00",
+  "link": "https://therecord.media/lg-energy-cyberattack-factories",
+  "snippet": "South Korean battery giant LG Energy Solution said it is gradually resuming production at its factories after a cyberattack forced the company to halt..."
+ },
+ {
+  "id": "d3d95ed5da",
+  "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+  "source": "SecurityWeek",
+  "date": "2 hours ago",
+  "first": "2026-12-07T15:13+01:00",
+  "link": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+  "snippet": "Mixpanel has signed out users and reset credentials in response to a cyberattack exploiting third-party, open source software."
+ },
+ {
+  "id": "33081f2df2",
+  "title": "LG Energy Solution Cyberattack Shows No Factory Is Safe",
+  "source": "Cyber Magazine",
+  "date": "3 hours ago",
+  "first": "2026-12-07T15:13+01:00",
+  "link": "https://cybermagazine.com/news/lg-energy-solution-cyberattack-shows-no-factory-is-safe",
+  "snippet": "Tessero's Tibor Katona says the LG Energy Solution cyberattack was like \"a power cut hitting every factory at once\" as seven of 15 plants restart."
+ },
+ {
+  "id": "ae7968f758",
+  "title": "LG Energy Solution Suspends Global Production After Suspected Cyberattack",
+  "source": "WSJ",
+  "date": "7 hours ago",
+  "first": "2026-12-07T15:13+01:00",
+  "link": "https://www.wsj.com/business/autos/lg-energy-solution-suspends-global-production-after-suspected-cyberattack-fa988b14",
+  "snippet": "The company has yet to set a date for resuming operations."
+ },
+ {
+  "id": "edb1af59bf",
+  "title": "DoorDash data breach exposes customers' delivery addresses, phone numbers",
+  "source": "CT Insider",
+  "date": "21 minutes ago",
+  "first": "2026-12-07T15:13+01:00",
+  "link": "https://www.ctinsider.com/news/article/doordash-data-breach-email-address-ct-22568375.php",
+  "snippet": "DoorDash customers may have had their personal information exposed in a November data breach. The food delivery company announced that it discovered that..."
+ },
+ {
+  "id": "615ac2f8fe",
+  "title": "NRG Energy discloses data breach exposing customer information",
+  "source": "BleepingComputer",
+  "date": "3 hours ago",
+  "first": "2026-12-07T15:13+01:00",
+  "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+  "snippet": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers."
+ },
+ {
+  "id": "b1ebbb9fba",
+  "title": "Cyberattack on LG Energy Solution triggers immediate global production halt",
+  "source": "Energy-Storage.News",
+  "date": "6 hours ago",
+  "first": "2026-12-07T15:13+01:00",
+  "link": "https://www.energy-storage.news/cyberattack-on-lg-energy-solution-triggers-immediate-global-production-halt/",
+  "snippet": "LG Energy Solution (LG ES) suspended production activities “at all global manufacturing sites” today, following a cyberattack."
+ },
+ {
   "id": "f991108640",
   "title": "South Africa’s Transnet Declares Force Majeure After Cyberattack",
   "source": "",
@@ -322,95 +412,5 @@
   "first": "2026-12-04T19:21+01:00",
   "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
   "snippet": "The U.K. plans to ban ransomware payments by public sector and critical infrastructure entities and mandate 72-hour attack reporting for businesses."
- },
- {
-  "id": "4a1ae17562",
-  "title": "myColorado digital ID app restored 2 weeks after cyberattack",
-  "source": "The Colorado Sun",
-  "date": "10 hours ago",
-  "first": "2026-12-04T09:46+01:00",
-  "link": "https://coloradosun.com/2026/12/03/mycolorado-digital-id-cyberattack-hack/",
-  "snippet": "The 100000 users whose data was breached are being sent letters in the mail. Details of the attack or future security of data were not shared."
- },
- {
-  "id": "0eb56a34d5",
-  "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
-  "source": "CNBC",
-  "date": "13 hours ago",
-  "first": "2026-12-04T09:46+01:00",
-  "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-  "snippet": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic's research has added urgency to post-quantum migration."
- },
- {
-  "id": "79570cc633",
-  "title": "Cyberattack hits Australian retailer's database holding about 14M customer records",
-  "source": "Anadolu Ajansı",
-  "date": "19 minutes ago",
-  "first": "2026-12-04T09:46+01:00",
-  "link": "https://www.aa.com.tr/en/economy/cyberattack-hits-australian-retailers-database-holding-about-14m-customer-records/4147468",
-  "snippet": "Australian retailer Woolworths Group said on Friday that cybercriminals gained access to a database containing about 14 million Australian member and..."
- },
- {
-  "id": "e96eadfaed",
-  "title": "Port of Rotterdam Authority investigates data breach",
-  "source": "SC Media",
-  "date": "8 hours ago",
-  "first": "2026-12-04T09:46+01:00",
-  "link": "https://www.scworld.com/brief/port-of-rotterdam-authority-investigates-data-breach",
-  "snippet": "The Port of Rotterdam Authority is investigating a recent cyberattack that resulted in unauthorized access to sensitive employee information,..."
- },
- {
-  "id": "91e9a15e3c",
-  "title": "UK to enact ransomware payments ban for public sector and critical infrastructure",
-  "source": "Cybersecurity Dive",
-  "date": "16 hours ago",
-  "first": "2026-12-04T09:46+01:00",
-  "link": "https://www.cybersecuritydive.com/news/uk-ransomware-payments-ban-public-sector-critical-infrastructure/876283/",
-  "snippet": "The government will also require mandatory reporting of attacks for large and medium-sized businesses."
- },
- {
-  "id": "8bb42a01d0",
-  "title": "DoorDash says it was hit by cyberattack that used AI",
-  "source": "USA Today",
-  "date": "8 hours ago",
-  "first": "2026-12-04T09:46+01:00",
-  "link": "https://www.usatoday.com/story/tech/2026/12/03/doordash-cyberattack-ai/93076671007/",
-  "snippet": "DoorDash said that hackers using AI accessed customer information in November, but not sensitive data such as passwords."
- },
- {
-  "id": "c7c62d4ce6",
-  "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-  "source": "BleepingComputer",
-  "date": "8 hours ago",
-  "first": "2026-12-04T09:46+01:00",
-  "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-  "snippet": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information."
- },
- {
-  "id": "f998a7d78b",
-  "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
-  "source": "SecurityWeek",
-  "date": "21 hours ago",
-  "first": "2026-12-04T09:46+01:00",
-  "link": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
-  "snippet": "Accenture says INC ransomware's data theft claims relate only to one client's service delivery environment, not its own systems."
- },
- {
-  "id": "3d5c273d8d",
-  "title": "DoorDash Hit by AI-Enabled Cyberattack as Hackers Access Customer Data; Company Says It 'Shut Down' Unaut",
-  "source": "Benzinga",
-  "date": "4 hours ago",
-  "first": "2026-12-04T09:46+01:00",
-  "link": "https://www.benzinga.com/markets/tech/26/12/63861376/doordash-ai-cyberattack-data-breach",
-  "snippet": "On Thursday, DoorDash said hackers used AI tools to access customers' personal information in a November cyberattack."
- },
- {
-  "id": "b40cce75d5",
-  "title": "DoorDash says AI-powered cyberattack accessed some user information",
-  "source": "wtol.com",
-  "date": "7 hours ago",
-  "first": "2026-12-04T09:46+01:00",
-  "link": "https://www.wtol.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
-  "snippet": "WASHINGTON — A cyberattack using artificial intelligence tools gained access to some information about DoorDash users last month, DoorDash said Thursday."
  }
 ]
