@@ -1,5 +1,95 @@
 [
  {
+  "id": "3f58d59542",
+  "title": "Delta hit by cyberattack; lawsuits claim passport info exposed",
+  "source": "The Atlanta Journal-Constitution",
+  "date": "4 hours ago",
+  "first": "2026-12-08T22:34+01:00",
+  "link": "https://www.ajc.com/news/2026/12/delta-passport-data-breach-lawsuit/",
+  "snippet": "Delta Air Lines' weak security led to a cyberattack exposing around 433000 customer records, according to lawsuits filed in federal court in Atlanta."
+ },
+ {
+  "id": "00032581ff",
+  "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+  "source": "SecurityWeek",
+  "date": "11 hours ago",
+  "first": "2026-12-08T22:34+01:00",
+  "link": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+  "snippet": "Nestle is investigating a cyberattack as two hacking groups have claimed the theft of over 987000 employee and partner records."
+ },
+ {
+  "id": "a4adf45fc6",
+  "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+  "source": "BleepingComputer",
+  "date": "5 hours ago",
+  "first": "2026-12-08T22:34+01:00",
+  "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+  "snippet": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and..."
+ },
+ {
+  "id": "63d325b8a7",
+  "title": "JPMorgan investigating alleged data breach, finds no evidence of leak",
+  "source": "Reuters",
+  "date": "2 hours ago",
+  "first": "2026-12-08T22:34+01:00",
+  "link": "https://www.reuters.com/business/finance/jpmorgan-investigating-alleged-data-breach-finds-no-evidence-leak-2026-12-08/",
+  "snippet": "JPMorgan ​Chase said on Tuesday that ‌it is investigating social media claims that it had suffered a client data ​breach but has found no evidence ​to..."
+ },
+ {
+  "id": "2db393b216",
+  "title": "Nestlé cyberattack: What we know so far",
+  "source": "FoodNavigator.com",
+  "date": "11 hours ago",
+  "first": "2026-12-08T22:34+01:00",
+  "link": "https://www.foodnavigator.com/Article/2026/12/08/nestle-investigates-cyberattack-amid-ransom-claim/",
+  "snippet": "Nestlé investigates cybersecurity incident amid reports of $80m ransom demand. The food and beverage giant says operations remain unaffected, but questions..."
+ },
+ {
+  "id": "b9a55a56de",
+  "title": "NYCERS Hit by Ransomware Attack",
+  "source": "Chief Investment Officer",
+  "date": "1 hour ago",
+  "first": "2026-12-08T22:34+01:00",
+  "link": "https://www.ai-cio.com/news/nycers-hit-by-ransomware-attack/",
+  "snippet": "NYC Comptroller Mark Levine said the cyberattack hit one of its third-party vendors."
+ },
+ {
+  "id": "e4556b8a14",
+  "title": "Where things stand now 3 months after SPS cyberattack",
+  "source": "Western Mass News",
+  "date": "22 minutes ago",
+  "first": "2026-12-08T22:34+01:00",
+  "link": "https://www.westernmassnews.com/2026/12/08/where-things-stand-now-3-months-after-sps-cyberattack/",
+  "snippet": "SPRINGFIELD, Mass. (WGGB/WSHM) - Three months since a “Level 4″ cyberattack crippled Springfield Public Schools (SPS) and exposed the private data of..."
+ },
+ {
+  "id": "626370842d",
+  "title": "Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations",
+  "source": "The Record from Recorded Future News",
+  "date": "7 hours ago",
+  "first": "2026-12-08T22:34+01:00",
+  "link": "https://therecord.media/cyberattack-forces-paris-clinic-cancel-operations",
+  "snippet": "Clinique Bizet said in a notice to patients that all surgeries scheduled for Monday and Tuesday had been canceled. Reports said ransomware was the cause."
+ },
+ {
+  "id": "d778ecffec",
+  "title": "Climate Pros Data Breach? Attorneys Investigate Hackers' Claims",
+  "source": "ClassAction.org",
+  "date": "4 hours ago",
+  "first": "2026-12-08T22:34+01:00",
+  "link": "https://www.classaction.org/data-breach-lawsuits/climate-pros-december-2026",
+  "snippet": "Suspect your information could have been exposed in the alleged Climate Pros data breach? Learn more about the possible cyberattack and what you can do."
+ },
+ {
+  "id": "f304fe3ea9",
+  "title": "DoorDash cyberattack: How to check if your data was exposed",
+  "source": "Mashable",
+  "date": "1 hour ago",
+  "first": "2026-12-08T22:34+01:00",
+  "link": "https://mashable.com/tech/doordash-cyberattack-how-to-check-if-data-exposed",
+  "snippet": "DoorDash's AI-assisted data breach may have exposed millions of email addresses. Here's how to check if yours was."
+ },
+ {
   "id": "2352badf66",
   "title": "Cook County cyberattack news: Ransomware attack raises questions about Cook County court system cybersecurity, recovery timeline",
   "source": "ABC7 Chicago",
@@ -340,77 +430,5 @@
   "first": "2026-12-05T23:28+01:00",
   "link": "https://www.mprnews.org/story/2026/12/05/gov-walz-authorizes-state-disaster-aid-for-winona-county-cyberattacks",
   "snippet": "Minnesota Gov. Tim Walz announced Friday that the state will provide disaster aid for Winona County to recover from two ransomware attacks on the county's..."
- },
- {
-  "id": "2c4d9c64d1",
-  "title": "DWP Cyberattack and FIFA Data Breach: Top Stories This Week",
-  "source": "Cyber Magazine",
-  "date": "4 hours ago",
-  "first": "2026-12-05T13:37+01:00",
-  "link": "https://cybermagazine.com/news/dwp-cyberattack-and-fifa-data-breach-top-stories-this-week",
-  "snippet": "Cyber Magazine rounds up the top stories of this week featuring a new chapter of attacks hitting major infrastructures like that of FIFA and UK's DWP."
- },
- {
-  "id": "7a84de21a6",
-  "title": "Hackers target Carmel Catholic High School in Mundelein with ransomware, school cancels classes as it investigates",
-  "source": "Lake and McHenry County Scanner",
-  "date": "13 hours ago",
-  "first": "2026-12-05T13:37+01:00",
-  "link": "https://www.lakemchenryscanner.com/2026/12/04/hackers-target-carmel-catholic-high-school-in-mundelein-with-ransomware-school-cancels-classes-as-it-investigates/",
-  "snippet": "Carmel Catholic High School in Mundelein has canceled classes Monday after hackers hit the school with ransomware as officials work to find out whether any..."
- },
- {
-  "id": "08b0bff5ee",
-  "title": "Cyberattack raises data security fears",
-  "source": "eKathimerini.com",
-  "date": "3 hours ago",
-  "first": "2026-12-05T13:37+01:00",
-  "link": "https://www.ekathimerini.com/news/1323568/cyberattack-raises-data-security-fears/",
-  "snippet": "A cyberattack on the General Secretariat for Information Systems is being treated as a serious incident by government officials, with investigators still..."
- },
- {
-  "id": "3eb2dc4013",
-  "title": "NRG Energy discloses data breach affecting customers",
-  "source": "Reuters",
-  "date": "15 hours ago",
-  "first": "2026-12-05T13:37+01:00",
-  "link": "https://www.reuters.com/legal/litigation/nrg-energy-discloses-data-breach-affecting-customers-2026-12-04/",
-  "snippet": "NRG Energy said on Friday in an SEC filing that an ​unauthorized third party obtained company ‌data, including customer names, addresses and dates of birth."
- },
- {
-  "id": "ff91f33bbb",
-  "title": "DoorDash impacted by an AI cyberattack: Here’s what to know",
-  "source": "The Hill",
-  "date": "16 hours ago",
-  "first": "2026-12-05T13:37+01:00",
-  "link": "https://thehill.com/policy/technology/6260030-doordash-ai-cybersecurity-breach-what-to-know/",
-  "snippet": "Delivery giant DoorDash announced that it was hit by a cybersecurity attack last month."
- },
- {
-  "id": "52e63ea837",
-  "title": "Infor Data Breach? Attorneys Investigate Hackers' Claims",
-  "source": "ClassAction.org",
-  "date": "15 hours ago",
-  "first": "2026-12-05T13:37+01:00",
-  "link": "https://www.classaction.org/data-breach-lawsuits/infor-december-2026",
-  "snippet": "Suspect your information could have been exposed in the alleged Infor data breach? Read more about the possible cyberattack and what you can do."
- },
- {
-  "id": "ac03aa1ecf",
-  "title": "NRG Energy suffers cyberattack involving customer data, SEC filing confirms",
-  "source": "WFAA",
-  "date": "9 hours ago",
-  "first": "2026-12-05T13:37+01:00",
-  "link": "https://www.wfaa.com/article/money/nrg-energy-suffers-cyberattack-involving-customer-data-filing-confirms/287-f75a7a4d-1b57-4c6a-93d5-fb1f84f5d79b",
-  "snippet": "DALLAS — A Friday filing by NRG Energy with the Securities and Exchange Commission notes that the company recently became aware of a \"cybersecurity..."
- },
- {
-  "id": "5ad0fcc994",
-  "title": "Paramount Hit With Class Action Over Employee Data Breach",
-  "source": "The Hollywood Reporter",
-  "date": "17 hours ago",
-  "first": "2026-12-05T13:37+01:00",
-  "link": "https://www.hollywoodreporter.com/business/business-news/paramount-hit-class-action-employee-data-breach-1236769728/",
-  "snippet": "The stolen data includes a directory of roughly 99000 company employees, payroll records, social security numbers, home addresses and dates of birth."
  }
 ]
