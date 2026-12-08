@@ -1,5 +1,95 @@
 [
  {
+  "id": "2352badf66",
+  "title": "Cook County cyberattack news: Ransomware attack raises questions about Cook County court system cybersecurity, recovery timeline",
+  "source": "ABC7 Chicago",
+  "date": "4 hours ago",
+  "first": "2026-12-08T05:37+01:00",
+  "link": "https://abc7chicago.com/post/cook-county-cyberattack-news-ransomware-attack-raises-questions-court-system-cybersecurity-recovery-timeline/20129691/",
+  "snippet": "The prolonged outage of the Cook County court system after a ransomware attack is prompting new questions about cybersecurity protections."
+ },
+ {
+  "id": "61ccefbb5c",
+  "title": "Cyberattacks hit global companies from factory floors to IPO",
+  "source": "Reuters",
+  "date": "6 hours ago",
+  "first": "2026-12-08T05:37+01:00",
+  "link": "https://www.reuters.com/legal/litigation/cyberattacks-hamper-asia-inc-factory-floors-ipo-plans-2026-12-07/",
+  "snippet": "Cyberattacks forced a ​South Korean battery maker to halt production, a Japanese software firm to scrap its listing plans and a South African ‌logistics..."
+ },
+ {
+  "id": "5c8c2507c3",
+  "title": "Nestlé Cyberattack Probe Latest in Growing List of Corporate Breaches",
+  "source": "Newsweek",
+  "date": "2 hours ago",
+  "first": "2026-12-08T05:37+01:00",
+  "link": "https://www.newsweek.com/nestle-cyberattack-probe-latest-in-growing-list-of-corporate-breaches-12802480",
+  "snippet": "Nestlé investigates a possible cyberattack after an $80 million ransomware demand, as corporate data breaches mount worldwide."
+ },
+ {
+  "id": "4042ecc267",
+  "title": "Woolworths Shuts Online Shopping After Second Cyberattack",
+  "source": "Bloomberg.com",
+  "date": "40 minutes ago",
+  "first": "2026-12-08T05:37+01:00",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-08/woolworths-shuts-online-shopping-after-second-cyberattack",
+  "snippet": "Woolworths Group Ltd., Australia's biggest supermarket chain, has temporarily shut down online shopping as it investigates a second cyber-attack in less..."
+ },
+ {
+  "id": "e15aeb7109",
+  "title": "AGCO Says Cyberattack Will Affect Upcoming Earnings",
+  "source": "Barron's",
+  "date": "5 hours ago",
+  "first": "2026-12-08T05:37+01:00",
+  "link": "https://www.barrons.com/articles/agco-cyberattack-earnings-stock-c529eda3",
+  "snippet": "The farm equipment company has had a tough year, lowering guidance due to the effects of U.S. tariff policies."
+ },
+ {
+  "id": "2c7d0c07b2",
+  "title": "Illinois Central College employees impacted by data breach",
+  "source": "WEEK / 25 News Now",
+  "date": "3 hours ago",
+  "first": "2026-12-08T05:37+01:00",
+  "link": "https://www.25newsnow.com/2026/12/08/illinois-central-college-employees-impacted-by-data-breach/",
+  "snippet": "Employees at Illinois Central College have been warned about a data incident, impacting their personal information."
+ },
+ {
+  "id": "897fabb270",
+  "title": "Roche investigates suspected cyberattack claimed by emerging group linked to ShinyHunters",
+  "source": "Cybersecurity Dive",
+  "date": "12 hours ago",
+  "first": "2026-12-08T05:37+01:00",
+  "link": "https://www.cybersecuritydive.com/news/roche-investigates-cyberattack-group-link-ShinyHunters/876535/",
+  "snippet": "Roche, a global pharmaceutical company based in Switzerland, is investigating a possible cyberattack after a financially motivated threat group,..."
+ },
+ {
+  "id": "72aff15371",
+  "title": "Cyberattack halts LG Energy Solution plants worldwide",
+  "source": "upi",
+  "date": "6 hours ago",
+  "first": "2026-12-08T05:37+01:00",
+  "link": "https://www.upi.com/Top_News/World-News/2026/12/07/cyberattack-lg-energy-solution/5821796684122/",
+  "snippet": "A cyberattack halted LG Energy Solution's global production, raising supply chain concerns as other companies reported suspected cyber intrusions."
+ },
+ {
+  "id": "36f4d61416",
+  "title": "Minnesota authorizes disaster aid to help county recoup from pair of ransomware attacks",
+  "source": "StateScoop",
+  "date": "12 hours ago",
+  "first": "2026-12-08T05:37+01:00",
+  "link": "https://statescoop.com/minnesota-authorizes-disaster-aid-to-help-county-recoup-from-pair-of-ransomware-attacks/",
+  "snippet": "The assistance will not help cover the costs of the ransom paid by Winona County to cyber criminals to help restore its services."
+ },
+ {
+  "id": "3bff448a3c",
+  "title": "Local tax prep firm reports data breach affecting thousands of customers",
+  "source": "Boise Dev",
+  "date": "9 hours ago",
+  "first": "2026-12-08T05:37+01:00",
+  "link": "https://boisedev.com/news/2026/12/07/local-tax-prep-firm-reports-data-breach-that-affected-thousands-of-clients/",
+  "snippet": "Just ahead of tax filing season, a local company is letting clients know that their personal information could have made it into the hands of bad actors."
+ },
+ {
   "id": "da4de0ad5f",
   "title": "South Korean battery maker LGES partially resumes production after cyberattack",
   "source": "Reuters",
@@ -322,95 +412,5 @@
   "first": "2026-12-05T13:37+01:00",
   "link": "https://www.hollywoodreporter.com/business/business-news/paramount-hit-class-action-employee-data-breach-1236769728/",
   "snippet": "The stolen data includes a directory of roughly 99000 company employees, payroll records, social security numbers, home addresses and dates of birth."
- },
- {
-  "id": "b74f09ff42",
-  "title": "DoorDash uncovered cyberattack that employed automated AI tools",
-  "source": "Cybersecurity Dive",
-  "date": "1 hour ago",
-  "first": "2026-12-04T19:21+01:00",
-  "link": "https://www.cybersecuritydive.com/news/doordash-november-cyberattack-automated-ai-tools/876429/",
-  "snippet": "The food delivery platform said passwords and payment card data remains secure, but additional measures are being taken to harden company systems."
- },
- {
-  "id": "44c1082cc1",
-  "title": "Roche boots up response protocols as it becomes latest pharma victim of potential cyberattack",
-  "source": "Fierce Pharma",
-  "date": "2 hours ago",
-  "first": "2026-12-04T19:21+01:00",
-  "link": "https://www.fiercepharma.com/pharma/roche-boots-response-protocols-it-becomes-latest-life-sci-victim-potential-cyberattack",
-  "snippet": "Amid a spate of cybersecurity incidents across pharma and medtech this year, Roche has become the latest target of a potential attack, prompting the Swiss..."
- },
- {
-  "id": "1abe9a17d4",
-  "title": "UK plans ransomware payment ban across public sector, critical infrastructure, mandatory incident reporting",
-  "source": "Industrial Cyber",
-  "date": "7 hours ago",
-  "first": "2026-12-04T19:21+01:00",
-  "link": "https://industrialcyber.co/ransomware/uk-plans-ransomware-payment-ban-across-public-sector-critical-infrastructure-mandatory-incident-reporting/",
-  "snippet": "The U.K. government announced plans to introduce a ban on ransomware payments across the public sector and critical national infrastructure (CNI),..."
- },
- {
-  "id": "ea0beedac3",
-  "title": "Mid Michigan Medical Billing Service Settles Class Action Data Breach Lawsuit",
-  "source": "The HIPAA Journal",
-  "date": "25 minutes ago",
-  "first": "2026-12-04T19:21+01:00",
-  "link": "https://www.hipaajournal.com/mid-michigan-medical-billing-service-data-breach-settlement/",
-  "snippet": "Mid Michigan Medical Billing Service has agreed to a settlement to resolve a consolidated class action lawsuit stemming from a March 2025 data breach."
- },
- {
-  "id": "0c86bfdf0d",
-  "title": "Roche hit by cyberattack, with hackers seeking ransom",
-  "source": "pharmaphorum",
-  "date": "8 hours ago",
-  "first": "2026-12-04T19:21+01:00",
-  "link": "https://pharmaphorum.com/news/roche-hit-cyberattack-hackers-seeking-ransom",
-  "snippet": "Roche has confirmed a cyberattack, after hackers from a group calling itself Inception claimed to have stolen hundreds of gigabytes of company data."
- },
- {
-  "id": "f05b480a68",
-  "title": "Pharmalittle: We're reading about a cyberattack at Roche, FDA scrutiny of mRNA vaccines, and more",
-  "source": "STAT",
-  "date": "4 hours ago",
-  "first": "2026-12-04T19:21+01:00",
-  "link": "https://www.statnews.com/pharmalot/2026/12/04/roche-cyberattack-fda-scrutiny-of-mrna-vaccines/",
-  "snippet": "Institutional investors filed shareholder proposals asking five drugmakers to disclose R&D costs used to set prices for newly launched drugs."
- },
- {
-  "id": "2948ab18c0",
-  "title": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack",
-  "source": "WSJ",
-  "date": "6 hours ago",
-  "first": "2026-12-04T19:21+01:00",
-  "link": "https://www.wsj.com/tech/cybersecurity/doordash-says-customer-data-exposed-by-ai-enabled-cyberattack-61839607",
-  "snippet": "The delivery platform said the cyberattack mainly exposed customers' contact information."
- },
- {
-  "id": "a16a22d077",
-  "title": "Texas investigating cyberattack on state environmental agency",
-  "source": "The Record from Recorded Future News",
-  "date": "3 hours ago",
-  "first": "2026-12-04T19:21+01:00",
-  "link": "https://therecord.media/texas-cyberattack-environmental-outage",
-  "snippet": "Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency's..."
- },
- {
-  "id": "561bc92b36",
-  "title": "Roche Activates Cybersecurity Response Protocols Following Claims of Potential Data Breach",
-  "source": "Yahoo Finance",
-  "date": "7 hours ago",
-  "first": "2026-12-04T19:21+01:00",
-  "link": "https://finance.yahoo.com/healthcare/articles/roche-activates-cybersecurity-response-protocols-105711527.html",
-  "snippet": "Swiss pharmaceutical group Roche (USOTC:RHHBY) announced on Friday that it had activated its cybersecurity incident response procedures following reports of..."
- },
- {
-  "id": "f826bc33c8",
-  "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-  "source": "The Hacker News",
-  "date": "11 hours ago",
-  "first": "2026-12-04T19:21+01:00",
-  "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-  "snippet": "The U.K. plans to ban ransomware payments by public sector and critical infrastructure entities and mandate 72-hour attack reporting for businesses."
  }
 ]
