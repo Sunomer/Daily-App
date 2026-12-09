@@ -1,5 +1,86 @@
 [
  {
+  "id": "646f6f69fd",
+  "title": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
+  "source": "SECURITY.COM",
+  "date": "6 hours ago",
+  "first": "2026-12-09T18:22+01:00",
+  "link": "https://www.security.com/threat-intelligence/emperador-ransomware-pivots-affiliate",
+  "snippet": "Attackers used a breach at a financial services firm to reach an affiliated manufacturer, then prepared both for encryption at the same time."
+ },
+ {
+  "id": "16f1c9e6e3",
+  "title": "Britain says Iran highly likely behind cyberattack on UK company",
+  "source": "Reuters",
+  "date": "6 hours ago",
+  "first": "2026-12-09T18:22+01:00",
+  "link": "https://www.reuters.com/world/europe/uk-security-minister-says-iran-highly-likely-behind-cyberattack-july-2026-12-09/",
+  "snippet": "British security minister Dan Jarvis said on Wednesday that ​Iranian state actors were \"highly likely\" to have been behind a cyberattack on industrial..."
+ },
+ {
+  "id": "1e7d384e34",
+  "title": "Munich Re slowly recovers from cyberattack that disrupted global systems",
+  "source": "Cybersecurity Dive",
+  "date": "23 minutes ago",
+  "first": "2026-12-09T18:22+01:00",
+  "link": "https://www.cybersecuritydive.com/news/munich-re-recovers-cyberattack-disrupted-global-systems/876831/",
+  "snippet": "German prosecutors opened a criminal inquiry into the incident at the reinsurance giant."
+ },
+ {
+  "id": "6084a599a1",
+  "title": "CYTUR identifies growing ransomware risks, exposed satellite systems, network segmentation gaps across maritime",
+  "source": "Industrial Cyber",
+  "date": "5 hours ago",
+  "first": "2026-12-09T18:22+01:00",
+  "link": "https://industrialcyber.co/reports/cytur-identifies-growing-ransomware-risks-exposed-satellite-systems-network-segmentation-gaps-across-maritime/",
+  "snippet": "Maritime ransomware attacks targeting shipping lines, ports and shipyards surged 224% in 2026, rising from 21 to 68 incidents, as cyber threats increasingly..."
+ },
+ {
+  "id": "87d7cf84a5",
+  "title": "Delta Air Lines sued by customers after alleged data breach",
+  "source": "11Alive.com",
+  "date": "2 hours ago",
+  "first": "2026-12-09T18:22+01:00",
+  "link": "https://www.11alive.com/article/news/local/delta-air-lines-lawsuits-alleged-cybersecurity-incident/85-f5b609f0-49b9-4d3a-96a8-026d8b055782",
+  "snippet": "ATLANTA — Two lawsuits were filed against Delta after an alleged cyberattack and hackers threatening to release the personal information of the airline's..."
+ },
+ {
+  "id": "b70db87f49",
+  "title": "UK says Iranian state actors likely carried out July cyberattack that disrupted a British company",
+  "source": "WISN",
+  "date": "1 hour ago",
+  "first": "2026-12-09T18:22+01:00",
+  "link": "https://www.wisn.com/article/uk-july-cyberattack-disrupt-british-company/74647928",
+  "snippet": "The U.K. government said Wednesday that Iran likely carried out an international cyberattack in July that disrupted a British company."
+ },
+ {
+  "id": "9cd4fda425",
+  "title": "Japanese opposition party discloses data breach affecting hundreds of members",
+  "source": "The Record from Recorded Future News",
+  "date": "4 hours ago",
+  "first": "2026-12-09T18:22+01:00",
+  "link": "https://therecord.media/japan-cyberattack-political-party",
+  "snippet": "Japan's Democratic Party for the People (DPP) said hackers had stolen the personal information of nearly 900 of its members and supporters after exploiting..."
+ },
+ {
+  "id": "f0406893ae",
+  "title": "Medstreaming Settles Class Action Data Breach Lawsuit",
+  "source": "The HIPAA Journal",
+  "date": "1 hour ago",
+  "first": "2026-12-09T18:22+01:00",
+  "link": "https://www.hipaajournal.com/medstreaming-data-breach-settlement/",
+  "snippet": "Picis Clinical Solutions, Inc., doing business as Medstreaming, has agreed to settle a class action lawsuit stemming from a May 2025 cybersecurity..."
+ },
+ {
+  "id": "d6863ac53b",
+  "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
+  "source": "CNBC",
+  "date": "5 hours ago",
+  "first": "2026-12-09T18:22+01:00",
+  "link": "https://www.cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html",
+  "snippet": "Cyberattacks have snarled businesses around the world this week, including disrupting the initial public offering of a Japanese software firm,..."
+ },
+ {
   "id": "3f58d59542",
   "title": "Delta hit by cyberattack; lawsuits claim passport info exposed",
   "source": "The Atlanta Journal-Constitution",
@@ -268,167 +349,5 @@
   "first": "2026-12-07T15:13+01:00",
   "link": "https://www.energy-storage.news/cyberattack-on-lg-energy-solution-triggers-immediate-global-production-halt/",
   "snippet": "LG Energy Solution (LG ES) suspended production activities “at all global manufacturing sites” today, following a cyberattack."
- },
- {
-  "id": "f991108640",
-  "title": "South Africa’s Transnet Declares Force Majeure After Cyberattack",
-  "source": "",
-  "date": "",
-  "first": "2026-12-06T13:37+01:00",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-06/south-africa-s-transnet-declares-force-majeure-after-cyberattack",
-  "snippet": ""
- },
- {
-  "id": "f59811e9d4",
-  "title": "Carmel Catholic High School in Mundelein, Illinois, cancels classes Monday after cyberattack",
-  "source": "",
-  "date": "",
-  "first": "2026-12-06T13:37+01:00",
-  "link": "https://www.cbsnews.com/chicago/news/carmel-catholic-cancels-classes-monday-cyberattack/",
-  "snippet": ""
- },
- {
-  "id": "9293c0c1bf",
-  "title": "Suburban high school cancels classes Monday amid investigation into cyberattack",
-  "source": "",
-  "date": "",
-  "first": "2026-12-06T13:37+01:00",
-  "link": "https://www.nbcchicago.com/news/local/suburban-high-school-cancels-classes-monday-after-cyberattack/4025271/",
-  "snippet": ""
- },
- {
-  "id": "8af6aa7274",
-  "title": "Real cost of a retail cyberattack: customer trust, not just lost data",
-  "source": "",
-  "date": "",
-  "first": "2026-12-06T13:37+01:00",
-  "link": "https://www.cybersecurity-insiders.com/real-cost-of-a-retail-cyberattack-customer-trust-not-just-lost-data/",
-  "snippet": ""
- },
- {
-  "id": "ceae8cac36",
-  "title": "DoorDash impacted by an AI cyberattack: What to know",
-  "source": "",
-  "date": "",
-  "first": "2026-12-06T13:37+01:00",
-  "link": "https://www.newsnationnow.com/business/tech/ai/doordash-impacted-ai-cyberattack/",
-  "snippet": ""
- },
- {
-  "id": "4998e9c5df",
-  "title": "Greece takes tax portal offline after cyberattack on government systems",
-  "source": "",
-  "date": "",
-  "first": "2026-12-06T13:37+01:00",
-  "link": "https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html",
-  "snippet": ""
- },
- {
-  "id": "8dbf350d26",
-  "title": "LG Energy Solution shuts down global IT systems after cyberattack",
-  "source": "",
-  "date": "",
-  "first": "2026-12-06T13:37+01:00",
-  "link": "https://www.koreaherald.com/article/10960562",
-  "snippet": ""
- },
- {
-  "id": "9f4d2f20a2",
-  "title": "Foxconn Cyberattack: $15M Demand, 55 GB Unconfirmed",
-  "source": "",
-  "date": "",
-  "first": "2026-12-06T13:37+01:00",
-  "link": "https://shattered.io/foxconn-whitearmor-15-million-demand-55-gb-claim-unconfirmed-dec-6/",
-  "snippet": ""
- },
- {
-  "id": "7a8fc614fe",
-  "title": "Over 75,000 Manulife Hong Kong clients and agents affected by alleged cyberattack",
-  "source": "",
-  "date": "",
-  "first": "2026-12-06T13:37+01:00",
-  "link": "https://www.scmp.com/news/hong-kong/article/3377007/manulife-latest-victim-ai-driven-cyberattacks-300-institutions-seek-scans",
-  "snippet": ""
- },
- {
-  "id": "3b4f4b5c2b",
-  "title": "UK Moves to Ban Ransomware Payments by Public Sector and Critical Infrastructure Operators",
-  "source": "Homeland Security Today",
-  "date": "7 hours ago",
-  "first": "2026-12-05T23:28+01:00",
-  "link": "https://www.hstoday.us/subject-matter-areas/cybersecurity/uk-moves-to-ban-ransomware-payments-by-public-sector-and-critical-infrastructure-operators/",
-  "snippet": "The United Kingdom is taking a new approach to combating ransomware by targeting the financial model that makes cyber extortion profitable, with plans to..."
- },
- {
-  "id": "006c9a4e91",
-  "title": "Cook County cyberattack news update: Odyssey system to be restored as Cook County court online portal remains offline",
-  "source": "ABC7 Chicago",
-  "date": "8 hours ago",
-  "first": "2026-12-05T23:28+01:00",
-  "link": "https://abc7chicago.com/post/cook-county-cyberattack-news-update-odyssey-system-restored-court-online-portal-remains-offline/20121463/",
-  "snippet": "The Cook County, Illinois Odyssey system is expected to be restored as the online court portal remains offline following a cyberattack."
- },
- {
-  "id": "5c1628eb53",
-  "title": "Carmel High School cancels classes Monday amid cyberattack probe",
-  "source": "Chicago Tribune",
-  "date": "3 hours ago",
-  "first": "2026-12-05T23:28+01:00",
-  "link": "https://www.chicagotribune.com/2026/12/05/carmel-high-school-cancels-classes-monday-amid-cyberattack-probe/",
-  "snippet": "Classes are canceled Monday at Carmel Catholic High School in Mundelein after the school was hit with a cyberattack that affected its computer systems."
- },
- {
-  "id": "9c7ad7e800",
-  "title": "N0N Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-  "source": "SOCRadar",
-  "date": "12 hours ago",
-  "first": "2026-12-05T23:28+01:00",
-  "link": "https://socradar.io/free-tools/ransomware-intelligence/groups/n0n",
-  "snippet": "Description. n0n is a financially motivated cyber extortion group that emerged in September 2026, focusing on data theft and extortion without relying on..."
- },
- {
-  "id": "1d23445de5",
-  "title": "Greek authorities investigate cyberattack on government information systems",
-  "source": "Anadolu Ajansı",
-  "date": "6 hours ago",
-  "first": "2026-12-05T23:28+01:00",
-  "link": "https://www.aa.com.tr/en/europe/greek-authorities-investigate-cyberattack-on-government-information-systems/4149079",
-  "snippet": "Incident, which took place earlier this week, reportedly being treated as serious by government officials / Anadolu."
- },
- {
-  "id": "a8bf147de1",
-  "title": "Greece takes down tax site after cyberattack",
-  "source": "Arab News",
-  "date": "6 hours ago",
-  "first": "2026-12-05T23:28+01:00",
-  "link": "https://www.arabnews.com/world/greece-takes-down-tax-site-after-cyberattack-3015357",
-  "snippet": "ATHENS: Greece on Saturday said it had taken down its tax website for an “upgrade” after a cyberattack on the state's core digital services website that is..."
- },
- {
-  "id": "8a81ca2c63",
-  "title": "Osaic Wealth data breach hits 36,009 South Carolinians; Social Security numbers accessed",
-  "source": "WLTX",
-  "date": "4 hours ago",
-  "first": "2026-12-05T23:28+01:00",
-  "link": "https://www.wltx.com/article/money/consumer/osaic-wealth-data-breach-36009-south-carolinians-social-security-numbers-accessed/101-711947d9-5b80-46be-b22b-eea1c5bd1d10",
-  "snippet": "COLUMBIA, S.C. — More than 36,000 South Carolinians had their names, Social Security numbers and account numbers exposed in a data breach at the financial..."
- },
- {
-  "id": "7492c3e7b6",
-  "title": "DoorDash Data Breach: How Hackers Use AI And What Consumers Must Do Now",
-  "source": "Forbes",
-  "date": "6 hours ago",
-  "first": "2026-12-05T23:28+01:00",
-  "link": "https://www.forbes.com/sites/steveweisman/2026/12/05/doordash-data-breach-how-hackers-use-ai--what-consumers-must-do-now/",
-  "snippet": "DoorDash disclosed a new AI enabled data breach in which hackers used AI to access customer information. Learn the steps to take to protect yourself from..."
- },
- {
-  "id": "4c8e60c63a",
-  "title": "Gov. Walz authorizes state disaster aid for Winona County cyberattacks",
-  "source": "MPR News",
-  "date": "9 hours ago",
-  "first": "2026-12-05T23:28+01:00",
-  "link": "https://www.mprnews.org/story/2026/12/05/gov-walz-authorizes-state-disaster-aid-for-winona-county-cyberattacks",
-  "snippet": "Minnesota Gov. Tim Walz announced Friday that the state will provide disaster aid for Winona County to recover from two ransomware attacks on the county's..."
  }
 ]
