@@ -1,5 +1,95 @@
 [
  {
+  "id": "32966ec76a",
+  "title": "Nestlé Data Breached in Latest Cyberattack to Hit Corporate Giants",
+  "source": "WSJ",
+  "date": "4 hours ago",
+  "first": "2026-12-10T19:55+01:00",
+  "link": "https://www.wsj.com/tech/cybersecurity/nestle-data-breached-in-cyberattack-1734324d",
+  "snippet": "The KitKat and Nespresso maker says it identified unauthorized access to data including information on employees, consumers and partners."
+ },
+ {
+  "id": "dabbdad3d6",
+  "title": "Nestlé says it was hit by cyberattack, impacting some consumer data",
+  "source": "ABC News - Breaking News, Latest News and Videos",
+  "date": "3 hours ago",
+  "first": "2026-12-10T19:55+01:00",
+  "link": "https://abcnews.com/US/nestle-hit-cyberattack-impacting-consumer-data/story?id=138814047",
+  "snippet": "The company said the data breach impacts information on employees and more. 1:34. Headlines from ABC News LiveCatch up on the developing stories making..."
+ },
+ {
+  "id": "e5f7b7ef2a",
+  "title": "Unemployment insurance websites down in several states after suspected cyberattack",
+  "source": "NBC News",
+  "date": "3 hours ago",
+  "first": "2026-12-10T19:55+01:00",
+  "link": "https://www.nbcnews.com/business/business-news/unemployment-insurance-websites-several-states-suspected-cyberattack-rcna613867",
+  "snippet": "Labor department systems supporting unemployment benefits were unavailable in at least ​nine states: Texas, Maryland, New Jersey, Missouri, Wisconsin,..."
+ },
+ {
+  "id": "54d3a8ea51",
+  "title": "Unemployment insurance websites down in several US states after suspected cyberattack",
+  "source": "Reuters",
+  "date": "3 hours ago",
+  "first": "2026-12-10T19:55+01:00",
+  "link": "https://www.reuters.com/legal/litigation/unemployment-insurance-websites-down-several-us-states-after-suspected-2026-12-10/",
+  "snippet": "Unemployment insurance websites in at least eight ‌US states were offline on Wednesday, with two states blaming cybersecurity incidents and federal..."
+ },
+ {
+  "id": "0ba1c0ff84",
+  "title": "UK unveils National Cyber Action Plan to counter state-backed cyberattacks, ransomware and emerging AI-enabled threats",
+  "source": "Industrial Cyber",
+  "date": "3 hours ago",
+  "first": "2026-12-10T19:55+01:00",
+  "link": "https://industrialcyber.co/regulation-standards-and-compliance/uk-unveils-national-cyber-action-plan-to-counter-state-backed-cyberattacks-ransomware-and-emerging-ai-enabled-threats/",
+  "snippet": "The U.K. government launched its National Cyber Action Plan, outlining more than 40 measures to strengthen national cyber defenses against state-backed..."
+ },
+ {
+  "id": "6adb1d8351",
+  "title": "Data breach hits thousands in cyberattack on S.C. unemployment system",
+  "source": "WRDW",
+  "date": "22 minutes ago",
+  "first": "2026-12-10T19:55+01:00",
+  "link": "https://www.wrdw.com/2026/12/10/data-breach-hits-thousands-cyberattack-sc-unemployment-system/",
+  "snippet": "South Carolina's unemployment tax portal was twice taken offline over the past week to block cyber intrusions that are part of a broader wave."
+ },
+ {
+  "id": "fc8150cb31",
+  "title": "Nestlé confirms cyberattack impacting customer, partner data",
+  "source": "BleepingComputer",
+  "date": "5 hours ago",
+  "first": "2026-12-10T19:55+01:00",
+  "link": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+  "snippet": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners."
+ },
+ {
+  "id": "e4915617cb",
+  "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
+  "source": "The Record from Recorded Future News",
+  "date": "4 hours ago",
+  "first": "2026-12-10T19:55+01:00",
+  "link": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
+  "snippet": "Two cybercrime groups claimed data breaches of food and beverage giant Nestlé. The Swiss company confirmed a data breach but did not offer more specifics."
+ },
+ {
+  "id": "fb331cdf49",
+  "title": "Maryland's unemployment portal goes offline in nationwide cyberattack",
+  "source": "WBAL-TV",
+  "date": "6 hours ago",
+  "first": "2026-12-10T19:55+01:00",
+  "link": "https://www.wbaltv.com/article/maryland-beacon-unemployment-portal-offline-cyberattack/74662513",
+  "snippet": "Maryland's online unemployment insurance portal, known as BEACON, is down because of a nationwide cyberattack."
+ },
+ {
+  "id": "9cde449376",
+  "title": "Cyberattack targets New Jersey’s unemployment system",
+  "source": "New Jersey Monitor",
+  "date": "19 minutes ago",
+  "first": "2026-12-10T19:55+01:00",
+  "link": "https://newjerseymonitor.com/2026/12/10/new-jersey-unemployment-cyberattack/",
+  "snippet": "The state took down online benefit application portals on Dec. 2 after officials spotted unusual activity in the programs' sign-in system."
+ },
+ {
   "id": "646f6f69fd",
   "title": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
   "source": "SECURITY.COM",
@@ -259,95 +349,5 @@
   "first": "2026-12-08T05:37+01:00",
   "link": "https://boisedev.com/news/2026/12/07/local-tax-prep-firm-reports-data-breach-that-affected-thousands-of-clients/",
   "snippet": "Just ahead of tax filing season, a local company is letting clients know that their personal information could have made it into the hands of bad actors."
- },
- {
-  "id": "da4de0ad5f",
-  "title": "South Korean battery maker LGES partially resumes production after cyberattack",
-  "source": "Reuters",
-  "date": "6 hours ago",
-  "first": "2026-12-07T15:13+01:00",
-  "link": "https://www.reuters.com/world/asia-pacific/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack-2026-12-07/",
-  "snippet": "South ‌Korean battery maker LG Energy Solution (LGES) said on Monday it had resumed production at 7 of its 15 facilities worldwide after a cyberattack..."
- },
- {
-  "id": "a6cc0fc5e8",
-  "title": "South Korea’s LG battery plants hit by cyberattack: What we know",
-  "source": "Al Jazeera",
-  "date": "4 hours ago",
-  "first": "2026-12-07T15:13+01:00",
-  "link": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know",
-  "snippet": "The incident comes amid a wave of global attacks as AI advances increase vulnerabilities worldwide."
- },
- {
-  "id": "061caf6ca8",
-  "title": "Battery Maker LG Energy Halts Global Output After Cyberattack",
-  "source": "Bloomberg.com",
-  "date": "7 hours ago",
-  "first": "2026-12-07T15:13+01:00",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-07/lg-energy-halts-all-global-output-after-cyberattack-shares-drop",
-  "snippet": "South Korean battery maker LG Energy Solution Ltd. resumed production at around half of its global facilities after halting output due to a cyberattack,..."
- },
- {
-  "id": "4df7c60d90",
-  "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
-  "source": "The Record from Recorded Future News",
-  "date": "1 hour ago",
-  "first": "2026-12-07T15:13+01:00",
-  "link": "https://therecord.media/lg-energy-cyberattack-factories",
-  "snippet": "South Korean battery giant LG Energy Solution said it is gradually resuming production at its factories after a cyberattack forced the company to halt..."
- },
- {
-  "id": "d3d95ed5da",
-  "title": "Mixpanel Resets Credentials in Response to Cyberattack",
-  "source": "SecurityWeek",
-  "date": "2 hours ago",
-  "first": "2026-12-07T15:13+01:00",
-  "link": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
-  "snippet": "Mixpanel has signed out users and reset credentials in response to a cyberattack exploiting third-party, open source software."
- },
- {
-  "id": "33081f2df2",
-  "title": "LG Energy Solution Cyberattack Shows No Factory Is Safe",
-  "source": "Cyber Magazine",
-  "date": "3 hours ago",
-  "first": "2026-12-07T15:13+01:00",
-  "link": "https://cybermagazine.com/news/lg-energy-solution-cyberattack-shows-no-factory-is-safe",
-  "snippet": "Tessero's Tibor Katona says the LG Energy Solution cyberattack was like \"a power cut hitting every factory at once\" as seven of 15 plants restart."
- },
- {
-  "id": "ae7968f758",
-  "title": "LG Energy Solution Suspends Global Production After Suspected Cyberattack",
-  "source": "WSJ",
-  "date": "7 hours ago",
-  "first": "2026-12-07T15:13+01:00",
-  "link": "https://www.wsj.com/business/autos/lg-energy-solution-suspends-global-production-after-suspected-cyberattack-fa988b14",
-  "snippet": "The company has yet to set a date for resuming operations."
- },
- {
-  "id": "edb1af59bf",
-  "title": "DoorDash data breach exposes customers' delivery addresses, phone numbers",
-  "source": "CT Insider",
-  "date": "21 minutes ago",
-  "first": "2026-12-07T15:13+01:00",
-  "link": "https://www.ctinsider.com/news/article/doordash-data-breach-email-address-ct-22568375.php",
-  "snippet": "DoorDash customers may have had their personal information exposed in a November data breach. The food delivery company announced that it discovered that..."
- },
- {
-  "id": "615ac2f8fe",
-  "title": "NRG Energy discloses data breach exposing customer information",
-  "source": "BleepingComputer",
-  "date": "3 hours ago",
-  "first": "2026-12-07T15:13+01:00",
-  "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-  "snippet": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers."
- },
- {
-  "id": "b1ebbb9fba",
-  "title": "Cyberattack on LG Energy Solution triggers immediate global production halt",
-  "source": "Energy-Storage.News",
-  "date": "6 hours ago",
-  "first": "2026-12-07T15:13+01:00",
-  "link": "https://www.energy-storage.news/cyberattack-on-lg-energy-solution-triggers-immediate-global-production-halt/",
-  "snippet": "LG Energy Solution (LG ES) suspended production activities “at all global manufacturing sites” today, following a cyberattack."
  }
 ]
