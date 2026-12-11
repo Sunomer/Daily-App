@@ -1,5 +1,95 @@
 [
  {
+  "id": "a6485bbec6",
+  "title": "Czech ministry pulls services after serious cyberattack, but retains control of systems",
+  "source": "Reuters",
+  "date": "6 hours ago",
+  "first": "2026-12-11T21:06+01:00",
+  "link": "https://www.reuters.com/technology/czech-interior-ministry-faces-cyberattack-takes-websites-offline-2026-12-10/",
+  "snippet": "The Czech Interior Ministry on Friday was ‌working to restore systems it took offline after detecting a \"very serious and forceful\" cyberattack that forced..."
+ },
+ {
+  "id": "5075091346",
+  "title": "Kansas Department of Labor grapples with suspected AI-enabled cyberattack",
+  "source": "Kansas Reflector",
+  "date": "1 hour ago",
+  "first": "2026-12-11T21:06+01:00",
+  "link": "https://kansasreflector.com/2026/12/11/kansas-department-of-labor-grapples-with-suspected-ai-enabled-cyberattack/",
+  "snippet": "Kansas' unemployment insurance portal remains offline in wake of cyberattack on state agency computer systems in as many as 17 states."
+ },
+ {
+  "id": "5af6f03e9e",
+  "title": "401(k) cyberattack locks millions out of Principal Financial accounts",
+  "source": "Insurance Business",
+  "date": "6 hours ago",
+  "first": "2026-12-11T21:06+01:00",
+  "link": "https://www.insurancebusinessmag.com/us/news/benefits/401k-cyberattack-locks-millions-out-of-principal-financial-accounts-600838.aspx",
+  "snippet": "A security breach at one of America's biggest retirement recordkeepers disrupts employee benefits access nationwide."
+ },
+ {
+  "id": "247f543753",
+  "title": "Gov. Wes Moore addresses Maryland's response to unemployment system cyberattack",
+  "source": "CBS News",
+  "date": "1 hour ago",
+  "first": "2026-12-11T21:06+01:00",
+  "link": "https://www.cbsnews.com/baltimore/news/governor-wes-moore-marylands-response-unemployment-system-cyberattack/",
+  "snippet": "Maryland Gov. Wes Moore is addressing the state's response to a cyber incident that forced its unemployment insurance portal offline and discuss efforts to..."
+ },
+ {
+  "id": "3049ecb46a",
+  "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
+  "source": "SecurityWeek",
+  "date": "8 hours ago",
+  "first": "2026-12-11T21:06+01:00",
+  "link": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
+  "snippet": "Authorities dismantled the Chaos ransomware infrastructure and arrested four suspected members of the hacking group."
+ },
+ {
+  "id": "1b0f32b166",
+  "title": "'State of emergency': Moore responds to Maryland unemployment cyberattack",
+  "source": "WMAR 2 News Baltimore",
+  "date": "26 minutes ago",
+  "first": "2026-12-11T21:06+01:00",
+  "link": "https://www.wmar2news.com/local/state-of-emergency-cyberattack-maryland-unemployment-system-dec-10-2026",
+  "snippet": "Gov. Wes Moore declared a state of emergency after a cyberattack took Maryland's BEACON unemployment portal offline, with no timeline to return."
+ },
+ {
+  "id": "ce6661d718",
+  "title": "Accumedic Data Breach Affects Multiple New York Mental Health Providers",
+  "source": "The HIPAA Journal",
+  "date": "2 hours ago",
+  "first": "2026-12-11T21:06+01:00",
+  "link": "https://www.hipaajournal.com/accumedic-computer-systems-data-breach/",
+  "snippet": "Accumedic Computer Systems, Inc., a provider of electronic medical record software and practice management systems, has reported a cybersecurity incident A..."
+ },
+ {
+  "id": "933132945a",
+  "title": "NMCV Business Data Breach? Attorneys Investigate Hackers' Claims",
+  "source": "ClassAction.org",
+  "date": "4 hours ago",
+  "first": "2026-12-11T21:06+01:00",
+  "link": "https://www.classaction.org/data-breach-lawsuits/nmcv-business-december-2026",
+  "snippet": "Suspect your information could have been exposed in the alleged NMCV Business data breach? Read more about the possible attack and what you can do."
+ },
+ {
+  "id": "ca68ad18c8",
+  "title": "South Portland targeted by cybercriminal group in attempted ransomware attack",
+  "source": "WGME",
+  "date": "6 hours ago",
+  "first": "2026-12-11T21:06+01:00",
+  "link": "https://wgme.com/news/local/south-portland-targeted-by-cybercriminal-group-in-attempted-ransomware-attack-maine-crime-scammers-data-break-cybersecurity",
+  "snippet": "South Portland shut down its network after a Nov. 14 ransomware attempt. Most data was unaffected and no ransom was paid. A forensic review is underway to..."
+ },
+ {
+  "id": "1dfdba323e",
+  "title": "Metrocare confirms data breach impacting more than 17K patients",
+  "source": "WFAA",
+  "date": "1 hour ago",
+  "first": "2026-12-11T21:06+01:00",
+  "link": "https://www.wfaa.com/article/news/health/metrocare-confirms-data-breach-impacting-more-than-17k-patients/287-d44111cc-2167-4046-bc64-01a8e8dbd03b",
+  "snippet": "DALLAS — Dallas' largest provider of mental health services confirmed that personal data from patients was accessed in a data breach in October."
+ },
+ {
   "id": "32966ec76a",
   "title": "Nestlé Data Breached in Latest Cyberattack to Hit Corporate Giants",
   "source": "WSJ",
@@ -259,95 +349,5 @@
   "first": "2026-12-08T22:34+01:00",
   "link": "https://mashable.com/tech/doordash-cyberattack-how-to-check-if-data-exposed",
   "snippet": "DoorDash's AI-assisted data breach may have exposed millions of email addresses. Here's how to check if yours was."
- },
- {
-  "id": "2352badf66",
-  "title": "Cook County cyberattack news: Ransomware attack raises questions about Cook County court system cybersecurity, recovery timeline",
-  "source": "ABC7 Chicago",
-  "date": "4 hours ago",
-  "first": "2026-12-08T05:37+01:00",
-  "link": "https://abc7chicago.com/post/cook-county-cyberattack-news-ransomware-attack-raises-questions-court-system-cybersecurity-recovery-timeline/20129691/",
-  "snippet": "The prolonged outage of the Cook County court system after a ransomware attack is prompting new questions about cybersecurity protections."
- },
- {
-  "id": "61ccefbb5c",
-  "title": "Cyberattacks hit global companies from factory floors to IPO",
-  "source": "Reuters",
-  "date": "6 hours ago",
-  "first": "2026-12-08T05:37+01:00",
-  "link": "https://www.reuters.com/legal/litigation/cyberattacks-hamper-asia-inc-factory-floors-ipo-plans-2026-12-07/",
-  "snippet": "Cyberattacks forced a ​South Korean battery maker to halt production, a Japanese software firm to scrap its listing plans and a South African ‌logistics..."
- },
- {
-  "id": "5c8c2507c3",
-  "title": "Nestlé Cyberattack Probe Latest in Growing List of Corporate Breaches",
-  "source": "Newsweek",
-  "date": "2 hours ago",
-  "first": "2026-12-08T05:37+01:00",
-  "link": "https://www.newsweek.com/nestle-cyberattack-probe-latest-in-growing-list-of-corporate-breaches-12802480",
-  "snippet": "Nestlé investigates a possible cyberattack after an $80 million ransomware demand, as corporate data breaches mount worldwide."
- },
- {
-  "id": "4042ecc267",
-  "title": "Woolworths Shuts Online Shopping After Second Cyberattack",
-  "source": "Bloomberg.com",
-  "date": "40 minutes ago",
-  "first": "2026-12-08T05:37+01:00",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-08/woolworths-shuts-online-shopping-after-second-cyberattack",
-  "snippet": "Woolworths Group Ltd., Australia's biggest supermarket chain, has temporarily shut down online shopping as it investigates a second cyber-attack in less..."
- },
- {
-  "id": "e15aeb7109",
-  "title": "AGCO Says Cyberattack Will Affect Upcoming Earnings",
-  "source": "Barron's",
-  "date": "5 hours ago",
-  "first": "2026-12-08T05:37+01:00",
-  "link": "https://www.barrons.com/articles/agco-cyberattack-earnings-stock-c529eda3",
-  "snippet": "The farm equipment company has had a tough year, lowering guidance due to the effects of U.S. tariff policies."
- },
- {
-  "id": "2c7d0c07b2",
-  "title": "Illinois Central College employees impacted by data breach",
-  "source": "WEEK / 25 News Now",
-  "date": "3 hours ago",
-  "first": "2026-12-08T05:37+01:00",
-  "link": "https://www.25newsnow.com/2026/12/08/illinois-central-college-employees-impacted-by-data-breach/",
-  "snippet": "Employees at Illinois Central College have been warned about a data incident, impacting their personal information."
- },
- {
-  "id": "897fabb270",
-  "title": "Roche investigates suspected cyberattack claimed by emerging group linked to ShinyHunters",
-  "source": "Cybersecurity Dive",
-  "date": "12 hours ago",
-  "first": "2026-12-08T05:37+01:00",
-  "link": "https://www.cybersecuritydive.com/news/roche-investigates-cyberattack-group-link-ShinyHunters/876535/",
-  "snippet": "Roche, a global pharmaceutical company based in Switzerland, is investigating a possible cyberattack after a financially motivated threat group,..."
- },
- {
-  "id": "72aff15371",
-  "title": "Cyberattack halts LG Energy Solution plants worldwide",
-  "source": "upi",
-  "date": "6 hours ago",
-  "first": "2026-12-08T05:37+01:00",
-  "link": "https://www.upi.com/Top_News/World-News/2026/12/07/cyberattack-lg-energy-solution/5821796684122/",
-  "snippet": "A cyberattack halted LG Energy Solution's global production, raising supply chain concerns as other companies reported suspected cyber intrusions."
- },
- {
-  "id": "36f4d61416",
-  "title": "Minnesota authorizes disaster aid to help county recoup from pair of ransomware attacks",
-  "source": "StateScoop",
-  "date": "12 hours ago",
-  "first": "2026-12-08T05:37+01:00",
-  "link": "https://statescoop.com/minnesota-authorizes-disaster-aid-to-help-county-recoup-from-pair-of-ransomware-attacks/",
-  "snippet": "The assistance will not help cover the costs of the ransom paid by Winona County to cyber criminals to help restore its services."
- },
- {
-  "id": "3bff448a3c",
-  "title": "Local tax prep firm reports data breach affecting thousands of customers",
-  "source": "Boise Dev",
-  "date": "9 hours ago",
-  "first": "2026-12-08T05:37+01:00",
-  "link": "https://boisedev.com/news/2026/12/07/local-tax-prep-firm-reports-data-breach-that-affected-thousands-of-clients/",
-  "snippet": "Just ahead of tax filing season, a local company is letting clients know that their personal information could have made it into the hands of bad actors."
  }
 ]
