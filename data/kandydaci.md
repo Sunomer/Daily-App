@@ -1,9 +1,42 @@
 # Kandydaci – radar ofert logistyki
 
-Ostatni przebieg: 2026-12-10 21:39 (Europe/Warsaw), 2026-12-10T20:42Z UTC
-LinkedIn: 0 kandydatów, 1 zapytań, błędy: „optymalizacja procesów logistycznych”: HTTP 429
+Ostatni przebieg: 2026-12-11 22:45 (Europe/Warsaw), 2026-12-11T21:48Z UTC
+LinkedIn: 33 kandydatów, 9 zapytań, błędy: brak
 SerpAPI: 0 kandydatów, 2 wyszukiwań Google (Google Jobs wyłączony), błędy: brak
-Łącznie: 0 kandydatów
+Łącznie: 33 kandydatów
 
 Format: id | stanowisko | firma | lokalizacja | data | wynagrodzenie | źródło | pierwszy raz | treść: tak/nie | link
 
+linkedin-4490426232 | Koordynator/ka ds. Projektów w Dziale Dystrybucji | Poczta Polska S. A. | Warszawa | 2026-12-11 | - | LinkedIn | 2026-11-17 | treść: tak | https://pl.linkedin.com/jobs/view/koordynator-ka-ds-projekt%C3%B3w-w-dziale-dystrybucji-at-poczta-polska-s-a-4490426232
+linkedin-4499174944 | Business Development Manager Merchant Logistics (f/m/x) | AUTO1 Group | Warszawa | 2026-12-11 | - | LinkedIn | 2026-12-11 | treść: tak | https://pl.linkedin.com/jobs/view/business-development-manager-merchant-logistics-f-m-x-at-auto1-group-4499174944
+linkedin-4501388984 | Senior Logistics & Transportation Analyst | Capgemini | Warszawa | 2026-12-11 | - | LinkedIn | 2026-12-11 | treść: tak | https://pl.linkedin.com/jobs/view/senior-logistics-transportation-analyst-at-capgemini-4501388984
+linkedin-4501387416 | Supply Chain Planning Director | Reckitt | Warszawa | 2026-12-11 | - | LinkedIn | 2026-12-11 | treść: nie | https://pl.linkedin.com/jobs/view/supply-chain-planning-director-at-reckitt-4501387416
+linkedin-4499875422 | Starszy Konsultant ds. Systemów Magazynowych (k/m) | DHL Supply Chain | Warszawa | 2026-12-11 | - | LinkedIn | 2026-12-08 | treść: tak | https://pl.linkedin.com/jobs/view/starszy-konsultant-ds-system%C3%B3w-magazynowych-k-m-at-dhl-supply-chain-4499875422
+linkedin-4499146911 | Senior Strategy & Operations Specialist | Talent Place | Warszawa | 2026-12-11 | - | LinkedIn | 2026-12-11 | treść: tak | https://pl.linkedin.com/jobs/view/senior-strategy-operations-specialist-at-talent-place-4499146911
+linkedin-4501504321 | Logistics & Transportation Analyst with Portuguese | Capgemini | Warszawa | 2026-12-11 | - | LinkedIn | 2026-12-11 | treść: tak | https://pl.linkedin.com/jobs/view/logistics-transportation-analyst-with-portuguese-at-capgemini-4501504321
+linkedin-4501386240 | Regional Operations Expert | Red Bull | Warszawa | 2026-12-11 | - | LinkedIn | 2026-12-11 | treść: nie | https://pl.linkedin.com/jobs/view/regional-operations-expert-at-red-bull-4501386240
+linkedin-4500113978 | Team Leader | UPS | Warszawa | 2026-12-11 | - | LinkedIn | 2026-12-11 | treść: tak | https://pl.linkedin.com/jobs/view/team-leader-at-ups-4500113978
+linkedin-4500158389 | Asystentka/Asystent ds. optymalizacji procesów | Develey Polska Sp. z o.o. | Warszawa | 2026-12-11 | - | LinkedIn | 2026-12-11 | treść: tak | https://pl.linkedin.com/jobs/view/asystentka-asystent-ds-optymalizacji-proces%C3%B3w-at-develey-polska-sp-z-o-o-4500158389
+linkedin-4484106411 | Robotic Process Automation Business Analyst (M/F/D) | DSV - Global Transport and Logistics | Warszawa | 2026-12-11 | - | LinkedIn | 2026-10-29 | treść: tak | https://pl.linkedin.com/jobs/view/robotic-process-automation-business-analyst-m-f-d-at-dsv-global-transport-and-logistics-4484106411
+linkedin-4500143771 | Dyrektor Operacyjny / Chief Operating Officer -Przemysł kosmetyczny i wyroby medyczne | MG Evolution® Manufacturer of Cosmetics and Medical Devices Poland | Warszawa i okolice | 2026-12-11 | - | LinkedIn | 2026-12-11 | treść: tak | https://pl.linkedin.com/jobs/view/dyrektor-operacyjny-chief-operating-officer-przemys%C5%82-kosmetyczny-i-wyroby-medyczne-at-mg-evolution%C2%AE-factory-of-cosmetics-and-medical-devices-4500143771
+linkedin-4500175710 | Specjalista ds. SYNCHRO (k/m) | TRUMPF w Polsce | Zielonka | 2026-12-11 | - | LinkedIn | 2026-12-11 | treść: tak | https://pl.linkedin.com/jobs/view/specjalista-ds-synchro-k-m-at-trumpf-w-polsce-4500175710
+linkedin-4499154345 | Business Process Management & Transformation Specialist (m/f/d) | ZF Group | Warszawa | 2026-12-11 | - | LinkedIn | 2026-12-11 | treść: nie | https://pl.linkedin.com/jobs/view/business-process-management-transformation-specialist-m-f-d-at-zf-group-4499154345
+linkedin-4493812186 | Logistic Operator | Alstom | Nadarzyn | 2026-12-11 | - | LinkedIn | 2026-11-26 | treść: tak | https://pl.linkedin.com/jobs/view/logistic-operator-at-alstom-4493812186
+linkedin-4500154227 | Process Engineer | Solaris Laser S.A. | Warszawa | 2026-12-11 | - | LinkedIn | 2026-12-11 | treść: tak | https://pl.linkedin.com/jobs/view/process-engineer-at-solaris-laser-sp-z-o-o-4500154227
+linkedin-4472191412 | IT Supply Chain Talent Development Program | Procter & Gamble | Warszawa | 2026-12-11 | - | LinkedIn | 2026-12-11 | treść: tak | https://pl.linkedin.com/jobs/view/it-supply-chain-talent-development-program-at-procter-gamble-4472191412
+linkedin-4491152884 | CX Operations Implementation Manager | Too Good To Go | Warszawa | 2026-12-11 | - | LinkedIn | 2026-11-17 | treść: tak | https://pl.linkedin.com/jobs/view/cx-operations-implementation-manager-at-too-good-to-go-4491152884
+linkedin-4499157350 | Global Product Packaging Coordinator | ZF Group | Warszawa | 2026-12-11 | - | LinkedIn | 2026-12-11 | treść: nie | https://pl.linkedin.com/jobs/view/global-product-packaging-coordinator-at-zf-group-4499157350
+linkedin-4500151349 | Koordynator procesów zarządzania jakością i wdrażania oprogramowania | IT Factory | Warszawa | 2026-12-11 | - | LinkedIn | 2026-12-11 | treść: tak | https://pl.linkedin.com/jobs/view/koordynator-proces%C3%B3w-zarz%C4%85dzania-jako%C5%9Bci%C4%85-i-wdra%C5%BCania-oprogramowania-at-it-factory-4500151349
+linkedin-4490661826 | Koordynator ds. technicznych | Cushman & Wakefield | Warszawa | 2026-12-11 | - | LinkedIn | 2026-12-11 | treść: tak | https://pl.linkedin.com/jobs/view/koordynator-ds-technicznych-at-cushman-wakefield-4490661826
+linkedin-4500144954 | Store Development & Maintenance Coordinator | Lovisa Pty Ltd | Warszawa | 2026-12-11 | - | LinkedIn | 2026-12-11 | treść: nie | https://pl.linkedin.com/jobs/view/store-development-maintenance-coordinator-at-lovisa-pty-ltd-4500144954
+linkedin-4492411658 | Product Enablement Senior Associate - FRRA Innovation | JPMorganChase | Warszawa | 2026-12-11 | - | LinkedIn | 2026-11-19 | treść: tak | https://pl.linkedin.com/jobs/view/product-enablement-senior-associate-frra-innovation-at-jpmorganchase-4492411658
+linkedin-4499410767 | Import/Export Operations Specialist | NCH | Warszawa | 2026-12-11 | - | LinkedIn | 2026-12-08 | treść: tak | https://pl.linkedin.com/jobs/view/import-export-operations-specialist-at-nch-4499410767
+linkedin-4371511021 | SAP Retail Consultant (K/M/X) | Levi Strauss & Co. | Warszawa | 2026-12-11 | - | LinkedIn | 2026-12-11 | treść: nie | https://pl.linkedin.com/jobs/view/sap-retail-consultant-k-m-x-at-levi-strauss-co-4371511021
+linkedin-4499153303 | Junior Transportation Specialist | Georg Fischer | Warszawa | 2026-12-11 | - | LinkedIn | 2026-12-11 | treść: nie | https://pl.linkedin.com/jobs/view/junior-transportation-specialist-at-georg-fischer-4499153303
+linkedin-4501395567 | Logistics & Transportation Analyst with Spanish | Capgemini | Warszawa | 2026-12-11 | - | LinkedIn | 2026-12-11 | treść: tak | https://pl.linkedin.com/jobs/view/logistics-transportation-analyst-with-spanish-at-capgemini-4501395567
+linkedin-4499173461 | Material Planner | Alstom | Nadarzyn | 2026-12-11 | - | LinkedIn | 2026-12-11 | treść: tak | https://pl.linkedin.com/jobs/view/material-planner-at-alstom-4499173461
+linkedin-4500121817 | Customer Spare Parts Coordinator | TCL Electronics Europe | Ożarów Mazowiecki | 2026-12-11 | - | LinkedIn | 2026-12-11 | treść: nie | https://pl.linkedin.com/jobs/view/customer-spare-parts-coordinator-at-tcl-electronics-europe-4500121817
+linkedin-4501516573 | Dyspozytorka / Dyspozytor Ruchu Kolejowego (M/K) | Silva Sp. z o.o. | Warszawa | 2026-12-11 | - | LinkedIn | 2026-12-11 | treść: nie | https://pl.linkedin.com/jobs/view/dyspozytorka-dyspozytor-ruchu-kolejowego-m-k-at-silva-sp-z-o-o-4501516573
+linkedin-4499161133 | Spedytor międzynarodowy LTL / prowadzenie aut / transport liniowy | MPR Cargo sp. z o.o. | Mińsk Mazowiecki | 2026-12-11 | - | LinkedIn | 2026-12-11 | treść: tak | https://pl.linkedin.com/jobs/view/spedytor-mi%C4%99dzynarodowy-ltl-prowadzenie-aut-transport-liniowy-at-mpr-cargo-sp-z-o-o-4499161133
+linkedin-4501373866 | Starszy magazynier (m/k) | Talent Partners | Warszawa | 2026-12-11 | - | LinkedIn | 2026-12-11 | treść: nie | https://pl.linkedin.com/jobs/view/starszy-magazynier-m-k-at-talent-partners-4501373866
+linkedin-4499162401 | Junior Specialist (Displays Operations) | Hays | Warszawa | 2026-12-11 | - | LinkedIn | 2026-12-11 | treść: tak | https://pl.linkedin.com/jobs/view/junior-specialist-displays-operations-at-hays-4499162401
