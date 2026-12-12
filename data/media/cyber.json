@@ -1,5 +1,95 @@
 [
  {
+  "id": "ec544206a0",
+  "title": "Cyberattack onslaught has companies shuffling staff and racing to hire",
+  "source": "CNBC",
+  "date": "7 hours ago",
+  "first": "2026-12-12T19:55+01:00",
+  "link": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
+  "snippet": "Cybersecurity teams are working overtime to keep up with nonstop demand as AI threats proliferate. Security software vendor Sophos has 12 open roles on its..."
+ },
+ {
+  "id": "8ce9bd6c9e",
+  "title": "Data breaches hit European budget airlines including Ryanair and Jet2",
+  "source": "Reuters",
+  "date": "3 hours ago",
+  "first": "2026-12-12T19:55+01:00",
+  "link": "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/",
+  "snippet": "The personal data of more than ​575000 passengers was stolen in cyberattacks reported on Friday by three budget airlines operating in ‌Europe — Ryanair..."
+ },
+ {
+  "id": "ace9ba3f5b",
+  "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+  "source": "BBC",
+  "date": "8 hours ago",
+  "first": "2026-12-12T19:55+01:00",
+  "link": "https://www.bbc.com/news/articles/cwgkl47djn35o",
+  "snippet": "Ryanair said the data breach was on about 500000 passengers while Jet2 said 75000 customers had their \"limited personal data\" impacted."
+ },
+ {
+  "id": "5cf0987378",
+  "title": "Maryland issues state of emergency for unemployment cyberattack",
+  "source": "WBAL-TV",
+  "date": "15 hours ago",
+  "first": "2026-12-12T19:55+01:00",
+  "link": "https://www.wbaltv.com/article/maryland-unemployment-portal-cyberattack-governor-responds/74675403",
+  "snippet": "Maryland Gov. Wes Moore signs a state of emergency to address a nationwide cyberattack that impacted the unemployment insurance website portal."
+ },
+ {
+  "id": "a8af4cf98d",
+  "title": "Data breach hits European airlines including Ryanair, Wizz Air",
+  "source": "South China Morning Post",
+  "date": "7 hours ago",
+  "first": "2026-12-12T19:55+01:00",
+  "link": "https://www.scmp.com/news/world/europe/article/3377840/data-breach-hits-european-airlines-including-ryanair-wizz-air",
+  "snippet": "The personal data ⁠of more than 575,000 passengers was stolen in cyberattacks reported on Friday at three budget airlines operating in Europe – Ryanair,..."
+ },
+ {
+  "id": "293888bd62",
+  "title": "Poland’s LOT airline hit by data breach as cyberattacks target European carriers",
+  "source": "TVP World",
+  "date": "4 hours ago",
+  "first": "2026-12-12T19:55+01:00",
+  "link": "https://tvpworld.com/97010836/polands-lot-airline-suffers-data-breach-after-cyberattack",
+  "snippet": "Poland's flag carrier LOT has suffered a data breach following a cyberattack on an external service provider, in the latest in a series of cybersecurity..."
+ },
+ {
+  "id": "9358dbb278",
+  "title": "Half a million passengers' data potentially breached in cyberattack on budget airliners",
+  "source": "Fox Business",
+  "date": "55 minutes ago",
+  "first": "2026-12-12T19:55+01:00",
+  "link": "https://www.foxbusiness.com/technology/half-million-passengers-data-potentially-breached-cyberattack-budget-airliners",
+  "snippet": "Ryanair, Wizz Air and Jet2 confirmed a data breach compromised passenger data after hackers accessed third-party payment processor APEXX Global,..."
+ },
+ {
+  "id": "d39a5d4bbf",
+  "title": "EVE Online data breach exposes players' real-world identities",
+  "source": "BleepingComputer",
+  "date": "1 hour ago",
+  "first": "2026-12-12T19:55+01:00",
+  "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+  "snippet": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their..."
+ },
+ {
+  "id": "fdc57d8cdc",
+  "title": "Moore declares state of emergency after cyberattack on MD site",
+  "source": "Maryland Daily Record",
+  "date": "7 hours ago",
+  "first": "2026-12-12T19:55+01:00",
+  "link": "https://thedailyrecord.com/2026/12/12/moore-declares-emergency-ai-cyberattack-maryland-unemployment/",
+  "snippet": "Gov. Wes Moore declared a state of emergency after an AI-driven cyberattack targeted Maryland's unemployment insurance website."
+ },
+ {
+  "id": "dc7d10292e",
+  "title": "Alaska state government payment system taken down amid multi-state cyberattack",
+  "source": "Alaska Beacon",
+  "date": "19 hours ago",
+  "first": "2026-12-12T19:55+01:00",
+  "link": "https://alaskabeacon.com/2026/12/11/alaska-state-government-payment-system-taken-down-amid-multi-state-cyberattack/",
+  "snippet": "IRIS, the state's unified system for accounting, financial, procurement, payroll, and human resources, was disabled Friday."
+ },
+ {
   "id": "a6485bbec6",
   "title": "Czech ministry pulls services after serious cyberattack, but retains control of systems",
   "source": "Reuters",
@@ -178,176 +268,5 @@
   "first": "2026-12-10T19:55+01:00",
   "link": "https://newjerseymonitor.com/2026/12/10/new-jersey-unemployment-cyberattack/",
   "snippet": "The state took down online benefit application portals on Dec. 2 after officials spotted unusual activity in the programs' sign-in system."
- },
- {
-  "id": "646f6f69fd",
-  "title": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-  "source": "SECURITY.COM",
-  "date": "6 hours ago",
-  "first": "2026-12-09T18:22+01:00",
-  "link": "https://www.security.com/threat-intelligence/emperador-ransomware-pivots-affiliate",
-  "snippet": "Attackers used a breach at a financial services firm to reach an affiliated manufacturer, then prepared both for encryption at the same time."
- },
- {
-  "id": "16f1c9e6e3",
-  "title": "Britain says Iran highly likely behind cyberattack on UK company",
-  "source": "Reuters",
-  "date": "6 hours ago",
-  "first": "2026-12-09T18:22+01:00",
-  "link": "https://www.reuters.com/world/europe/uk-security-minister-says-iran-highly-likely-behind-cyberattack-july-2026-12-09/",
-  "snippet": "British security minister Dan Jarvis said on Wednesday that ​Iranian state actors were \"highly likely\" to have been behind a cyberattack on industrial..."
- },
- {
-  "id": "1e7d384e34",
-  "title": "Munich Re slowly recovers from cyberattack that disrupted global systems",
-  "source": "Cybersecurity Dive",
-  "date": "23 minutes ago",
-  "first": "2026-12-09T18:22+01:00",
-  "link": "https://www.cybersecuritydive.com/news/munich-re-recovers-cyberattack-disrupted-global-systems/876831/",
-  "snippet": "German prosecutors opened a criminal inquiry into the incident at the reinsurance giant."
- },
- {
-  "id": "6084a599a1",
-  "title": "CYTUR identifies growing ransomware risks, exposed satellite systems, network segmentation gaps across maritime",
-  "source": "Industrial Cyber",
-  "date": "5 hours ago",
-  "first": "2026-12-09T18:22+01:00",
-  "link": "https://industrialcyber.co/reports/cytur-identifies-growing-ransomware-risks-exposed-satellite-systems-network-segmentation-gaps-across-maritime/",
-  "snippet": "Maritime ransomware attacks targeting shipping lines, ports and shipyards surged 224% in 2026, rising from 21 to 68 incidents, as cyber threats increasingly..."
- },
- {
-  "id": "87d7cf84a5",
-  "title": "Delta Air Lines sued by customers after alleged data breach",
-  "source": "11Alive.com",
-  "date": "2 hours ago",
-  "first": "2026-12-09T18:22+01:00",
-  "link": "https://www.11alive.com/article/news/local/delta-air-lines-lawsuits-alleged-cybersecurity-incident/85-f5b609f0-49b9-4d3a-96a8-026d8b055782",
-  "snippet": "ATLANTA — Two lawsuits were filed against Delta after an alleged cyberattack and hackers threatening to release the personal information of the airline's..."
- },
- {
-  "id": "b70db87f49",
-  "title": "UK says Iranian state actors likely carried out July cyberattack that disrupted a British company",
-  "source": "WISN",
-  "date": "1 hour ago",
-  "first": "2026-12-09T18:22+01:00",
-  "link": "https://www.wisn.com/article/uk-july-cyberattack-disrupt-british-company/74647928",
-  "snippet": "The U.K. government said Wednesday that Iran likely carried out an international cyberattack in July that disrupted a British company."
- },
- {
-  "id": "9cd4fda425",
-  "title": "Japanese opposition party discloses data breach affecting hundreds of members",
-  "source": "The Record from Recorded Future News",
-  "date": "4 hours ago",
-  "first": "2026-12-09T18:22+01:00",
-  "link": "https://therecord.media/japan-cyberattack-political-party",
-  "snippet": "Japan's Democratic Party for the People (DPP) said hackers had stolen the personal information of nearly 900 of its members and supporters after exploiting..."
- },
- {
-  "id": "f0406893ae",
-  "title": "Medstreaming Settles Class Action Data Breach Lawsuit",
-  "source": "The HIPAA Journal",
-  "date": "1 hour ago",
-  "first": "2026-12-09T18:22+01:00",
-  "link": "https://www.hipaajournal.com/medstreaming-data-breach-settlement/",
-  "snippet": "Picis Clinical Solutions, Inc., doing business as Medstreaming, has agreed to settle a class action lawsuit stemming from a May 2025 cybersecurity..."
- },
- {
-  "id": "d6863ac53b",
-  "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
-  "source": "CNBC",
-  "date": "5 hours ago",
-  "first": "2026-12-09T18:22+01:00",
-  "link": "https://www.cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html",
-  "snippet": "Cyberattacks have snarled businesses around the world this week, including disrupting the initial public offering of a Japanese software firm,..."
- },
- {
-  "id": "3f58d59542",
-  "title": "Delta hit by cyberattack; lawsuits claim passport info exposed",
-  "source": "The Atlanta Journal-Constitution",
-  "date": "4 hours ago",
-  "first": "2026-12-08T22:34+01:00",
-  "link": "https://www.ajc.com/news/2026/12/delta-passport-data-breach-lawsuit/",
-  "snippet": "Delta Air Lines' weak security led to a cyberattack exposing around 433000 customer records, according to lawsuits filed in federal court in Atlanta."
- },
- {
-  "id": "00032581ff",
-  "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
-  "source": "SecurityWeek",
-  "date": "11 hours ago",
-  "first": "2026-12-08T22:34+01:00",
-  "link": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
-  "snippet": "Nestle is investigating a cyberattack as two hacking groups have claimed the theft of over 987000 employee and partner records."
- },
- {
-  "id": "a4adf45fc6",
-  "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-  "source": "BleepingComputer",
-  "date": "5 hours ago",
-  "first": "2026-12-08T22:34+01:00",
-  "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-  "snippet": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and..."
- },
- {
-  "id": "63d325b8a7",
-  "title": "JPMorgan investigating alleged data breach, finds no evidence of leak",
-  "source": "Reuters",
-  "date": "2 hours ago",
-  "first": "2026-12-08T22:34+01:00",
-  "link": "https://www.reuters.com/business/finance/jpmorgan-investigating-alleged-data-breach-finds-no-evidence-leak-2026-12-08/",
-  "snippet": "JPMorgan ​Chase said on Tuesday that ‌it is investigating social media claims that it had suffered a client data ​breach but has found no evidence ​to..."
- },
- {
-  "id": "2db393b216",
-  "title": "Nestlé cyberattack: What we know so far",
-  "source": "FoodNavigator.com",
-  "date": "11 hours ago",
-  "first": "2026-12-08T22:34+01:00",
-  "link": "https://www.foodnavigator.com/Article/2026/12/08/nestle-investigates-cyberattack-amid-ransom-claim/",
-  "snippet": "Nestlé investigates cybersecurity incident amid reports of $80m ransom demand. The food and beverage giant says operations remain unaffected, but questions..."
- },
- {
-  "id": "b9a55a56de",
-  "title": "NYCERS Hit by Ransomware Attack",
-  "source": "Chief Investment Officer",
-  "date": "1 hour ago",
-  "first": "2026-12-08T22:34+01:00",
-  "link": "https://www.ai-cio.com/news/nycers-hit-by-ransomware-attack/",
-  "snippet": "NYC Comptroller Mark Levine said the cyberattack hit one of its third-party vendors."
- },
- {
-  "id": "e4556b8a14",
-  "title": "Where things stand now 3 months after SPS cyberattack",
-  "source": "Western Mass News",
-  "date": "22 minutes ago",
-  "first": "2026-12-08T22:34+01:00",
-  "link": "https://www.westernmassnews.com/2026/12/08/where-things-stand-now-3-months-after-sps-cyberattack/",
-  "snippet": "SPRINGFIELD, Mass. (WGGB/WSHM) - Three months since a “Level 4″ cyberattack crippled Springfield Public Schools (SPS) and exposed the private data of..."
- },
- {
-  "id": "626370842d",
-  "title": "Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations",
-  "source": "The Record from Recorded Future News",
-  "date": "7 hours ago",
-  "first": "2026-12-08T22:34+01:00",
-  "link": "https://therecord.media/cyberattack-forces-paris-clinic-cancel-operations",
-  "snippet": "Clinique Bizet said in a notice to patients that all surgeries scheduled for Monday and Tuesday had been canceled. Reports said ransomware was the cause."
- },
- {
-  "id": "d778ecffec",
-  "title": "Climate Pros Data Breach? Attorneys Investigate Hackers' Claims",
-  "source": "ClassAction.org",
-  "date": "4 hours ago",
-  "first": "2026-12-08T22:34+01:00",
-  "link": "https://www.classaction.org/data-breach-lawsuits/climate-pros-december-2026",
-  "snippet": "Suspect your information could have been exposed in the alleged Climate Pros data breach? Learn more about the possible cyberattack and what you can do."
- },
- {
-  "id": "f304fe3ea9",
-  "title": "DoorDash cyberattack: How to check if your data was exposed",
-  "source": "Mashable",
-  "date": "1 hour ago",
-  "first": "2026-12-08T22:34+01:00",
-  "link": "https://mashable.com/tech/doordash-cyberattack-how-to-check-if-data-exposed",
-  "snippet": "DoorDash's AI-assisted data breach may have exposed millions of email addresses. Here's how to check if yours was."
  }
 ]
