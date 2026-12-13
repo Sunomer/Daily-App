@@ -1,5 +1,86 @@
 [
  {
+  "id": "3f1b16fdd7",
+  "title": "Alaska government payment system taken down as precaution amid multi-state cyberattack",
+  "source": "Anchorage Daily News",
+  "date": "5 hours ago",
+  "first": "2026-12-13T19:27+01:00",
+  "link": "https://www.adn.com/politics/2026/12/12/alaska-government-payment-system-taken-down-as-precaution-amid-multi-state-cyberattack/",
+  "snippet": "The servers that support IRIS were taken offline as soon as CGI detected suspicious activity,” said a policy adviser for the Department of Administration."
+ },
+ {
+  "id": "f04a459a02",
+  "title": "AARP sued over alleged data breach as members report increased spam calls, messages",
+  "source": "Top Class Actions",
+  "date": "3 hours ago",
+  "first": "2026-12-13T19:27+01:00",
+  "link": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/aarp-sued-over-alleged-data-breach-as-members-report-increased-spam-calls-messages/",
+  "snippet": "AARP is facing two class action lawsuits claiming the nonprofit failed to secure members' personal information before hackers allegedly broke into its..."
+ },
+ {
+  "id": "c7a79ec8f9",
+  "title": "Cyberattack on Polish home goods chain compromises data of 30,000 customers",
+  "source": "TVP World",
+  "date": "5 hours ago",
+  "first": "2026-12-13T19:27+01:00",
+  "link": "https://tvpworld.com/97021958/poland-30000-clients-affected-in-cyberattack-on-home-goods-retail-chain-jysk",
+  "snippet": "The data of 30,000 customers has been compromised in a cyberattack on Jysk, a major home goods chain in Poland. Hackers gained access to Jysk's online store..."
+ },
+ {
+  "id": "2ac3c04144",
+  "title": "Eve Online Data Breach Compromises Real Names Connected To Player Accounts",
+  "source": "Polygon.com",
+  "date": "3 hours ago",
+  "first": "2026-12-13T19:27+01:00",
+  "link": "https://www.polygon.com/eve-online-2026-data-breach/",
+  "snippet": "If you played Eve Online before 2019, your account was likely affected in a recent data breach that exposed players' emails and real names."
+ },
+ {
+  "id": "ca05ac5e3b",
+  "title": "Kansas Department of Labor grapples with suspected AI-enabled cyberattack",
+  "source": "HPPR",
+  "date": "5 hours ago",
+  "first": "2026-12-13T19:27+01:00",
+  "link": "https://www.hppr.org/hppr-news/2026-12-13/kansas-department-of-labor-grapples-with-suspected-ai-enabled-cyberattack",
+  "snippet": "TOPEKA — The Kansas Department of Labor's unemployment insurance benefits website remained offline Friday in response to “suspicious activity” linked to a..."
+ },
+ {
+  "id": "9bb1766787",
+  "title": "Cyberattacks are ravaging the world. And AI is just getting started",
+  "source": "CNN",
+  "date": "13 hours ago",
+  "first": "2026-12-13T19:27+01:00",
+  "link": "https://www.cnn.com/2026/12/13/tech/global-cyberattacks-ai-intl-hnk",
+  "snippet": "A surge in cyberattacks recently has disrupted government services and crippled the operations of major corporations across the globe, prompting urgent..."
+ },
+ {
+  "id": "befc7ad623",
+  "title": "Krybit Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+  "source": "SOCRadar",
+  "date": "10 hours ago",
+  "first": "2026-12-13T19:27+01:00",
+  "link": "https://socradar.io/free-tools/ransomware-intelligence/groups/krybit",
+  "snippet": "Description. KryBit is a financially motivated ransomware group that emerged in March 2026, offering a Ransomware-as-a-Service model where affiliates retain..."
+ },
+ {
+  "id": "38a415ee6e",
+  "title": "Samsung Data Breach: 10+ GB Leaked via Partner",
+  "source": "shattered.io",
+  "date": "9 hours ago",
+  "first": "2026-12-13T19:27+01:00",
+  "link": "https://shattered.io/samsung-data-breach-thousands-documents-10gb-outsourcing-partner-cloud-dec-13/",
+  "snippet": "Samsung Electronics is investigating a reported cyberattack that put thousands of internal work documents in outside hands, according to Digital Trends and..."
+ },
+ {
+  "id": "ac19360bed",
+  "title": "Hackers Steal Skier Data From Ticketing Company Used By 150 Ski Resorts",
+  "source": "Unofficial Networks",
+  "date": "2 hours ago",
+  "first": "2026-12-13T19:27+01:00",
+  "link": "https://unofficialnetworks.com/ski-ticketing-company-e-liberty-cyberattack-customer-data/",
+  "snippet": "Hackers took names, contact info and lift ticket details from Austrian ski ticketing firm e-Liberty, which serves about 150 resorts in Europe and Canada."
+ },
+ {
   "id": "ec544206a0",
   "title": "Cyberattack onslaught has companies shuffling staff and racing to hire",
   "source": "CNBC",
