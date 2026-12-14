@@ -1,5 +1,95 @@
 [
  {
+  "id": "2a82ce5f75",
+  "title": "Principal Financial cyberattack aftermath drags into second week",
+  "source": "Cybersecurity Dive",
+  "date": "3 hours ago",
+  "first": "2026-12-14T21:00+01:00",
+  "link": "https://www.cybersecuritydive.com/news/principal-financial-cyberattack-second-week-401k/877211/",
+  "snippet": "Employees at major companies including American Express and Fidelity National Financial can't access their 401(k) accounts."
+ },
+ {
+  "id": "82a4e3761c",
+  "title": "Ransomware group ‘Akira’ targeted in global operation",
+  "source": "Europol",
+  "date": "6 hours ago",
+  "first": "2026-12-14T21:00+01:00",
+  "link": "https://www.europol.europa.eu/media-press/newsroom/news/ransomware-group-akira-targeted-in-global-operation",
+  "snippet": "Actions across multiple jurisdictions lead to one arrest, infrastructure taken down and seizures of assets including cryptocurrency wallets."
+ },
+ {
+  "id": "fae12f6346",
+  "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
+  "source": "PBS",
+  "date": "7 hours ago",
+  "first": "2026-12-14T21:00+01:00",
+  "link": "https://www.pbs.org/newshour/world/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june",
+  "snippet": "British Prime Minister Andy Burnham said the U.K. is “almost certain” the FSB domestic security agency was responsible, calling it “the first Russian..."
+ },
+ {
+  "id": "c7e8b7d363",
+  "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
+  "source": "The Register",
+  "date": "5 hours ago",
+  "first": "2026-12-14T21:00+01:00",
+  "link": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408",
+  "snippet": "Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw."
+ },
+ {
+  "id": "02c8a8844e",
+  "title": "NASA, federal agencies hit in AI-powered cyberattack campaign: report",
+  "source": "Fox Business",
+  "date": "3 hours ago",
+  "first": "2026-12-14T21:00+01:00",
+  "link": "https://www.foxbusiness.com/fox-news-tech/nasa-federal-agencies-hit-ai-powered-cyberattack-campaign-report",
+  "snippet": "An AI-powered hacking campaign exploiting a Microsoft IIS web server vulnerability has reportedly compromised more than 300 global organizations."
+ },
+ {
+  "id": "ce3bb624c9",
+  "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
+  "source": "AP News",
+  "date": "1 hour ago",
+  "first": "2026-12-14T21:00+01:00",
+  "link": "https://apnews.com/article/britain-cyberattack-russia-a8646cad0806bb776a974cf14f9840ba",
+  "snippet": "British Prime Minister Andy Burnham says Russia was behind a cyberattack on the U.K. energy sector in June."
+ },
+ {
+  "id": "71bc79cfbf",
+  "title": "UK 'almost certain' Russia behind energy cyberattack in June, Burnham says",
+  "source": "Reuters",
+  "date": "10 hours ago",
+  "first": "2026-12-14T21:00+01:00",
+  "link": "https://www.reuters.com/world/uk/uk-almost-certain-russia-behind-energy-cyberattack-burnham-says-2026-12-14/",
+  "snippet": "MIAMI, Dec 14 (Reuters) - Britain is \"almost certain\" that Russia's FSB security service launched a cyberattack on the ​UK energy sector in June,..."
+ },
+ {
+  "id": "a67f3b19e2",
+  "title": "Multistate outage hits Utah’s state employee payroll system after cyberattack",
+  "source": "Utah News Dispatch",
+  "date": "3 hours ago",
+  "first": "2026-12-14T21:00+01:00",
+  "link": "https://utahnewsdispatch.com/2026/12/14/utah-state-employee-payroll-system-outage-cyberattack/",
+  "snippet": "Just weeks before Christmas, Utah's state employee payroll system has been hit as part of a national wave of cyberattacks."
+ },
+ {
+  "id": "9001507fcd",
+  "title": "Alaska state government payment system taken down amid multi-state cyberattack",
+  "source": "KTOO",
+  "date": "10 minutes ago",
+  "first": "2026-12-14T21:00+01:00",
+  "link": "https://www.ktoo.org/2026/12/14/alaska-state-government-payment-system-taken-down-amid-multi-state-cyberattack/",
+  "snippet": "The main website for Alaska's Integrated Resource Information System, called IRIS, returned a “page not found” error for much of the day after the Alaska..."
+ },
+ {
+  "id": "2c38da2627",
+  "title": "More Major Companies Report Retirement-Plan Blackouts After Principal Financial Hack",
+  "source": "Forbes",
+  "date": "5 hours ago",
+  "first": "2026-12-14T21:00+01:00",
+  "link": "https://www.forbes.com/sites/maryroeloffs/2026/12/14/more-major-companies-report-retirement-plan-blackouts-after-principal-financial-hack/",
+  "snippet": "Millions of workers remain locked out of retirement investments, loans, and withdrawals with no restoration timeline."
+ },
+ {
   "id": "3f1b16fdd7",
   "title": "Alaska government payment system taken down as precaution amid multi-state cyberattack",
   "source": "Anchorage Daily News",
@@ -259,95 +349,5 @@
   "first": "2026-12-11T21:06+01:00",
   "link": "https://www.wfaa.com/article/news/health/metrocare-confirms-data-breach-impacting-more-than-17k-patients/287-d44111cc-2167-4046-bc64-01a8e8dbd03b",
   "snippet": "DALLAS — Dallas' largest provider of mental health services confirmed that personal data from patients was accessed in a data breach in October."
- },
- {
-  "id": "32966ec76a",
-  "title": "Nestlé Data Breached in Latest Cyberattack to Hit Corporate Giants",
-  "source": "WSJ",
-  "date": "4 hours ago",
-  "first": "2026-12-10T19:55+01:00",
-  "link": "https://www.wsj.com/tech/cybersecurity/nestle-data-breached-in-cyberattack-1734324d",
-  "snippet": "The KitKat and Nespresso maker says it identified unauthorized access to data including information on employees, consumers and partners."
- },
- {
-  "id": "dabbdad3d6",
-  "title": "Nestlé says it was hit by cyberattack, impacting some consumer data",
-  "source": "ABC News - Breaking News, Latest News and Videos",
-  "date": "3 hours ago",
-  "first": "2026-12-10T19:55+01:00",
-  "link": "https://abcnews.com/US/nestle-hit-cyberattack-impacting-consumer-data/story?id=138814047",
-  "snippet": "The company said the data breach impacts information on employees and more. 1:34. Headlines from ABC News LiveCatch up on the developing stories making..."
- },
- {
-  "id": "e5f7b7ef2a",
-  "title": "Unemployment insurance websites down in several states after suspected cyberattack",
-  "source": "NBC News",
-  "date": "3 hours ago",
-  "first": "2026-12-10T19:55+01:00",
-  "link": "https://www.nbcnews.com/business/business-news/unemployment-insurance-websites-several-states-suspected-cyberattack-rcna613867",
-  "snippet": "Labor department systems supporting unemployment benefits were unavailable in at least ​nine states: Texas, Maryland, New Jersey, Missouri, Wisconsin,..."
- },
- {
-  "id": "54d3a8ea51",
-  "title": "Unemployment insurance websites down in several US states after suspected cyberattack",
-  "source": "Reuters",
-  "date": "3 hours ago",
-  "first": "2026-12-10T19:55+01:00",
-  "link": "https://www.reuters.com/legal/litigation/unemployment-insurance-websites-down-several-us-states-after-suspected-2026-12-10/",
-  "snippet": "Unemployment insurance websites in at least eight ‌US states were offline on Wednesday, with two states blaming cybersecurity incidents and federal..."
- },
- {
-  "id": "0ba1c0ff84",
-  "title": "UK unveils National Cyber Action Plan to counter state-backed cyberattacks, ransomware and emerging AI-enabled threats",
-  "source": "Industrial Cyber",
-  "date": "3 hours ago",
-  "first": "2026-12-10T19:55+01:00",
-  "link": "https://industrialcyber.co/regulation-standards-and-compliance/uk-unveils-national-cyber-action-plan-to-counter-state-backed-cyberattacks-ransomware-and-emerging-ai-enabled-threats/",
-  "snippet": "The U.K. government launched its National Cyber Action Plan, outlining more than 40 measures to strengthen national cyber defenses against state-backed..."
- },
- {
-  "id": "6adb1d8351",
-  "title": "Data breach hits thousands in cyberattack on S.C. unemployment system",
-  "source": "WRDW",
-  "date": "22 minutes ago",
-  "first": "2026-12-10T19:55+01:00",
-  "link": "https://www.wrdw.com/2026/12/10/data-breach-hits-thousands-cyberattack-sc-unemployment-system/",
-  "snippet": "South Carolina's unemployment tax portal was twice taken offline over the past week to block cyber intrusions that are part of a broader wave."
- },
- {
-  "id": "fc8150cb31",
-  "title": "Nestlé confirms cyberattack impacting customer, partner data",
-  "source": "BleepingComputer",
-  "date": "5 hours ago",
-  "first": "2026-12-10T19:55+01:00",
-  "link": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-  "snippet": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners."
- },
- {
-  "id": "e4915617cb",
-  "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
-  "source": "The Record from Recorded Future News",
-  "date": "4 hours ago",
-  "first": "2026-12-10T19:55+01:00",
-  "link": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
-  "snippet": "Two cybercrime groups claimed data breaches of food and beverage giant Nestlé. The Swiss company confirmed a data breach but did not offer more specifics."
- },
- {
-  "id": "fb331cdf49",
-  "title": "Maryland's unemployment portal goes offline in nationwide cyberattack",
-  "source": "WBAL-TV",
-  "date": "6 hours ago",
-  "first": "2026-12-10T19:55+01:00",
-  "link": "https://www.wbaltv.com/article/maryland-beacon-unemployment-portal-offline-cyberattack/74662513",
-  "snippet": "Maryland's online unemployment insurance portal, known as BEACON, is down because of a nationwide cyberattack."
- },
- {
-  "id": "9cde449376",
-  "title": "Cyberattack targets New Jersey’s unemployment system",
-  "source": "New Jersey Monitor",
-  "date": "19 minutes ago",
-  "first": "2026-12-10T19:55+01:00",
-  "link": "https://newjerseymonitor.com/2026/12/10/new-jersey-unemployment-cyberattack/",
-  "snippet": "The state took down online benefit application portals on Dec. 2 after officials spotted unusual activity in the programs' sign-in system."
  }
 ]
