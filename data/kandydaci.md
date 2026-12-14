@@ -1,10 +1,40 @@
 # Kandydaci – radar ofert logistyki
 
-Ostatni przebieg: 2026-12-13 20:46 (Europe/Warsaw), 2026-12-13T19:49Z UTC
-LinkedIn: 0 kandydatów, 1 zapytań, błędy: „optymalizacja procesów logistycznych”: HTTP 429
-SerpAPI: 1 kandydatów, 2 wyszukiwań Google (Google Jobs wyłączony), błędy: brak
-Łącznie: 1 kandydatów
+Ostatni przebieg: 2026-12-14 23:04 (Europe/Warsaw), 2026-12-14T22:08Z UTC
+LinkedIn: 29 kandydatów, 7 zapytań, błędy: „planista logistyki”: HTTP 429
+SerpAPI: 2 kandydatów, 2 wyszukiwań Google (Google Jobs wyłączony), błędy: brak
+Łącznie: 31 kandydatów
 
 Format: id | stanowisko | firma | lokalizacja | data | wynagrodzenie | źródło | pierwszy raz | treść: tak/nie | link
 
-aplikuj-pl-3d7cfd0c1c | Praca logistyk, Warszawa - 118 ofert pracy - grudzień 2026 | ? | ? | 9 godzin temu | - | Google (SerpAPI) | 2026-12-12 | treść: tak | https://www.aplikuj.pl/praca/warszawa/logistyk
+linkedin-4499992417 | Senior Supply Planning Transformation Manager | Gedeon Richter | Warszawa | 2026-12-14 | - | LinkedIn | 2026-12-14 | treść: nie | https://pl.linkedin.com/jobs/view/senior-supply-planning-transformation-manager-at-gedeon-richter-4499992417
+linkedin-4501949370 | Blue Yonder WMS Professional | NR SUPPLY LTD | Warszawa i okolice | 2026-12-14 | - | LinkedIn | 2026-12-14 | treść: tak | https://pl.linkedin.com/jobs/view/blue-yonder-wms-professional-at-nr-supply-ltd-4501949370
+linkedin-4500961937 | Senior Manager, Sales & Operations Planning (S&OP), Europe | GP Batteries | Warszawa | 2026-12-14 | - | LinkedIn | 2026-12-14 | treść: tak | https://pl.linkedin.com/jobs/view/senior-manager-sales-operations-planning-s-op-europe-at-gp-batteries-4500961937
+linkedin-4501257729 | Inżynier Produktu FTL (k/m/n) | Hellmann Worldwide Logistics | Warszawa | 2026-12-14 | - | LinkedIn | 2026-12-14 | treść: nie | https://pl.linkedin.com/jobs/view/in%C5%BCynier-produktu-ftl-k-m-n-at-hellmann-worldwide-logistics-4501257729
+linkedin-4500401887 | Head of Demand & Supply Planning (f/m/x) | Douglas | Warszawa | 2026-12-14 | - | LinkedIn | 2026-12-09 | treść: tak | https://pl.linkedin.com/jobs/view/head-of-demand-supply-planning-f-m-x-at-douglas-4500401887
+linkedin-4493761870 | Warehouse Supervisor | BorgWarner | Błonie | 2026-12-14 | - | LinkedIn | 2026-11-23 | treść: tak | https://pl.linkedin.com/jobs/view/warehouse-supervisor-at-borgwarner-4493761870
+linkedin-4502224670 | Lider / Liderka zmiany w dziale logistyki i magazynu | Praca.pl | Błonie | 2026-12-14 | - | LinkedIn | 2026-12-14 | treść: tak | https://pl.linkedin.com/jobs/view/lider-liderka-zmiany-w-dziale-logistyki-i-magazynu-at-praca-pl-4502224670
+linkedin-4495344057 | Senior Manager / Global Warehouse & Distribution Procurement Lead, Global Logistics Procurement | Haleon | Warszawa | 2026-12-14 | - | LinkedIn | 2026-11-28 | treść: tak | https://pl.linkedin.com/jobs/view/senior-manager-global-warehouse-distribution-procurement-lead-global-logistics-procurement-at-haleon-4495344057
+linkedin-4459166383 | Process Efficiency Lead (2 years fixed term contract) | Marsh | Warszawa | 2026-12-14 | - | LinkedIn | 2026-11-22 | treść: tak | https://pl.linkedin.com/jobs/view/process-efficiency-lead-2-years-fixed-term-contract-at-marsh-4459166383
+linkedin-4493765501 | Business Analyst (M/F/D) | DSV - Global Transport and Logistics | Warszawa | 2026-12-14 | - | LinkedIn | 2026-11-23 | treść: tak | https://pl.linkedin.com/jobs/view/business-analyst-m-f-d-at-dsv-global-transport-and-logistics-4493765501
+linkedin-4502225663 | Kierownik / Kierowniczka Zmiany w Magazynie (m/k) | Katcon | Błonie | 2026-12-14 | - | LinkedIn | 2026-12-14 | treść: tak | https://pl.linkedin.com/jobs/view/kierownik-kierowniczka-zmiany-w-magazynie-m-k-at-katcon-4502225663
+linkedin-4458990378 | Junior Analyst (M/F/D) | DSV - Global Transport and Logistics | Warszawa | 2026-12-14 | - | LinkedIn | 2026-12-14 | treść: nie | https://pl.linkedin.com/jobs/view/junior-analyst-m-f-d-at-dsv-global-transport-and-logistics-4458990378
+linkedin-4502238318 | Lider / Liderka Zmiany Magazynowej (m/k) | Katcon | Błonie | 2026-12-14 | - | LinkedIn | 2026-12-14 | treść: tak | https://pl.linkedin.com/jobs/view/lider-liderka-zmiany-magazynowej-m-k-at-katcon-4502238318
+linkedin-4502233390 | Lider Zmiany Magazynowej (m/k) | Katcon | Błonie | 2026-12-14 | - | LinkedIn | 2026-12-14 | treść: tak | https://pl.linkedin.com/jobs/view/lider-zmiany-magazynowej-m-k-at-katcon-4502233390
+linkedin-4499952424 | Lider zmiany produkcyjnej | Manpower Polska | Konotopa | 2026-12-14 | - | LinkedIn | 2026-12-14 | treść: nie | https://pl.linkedin.com/jobs/view/lider-zmiany-produkcyjnej-at-manpower-polska-4499952424
+linkedin-4472191412 | IT Supply Chain Talent Development Program | Procter & Gamble | Warszawa | 2026-12-14 | - | LinkedIn | 2026-12-11 | treść: tak | https://pl.linkedin.com/jobs/view/it-supply-chain-talent-development-program-at-procter-gamble-4472191412
+linkedin-4499960218 | Koordynator wdrożeń oprogramowania (k/m) | PZU Tech SA | Warszawa | 2026-12-14 | - | LinkedIn | 2026-12-14 | treść: tak | https://pl.linkedin.com/jobs/view/koordynator-wdro%C5%BCe%C5%84-oprogramowania-k-m-at-pzu-tech-sa-4499960218
+linkedin-4502247015 | SMB Onboarding Coach | Cloudbeds | Warszawa | 2026-12-14 | - | LinkedIn | 2026-12-14 | treść: tak | https://pl.linkedin.com/jobs/view/smb-onboarding-coach-at-cloudbeds-4502247015
+linkedin-4493651111 | Associate Delivery Manager – Banking & Financial Services | Capco | Warszawa | 2026-12-14 | - | LinkedIn | 2026-11-23 | treść: nie | https://pl.linkedin.com/jobs/view/associate-delivery-manager-%E2%80%93-banking-financial-services-at-capco-4493651111
+linkedin-4502233389 | Inżynier / Inżynierka ds. Zapewnienia Jakości (m/k) | Katcon | Błonie | 2026-12-14 | - | LinkedIn | 2026-12-14 | treść: tak | https://pl.linkedin.com/jobs/view/in%C5%BCynier-in%C5%BCynierka-ds-zapewnienia-jako%C5%9Bci-m-k-at-katcon-4502233389
+linkedin-4499942933 | Koordynator ds. Jakości Oprogramowania i Wdrożeń (k/m) | PZU Tech SA | Warszawa | 2026-12-14 | - | LinkedIn | 2026-12-14 | treść: tak | https://pl.linkedin.com/jobs/view/koordynator-ds-jako%C5%9Bci-oprogramowania-i-wdro%C5%BCe%C5%84-k-m-at-pzu-tech-sa-4499942933
+linkedin-4501994400 | SPECJALISTA/-KA DS. STANDARDÓW I TECHNOLOGII PRODUKCJI WŁASNYCH | CANAL+ Group | Warszawa | 2026-12-14 | - | LinkedIn | 2026-12-14 | treść: nie | https://pl.linkedin.com/jobs/view/specjalista-ka-ds-standard%C3%B3w-i-technologii-produkcji-w%C5%82asnych-at-canal%2B-group-4501994400
+linkedin-4501254523 | Mistrz Warsztatu (f/m/d) Porsche Centrum Warszawa Połczyńska | Porsche Holding | Warszawa | 2026-12-14 | - | LinkedIn | 2026-12-14 | treść: tak | https://pl.linkedin.com/jobs/view/mistrz-warsztatu-f-m-d-porsche-centrum-warszawa-po%C5%82czy%C5%84ska-at-porsche-holding-4501254523
+linkedin-4476840329 | Brand Promoter | PHINIA | Warszawa | 2026-12-14 | - | LinkedIn | 2026-11-01 | treść: tak | https://pl.linkedin.com/jobs/view/brand-promoter-at-phinia-4476840329
+linkedin-4501996793 | Starszy Specjalista ds. Planowania Transportu | Jacobs | Warszawa | 2026-12-14 | - | LinkedIn | 2026-12-14 | treść: tak | https://pl.linkedin.com/jobs/view/starszy-specjalista-ds-planowania-transportu-at-jacobs-4501996793
+linkedin-4501968620 | Electronic Data Interchange Specialist | Pertemps ERP (part of Network EMEA) | Woj. Mazowieckie, Polska | 2026-12-14 | - | LinkedIn | 2026-12-14 | treść: nie | https://pl.linkedin.com/jobs/view/electronic-data-interchange-specialist-at-pertemps-erp-part-of-network-emea-4501968620
+linkedin-4492182757 | Industry X – IoT Consultant/Manager ( GN ) | Accenture Poland | Warszawa | 2026-12-14 | - | LinkedIn | 2026-11-23 | treść: tak | https://pl.linkedin.com/jobs/view/industry-x-%E2%80%93-iot-consultant-manager-gn-at-accenture-poland-4492182757
+linkedin-4499997210 | EMEA Regional Supply Planner | FMC Corporation | Warszawa | 2026-12-14 | - | LinkedIn | 2026-12-14 | treść: tak | https://pl.linkedin.com/jobs/view/emea-regional-supply-planner-at-fmc-corporation-4499997210
+linkedin-4502222824 | Pracownik / Pracowniczka administracji logistycznej i magazynu | Praca.pl | Błonie | 2026-12-14 | - | LinkedIn | 2026-12-14 | treść: tak | https://pl.linkedin.com/jobs/view/pracownik-pracowniczka-administracji-logistycznej-i-magazynu-at-praca-pl-4502222824
+praca-11765310 | Lider Zmiany Magazynowej (m/k) | ? | ? | 12 godzin temu | - | Google (SerpAPI) | 2026-12-14 | treść: tak | https://www.praca.pl/lider-zmiany-magazynowej-m-k_11765310.html
+praca-11757537 | Specjalista / Specjalistka ds. logistyki materiałowej | ? | ? | 11 godzin temu | - | Google (SerpAPI) | 2026-12-14 | treść: tak | https://www.praca.pl/specjalista-specjalistka-ds-logistyki-materialowej_11757537.html
