@@ -1,5 +1,95 @@
 [
  {
+  "id": "df748f7db3",
+  "title": "Akira ransomware group disrupted, DOJ says",
+  "source": "American Hospital Association",
+  "date": "2 hours ago",
+  "first": "2026-12-16T00:49+01:00",
+  "link": "https://www.aha.org/news/headline/2026-12-15-akira-ransomware-group-disrupted-doj-says",
+  "snippet": "The Department of Justice Dec. 14 announced that it coordinated with the FBI and 12 international agencies to disrupt actions by the Akira ransomware group."
+ },
+ {
+  "id": "7063841368",
+  "title": "Omaha IT system outage tied to cyberattack, officials say",
+  "source": "KETV",
+  "date": "1 hour ago",
+  "first": "2026-12-16T00:49+01:00",
+  "link": "https://www.ketv.com/article/omaha-douglas-county-cyberattack-system-outage/74711652",
+  "snippet": "A cyberattack caused the IT outage hitting the City of Omaha and Douglas County, and officials say they're working around the clock to get systems back..."
+ },
+ {
+  "id": "aac47a50f9",
+  "title": "MetLife confirms customer data stolen in November cyberattack",
+  "source": "ABC7 New York",
+  "date": "2 hours ago",
+  "first": "2026-12-16T00:49+01:00",
+  "link": "https://abc7ny.com/post/metlife-confirms-customer-data-stolen-november-cyberattack/20166160/",
+  "snippet": "MetLife confirms hackers stole U.S. customer data in a Nov. 18 cyberattack, but the company has not revealed what information was exposed."
+ },
+ {
+  "id": "4c24da4374",
+  "title": "Multiple ransomware groups hit Microsoft NemesIIS vulnerability",
+  "source": "Cybersecurity Dive",
+  "date": "6 hours ago",
+  "first": "2026-12-16T00:49+01:00",
+  "link": "https://www.cybersecuritydive.com/news/multiple-ransomware-microsoft-nemesiis-vulnerability/885914/",
+  "snippet": "Researchers warn that hackers have deployed Weaxor and Sorry ransomware after exploiting the Microsoft defect."
+ },
+ {
+  "id": "bd8d587ff2",
+  "title": "MetLife reveals data breach as cyber hacks jump at life insurers",
+  "source": "Reuters",
+  "date": "6 hours ago",
+  "first": "2026-12-16T00:49+01:00",
+  "link": "https://www.reuters.com/legal/litigation/metlife-reveals-data-breach-cyber-hacks-surge-2026-12-15/",
+  "snippet": "MetLife said on Tuesday a data breach last month exposed some information within its US group benefits portals, making it the latest in a string of..."
+ },
+ {
+  "id": "6ed0124503",
+  "title": "Evolve to pay NY AG $1.1M over data breach",
+  "source": "Banking Dive",
+  "date": "4 hours ago",
+  "first": "2026-12-16T00:49+01:00",
+  "link": "https://www.bankingdive.com/news/evolve-pay-ny-ag-1-1m-data-breach/885956/",
+  "snippet": "The West Memphis, Arkansas-based bank reviewed only some of the files it believed to be compromised following a 2023-24 data breach, according to New York's..."
+ },
+ {
+  "id": "d97f6b975d",
+  "title": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
+  "source": "Huntress",
+  "date": "1 hour ago",
+  "first": "2026-12-16T00:49+01:00",
+  "link": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+  "snippet": "Huntress is seeing exploitation of NemesIIS (CVE-2026-142748) on IIS servers. Here is what we observed, how to hunt for it, and what to patch."
+ },
+ {
+  "id": "7f735b6b51",
+  "title": "Cyberattack on Australian grocery store leaves empty shelves",
+  "source": "NewsNation",
+  "date": "38 minutes ago",
+  "first": "2026-12-16T00:49+01:00",
+  "link": "https://www.newsnationnow.com/cybersecurity/cyberattack-australian-grocery-store-woolworths/",
+  "snippet": "Woolworths, Australia's largest grocery chain, still can't say when online shopping will return, a week after a cyberattack."
+ },
+ {
+  "id": "240ea15a97",
+  "title": "Hackers turn NemesIIS exploit into ransomware attack in 57 seconds",
+  "source": "CSO Online",
+  "date": "5 hours ago",
+  "first": "2026-12-16T00:49+01:00",
+  "link": "https://www.csoonline.com/article/4261231/hackers-turn-nemesiis-exploit-into-ransomware-attack-in-57-seconds.html",
+  "snippet": "ThreatDown researchers observed attackers exploiting the critical IIS vulnerability to deploy Weaxor ransomware, encrypt hundreds of files, and attempt to..."
+ },
+ {
+  "id": "b1c8965eaa",
+  "title": "Spokane Colleges Go Offline Following Data Breach",
+  "source": "GovTech",
+  "date": "6 hours ago",
+  "first": "2026-12-16T00:49+01:00",
+  "link": "https://www.govtech.com/education/higher-ed/spokane-colleges-go-offline-following-data-breach",
+  "snippet": "A community college district in Spokane, Wash., took many of its systems offline as a precautionary measure after a cyber attack this week, though students..."
+ },
+ {
   "id": "2a82ce5f75",
   "title": "Principal Financial cyberattack aftermath drags into second week",
   "source": "Cybersecurity Dive",
@@ -169,185 +259,5 @@
   "first": "2026-12-13T19:27+01:00",
   "link": "https://unofficialnetworks.com/ski-ticketing-company-e-liberty-cyberattack-customer-data/",
   "snippet": "Hackers took names, contact info and lift ticket details from Austrian ski ticketing firm e-Liberty, which serves about 150 resorts in Europe and Canada."
- },
- {
-  "id": "ec544206a0",
-  "title": "Cyberattack onslaught has companies shuffling staff and racing to hire",
-  "source": "CNBC",
-  "date": "7 hours ago",
-  "first": "2026-12-12T19:55+01:00",
-  "link": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
-  "snippet": "Cybersecurity teams are working overtime to keep up with nonstop demand as AI threats proliferate. Security software vendor Sophos has 12 open roles on its..."
- },
- {
-  "id": "8ce9bd6c9e",
-  "title": "Data breaches hit European budget airlines including Ryanair and Jet2",
-  "source": "Reuters",
-  "date": "3 hours ago",
-  "first": "2026-12-12T19:55+01:00",
-  "link": "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/",
-  "snippet": "The personal data of more than ​575000 passengers was stolen in cyberattacks reported on Friday by three budget airlines operating in ‌Europe — Ryanair..."
- },
- {
-  "id": "ace9ba3f5b",
-  "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-  "source": "BBC",
-  "date": "8 hours ago",
-  "first": "2026-12-12T19:55+01:00",
-  "link": "https://www.bbc.com/news/articles/cwgkl47djn35o",
-  "snippet": "Ryanair said the data breach was on about 500000 passengers while Jet2 said 75000 customers had their \"limited personal data\" impacted."
- },
- {
-  "id": "5cf0987378",
-  "title": "Maryland issues state of emergency for unemployment cyberattack",
-  "source": "WBAL-TV",
-  "date": "15 hours ago",
-  "first": "2026-12-12T19:55+01:00",
-  "link": "https://www.wbaltv.com/article/maryland-unemployment-portal-cyberattack-governor-responds/74675403",
-  "snippet": "Maryland Gov. Wes Moore signs a state of emergency to address a nationwide cyberattack that impacted the unemployment insurance website portal."
- },
- {
-  "id": "a8af4cf98d",
-  "title": "Data breach hits European airlines including Ryanair, Wizz Air",
-  "source": "South China Morning Post",
-  "date": "7 hours ago",
-  "first": "2026-12-12T19:55+01:00",
-  "link": "https://www.scmp.com/news/world/europe/article/3377840/data-breach-hits-european-airlines-including-ryanair-wizz-air",
-  "snippet": "The personal data ⁠of more than 575,000 passengers was stolen in cyberattacks reported on Friday at three budget airlines operating in Europe – Ryanair,..."
- },
- {
-  "id": "293888bd62",
-  "title": "Poland’s LOT airline hit by data breach as cyberattacks target European carriers",
-  "source": "TVP World",
-  "date": "4 hours ago",
-  "first": "2026-12-12T19:55+01:00",
-  "link": "https://tvpworld.com/97010836/polands-lot-airline-suffers-data-breach-after-cyberattack",
-  "snippet": "Poland's flag carrier LOT has suffered a data breach following a cyberattack on an external service provider, in the latest in a series of cybersecurity..."
- },
- {
-  "id": "9358dbb278",
-  "title": "Half a million passengers' data potentially breached in cyberattack on budget airliners",
-  "source": "Fox Business",
-  "date": "55 minutes ago",
-  "first": "2026-12-12T19:55+01:00",
-  "link": "https://www.foxbusiness.com/technology/half-million-passengers-data-potentially-breached-cyberattack-budget-airliners",
-  "snippet": "Ryanair, Wizz Air and Jet2 confirmed a data breach compromised passenger data after hackers accessed third-party payment processor APEXX Global,..."
- },
- {
-  "id": "d39a5d4bbf",
-  "title": "EVE Online data breach exposes players' real-world identities",
-  "source": "BleepingComputer",
-  "date": "1 hour ago",
-  "first": "2026-12-12T19:55+01:00",
-  "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-  "snippet": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their..."
- },
- {
-  "id": "fdc57d8cdc",
-  "title": "Moore declares state of emergency after cyberattack on MD site",
-  "source": "Maryland Daily Record",
-  "date": "7 hours ago",
-  "first": "2026-12-12T19:55+01:00",
-  "link": "https://thedailyrecord.com/2026/12/12/moore-declares-emergency-ai-cyberattack-maryland-unemployment/",
-  "snippet": "Gov. Wes Moore declared a state of emergency after an AI-driven cyberattack targeted Maryland's unemployment insurance website."
- },
- {
-  "id": "dc7d10292e",
-  "title": "Alaska state government payment system taken down amid multi-state cyberattack",
-  "source": "Alaska Beacon",
-  "date": "19 hours ago",
-  "first": "2026-12-12T19:55+01:00",
-  "link": "https://alaskabeacon.com/2026/12/11/alaska-state-government-payment-system-taken-down-amid-multi-state-cyberattack/",
-  "snippet": "IRIS, the state's unified system for accounting, financial, procurement, payroll, and human resources, was disabled Friday."
- },
- {
-  "id": "a6485bbec6",
-  "title": "Czech ministry pulls services after serious cyberattack, but retains control of systems",
-  "source": "Reuters",
-  "date": "6 hours ago",
-  "first": "2026-12-11T21:06+01:00",
-  "link": "https://www.reuters.com/technology/czech-interior-ministry-faces-cyberattack-takes-websites-offline-2026-12-10/",
-  "snippet": "The Czech Interior Ministry on Friday was ‌working to restore systems it took offline after detecting a \"very serious and forceful\" cyberattack that forced..."
- },
- {
-  "id": "5075091346",
-  "title": "Kansas Department of Labor grapples with suspected AI-enabled cyberattack",
-  "source": "Kansas Reflector",
-  "date": "1 hour ago",
-  "first": "2026-12-11T21:06+01:00",
-  "link": "https://kansasreflector.com/2026/12/11/kansas-department-of-labor-grapples-with-suspected-ai-enabled-cyberattack/",
-  "snippet": "Kansas' unemployment insurance portal remains offline in wake of cyberattack on state agency computer systems in as many as 17 states."
- },
- {
-  "id": "5af6f03e9e",
-  "title": "401(k) cyberattack locks millions out of Principal Financial accounts",
-  "source": "Insurance Business",
-  "date": "6 hours ago",
-  "first": "2026-12-11T21:06+01:00",
-  "link": "https://www.insurancebusinessmag.com/us/news/benefits/401k-cyberattack-locks-millions-out-of-principal-financial-accounts-600838.aspx",
-  "snippet": "A security breach at one of America's biggest retirement recordkeepers disrupts employee benefits access nationwide."
- },
- {
-  "id": "247f543753",
-  "title": "Gov. Wes Moore addresses Maryland's response to unemployment system cyberattack",
-  "source": "CBS News",
-  "date": "1 hour ago",
-  "first": "2026-12-11T21:06+01:00",
-  "link": "https://www.cbsnews.com/baltimore/news/governor-wes-moore-marylands-response-unemployment-system-cyberattack/",
-  "snippet": "Maryland Gov. Wes Moore is addressing the state's response to a cyber incident that forced its unemployment insurance portal offline and discuss efforts to..."
- },
- {
-  "id": "3049ecb46a",
-  "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
-  "source": "SecurityWeek",
-  "date": "8 hours ago",
-  "first": "2026-12-11T21:06+01:00",
-  "link": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
-  "snippet": "Authorities dismantled the Chaos ransomware infrastructure and arrested four suspected members of the hacking group."
- },
- {
-  "id": "1b0f32b166",
-  "title": "'State of emergency': Moore responds to Maryland unemployment cyberattack",
-  "source": "WMAR 2 News Baltimore",
-  "date": "26 minutes ago",
-  "first": "2026-12-11T21:06+01:00",
-  "link": "https://www.wmar2news.com/local/state-of-emergency-cyberattack-maryland-unemployment-system-dec-10-2026",
-  "snippet": "Gov. Wes Moore declared a state of emergency after a cyberattack took Maryland's BEACON unemployment portal offline, with no timeline to return."
- },
- {
-  "id": "ce6661d718",
-  "title": "Accumedic Data Breach Affects Multiple New York Mental Health Providers",
-  "source": "The HIPAA Journal",
-  "date": "2 hours ago",
-  "first": "2026-12-11T21:06+01:00",
-  "link": "https://www.hipaajournal.com/accumedic-computer-systems-data-breach/",
-  "snippet": "Accumedic Computer Systems, Inc., a provider of electronic medical record software and practice management systems, has reported a cybersecurity incident A..."
- },
- {
-  "id": "933132945a",
-  "title": "NMCV Business Data Breach? Attorneys Investigate Hackers' Claims",
-  "source": "ClassAction.org",
-  "date": "4 hours ago",
-  "first": "2026-12-11T21:06+01:00",
-  "link": "https://www.classaction.org/data-breach-lawsuits/nmcv-business-december-2026",
-  "snippet": "Suspect your information could have been exposed in the alleged NMCV Business data breach? Read more about the possible attack and what you can do."
- },
- {
-  "id": "ca68ad18c8",
-  "title": "South Portland targeted by cybercriminal group in attempted ransomware attack",
-  "source": "WGME",
-  "date": "6 hours ago",
-  "first": "2026-12-11T21:06+01:00",
-  "link": "https://wgme.com/news/local/south-portland-targeted-by-cybercriminal-group-in-attempted-ransomware-attack-maine-crime-scammers-data-break-cybersecurity",
-  "snippet": "South Portland shut down its network after a Nov. 14 ransomware attempt. Most data was unaffected and no ransom was paid. A forensic review is underway to..."
- },
- {
-  "id": "1dfdba323e",
-  "title": "Metrocare confirms data breach impacting more than 17K patients",
-  "source": "WFAA",
-  "date": "1 hour ago",
-  "first": "2026-12-11T21:06+01:00",
-  "link": "https://www.wfaa.com/article/news/health/metrocare-confirms-data-breach-impacting-more-than-17k-patients/287-d44111cc-2167-4046-bc64-01a8e8dbd03b",
-  "snippet": "DALLAS — Dallas' largest provider of mental health services confirmed that personal data from patients was accessed in a data breach in October."
  }
 ]
