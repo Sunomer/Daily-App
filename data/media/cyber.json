@@ -1,5 +1,95 @@
 [
  {
+  "id": "4f22125ffd",
+  "title": "ReEmployCT Cyberattack Recovery",
+  "source": "CT.GOV-Connecticut's Official State Website (.gov)",
+  "date": "10 minutes ago",
+  "first": "2026-12-17T20:57+01:00",
+  "link": "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery",
+  "snippet": "Preliminary estimated re-launch timing for ReEmployCT is Tuesday, December 22, 2026. The agency is currently manually reviewing payments for continuing..."
+ },
+ {
+  "id": "a215475e4d",
+  "title": "Cyberattack hits Orlen gas trading, plus Czech and Lithuanian operations",
+  "source": "Reuters",
+  "date": "3 hours ago",
+  "first": "2026-12-17T20:57+01:00",
+  "link": "https://www.reuters.com/business/energy/polands-orlen-confirms-cyberattack-halts-gas-trading-exchange-2026-12-17/",
+  "snippet": "Polish energy group Orlen was hit by a cyberattack on Thursday that forced its Plock refinery to disconnect from ​IT systems and disrupted gas trading,..."
+ },
+ {
+  "id": "35764ec902",
+  "title": "Nestlé cyberattack: What happened, when and why it matters",
+  "source": "FoodNavigator.com",
+  "date": "9 hours ago",
+  "first": "2026-12-17T20:57+01:00",
+  "link": "https://www.foodnavigator.com/Article/2026/12/17/nestle-cyberattack-what-happened-when-and-why-it-matters/",
+  "snippet": "Nestlé's cyberattack exposes growing cybersecurity risks across the food and beverage industry, from data theft and ransom demands to legal action."
+ },
+ {
+  "id": "c89dadd631",
+  "title": "N0n Group Makes Up Quarter of Ransomware Attacks in November",
+  "source": "Infosecurity Magazine",
+  "date": "9 hours ago",
+  "first": "2026-12-17T20:57+01:00",
+  "link": "https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/",
+  "snippet": "NCC Group highlighted N0n's extensive investment in AI tooling to help it emerge as the most active ransomware group in November."
+ },
+ {
+  "id": "b8f47f2ba1",
+  "title": "Polish energy giant Orlen hit by major cyberattack says attack came ‘from the east’",
+  "source": "TVP World",
+  "date": "2 hours ago",
+  "first": "2026-12-17T20:57+01:00",
+  "link": "https://tvpworld.com/97088461/polish-energy-giant-orlen-hit-by-major-cyberattack",
+  "snippet": "Polish energy giant Orlen has been hit by a major cyberattack that it says likely originated “from the east”."
+ },
+ {
+  "id": "83d6fe601a",
+  "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
+  "source": "The Record from Recorded Future News",
+  "date": "6 hours ago",
+  "first": "2026-12-17T20:57+01:00",
+  "link": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
+  "snippet": "Italian luxury fashion houses Brunello Cucinelli and Loro Piana said they are investigating suspected cyberattacks after a ransomware group claimed to have..."
+ },
+ {
+  "id": "baa3647c93",
+  "title": "Omaha cyberattack: Some services set to reopen as recovery continues",
+  "source": "WOWT",
+  "date": "47 minutes ago",
+  "first": "2026-12-17T20:57+01:00",
+  "link": "https://www.wowt.com/2026/12/17/omaha-cyberattack-some-services-set-reopen-recovery-continues/",
+  "snippet": "Omaha and Douglas County continue working to restore services after a cyberattack disrupted their systems."
+ },
+ {
+  "id": "fbf4bb0649",
+  "title": "DoorDash faces possible class action over data breach",
+  "source": "Minnesota Lawyer",
+  "date": "2 hours ago",
+  "first": "2026-12-17T20:57+01:00",
+  "link": "https://minnlawyer.com/2026/12/17/doordash-faces-possible-class-action-over-data-breach/",
+  "snippet": "Minnesota plaintiff sues DoorDash over a 2026 data breach allegedly exposing millions of consumer records, claiming negligence and inadequate cybersecurity."
+ },
+ {
+  "id": "9b5c003198",
+  "title": "CNY Fertility Data Breach Potentially Exposes SSNs; Lawsuit Possible",
+  "source": "ClassAction.org",
+  "date": "3 hours ago",
+  "first": "2026-12-17T20:57+01:00",
+  "link": "https://www.classaction.org/data-breach-lawsuits/cny-fertility-december-2026",
+  "snippet": "Affected by the CNY Fertility data breach? Learn more about the incident and why attorneys are considering a class action lawsuit."
+ },
+ {
+  "id": "f304fe3ea9",
+  "title": "DoorDash cyberattack: How to check if your data was exposed",
+  "source": "Mashable",
+  "date": "4 hours ago",
+  "first": "2026-12-17T20:57+01:00",
+  "link": "https://mashable.com/tech/doordash-cyberattack-how-to-check-if-data-exposed",
+  "snippet": "DoorDash's AI-assisted data breach may have exposed millions of email addresses. Here's how to check if yours was."
+ },
+ {
   "id": "6fc614d6e4",
   "title": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
   "source": "Reuters",
