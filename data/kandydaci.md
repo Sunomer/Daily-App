@@ -1,40 +1,25 @@
 # Kandydaci – radar ofert logistyki
 
-Ostatni przebieg: 2026-12-16 16:51 (Europe/Warsaw), 2026-12-16T15:57Z UTC
-LinkedIn: 25 kandydatów, 7 zapytań, błędy: „planista logistyki”: HTTP 429
+Ostatni przebieg: 2026-12-17 12:29 (Europe/Warsaw), 2026-12-17T11:35Z UTC
+LinkedIn: 10 kandydatów, 2 zapytań, błędy: „ciągłe doskonalenie logistyka”: HTTP 429
 SerpAPI: 6 kandydatów, 2 wyszukiwań Google (Google Jobs wyłączony), błędy: brak
-Łącznie: 31 kandydatów
+Łącznie: 16 kandydatów
 
 Format: id | stanowisko | firma | lokalizacja | data | wynagrodzenie | źródło | pierwszy raz | treść: tak/nie | link
 
-linkedin-4502697797 | Area Transportation Hub Director | Reckitt | Warszawa | 2026-12-15 | - | LinkedIn | 2026-12-16 | treść: tak | https://pl.linkedin.com/jobs/view/area-transportation-hub-director-at-reckitt-4502697797
 linkedin-4492161111 | Global Director, Parcels Fulfillment & Logistics | Too Good To Go | Warszawa | 2026-12-16 | - | LinkedIn | 2026-11-19 | treść: tak | https://pl.linkedin.com/jobs/view/global-director-parcels-fulfillment-logistics-at-too-good-to-go-4492161111
-linkedin-4502716195 | Global Ocean HUB Director | Reckitt | Warszawa | 2026-12-15 | - | LinkedIn | 2026-12-16 | treść: nie | https://pl.linkedin.com/jobs/view/global-ocean-hub-director-at-reckitt-4502716195
+linkedin-4501658084 | Continuous Improvement Manager | A.P. Moller - Maersk | Warszawa | 2026-12-17 | - | LinkedIn | 2026-12-17 | treść: nie | https://pl.linkedin.com/jobs/view/continuous-improvement-manager-at-a-p-moller-maersk-4501658084
+linkedin-4502369466 | Global Logistics Lead | ICON plc | Warszawa | 2026-12-17 | - | LinkedIn | 2026-12-17 | treść: tak | https://pl.linkedin.com/jobs/view/global-logistics-lead-at-icon-plc-4502369466
 linkedin-4486841976 | Logistics Operations Supervisor (F/M/X) | Mondelēz International | Warszawa | 2026-12-16 | - | LinkedIn | 2026-11-03 | treść: tak | https://pl.linkedin.com/jobs/view/logistics-operations-supervisor-f-m-x-at-mondel%C4%93z-international-4486841976
-linkedin-4502750422 | Kierownik / Kierowniczka Magazynu i Transportu | Praca.pl | Warszawa | 2026-12-15 | - | LinkedIn | 2026-12-16 | treść: tak | https://pl.linkedin.com/jobs/view/kierownik-kierowniczka-magazynu-i-transportu-at-praca-pl-4502750422
+linkedin-4484323773 | Specjalista ds. logistyki | IRS.EU SP. Z O.O. | Grodzisk Mazowiecki | 2026-12-17 | - | LinkedIn | 2026-12-17 | treść: nie | https://pl.linkedin.com/jobs/view/specjalista-ds-logistyki-at-irs-eu-sp-z-o-o-4484323773
 linkedin-4503087035 | Młodszy specjalista / Młodsza specjalistka ds. logistyki | AUTO1 Group | Warszawa | 2026-12-16 | - | LinkedIn | 2026-12-16 | treść: tak | https://pl.linkedin.com/jobs/view/m%C5%82odszy-specjalista-m%C5%82odsza-specjalistka-ds-logistyki-at-auto1-group-4503087035
-linkedin-4503077026 | SC Distribution Solutions Manager | Imperial Brands PLC | Warszawa | 2026-12-16 | - | LinkedIn | 2026-12-16 | treść: nie | https://pl.linkedin.com/jobs/view/sc-distribution-solutions-manager-at-imperial-brands-plc-4503077026
-linkedin-4503003544 | Junior Transport Specialist | Nestlé | Warszawa | 2026-12-16 | - | LinkedIn | 2026-12-16 | treść: nie | https://pl.linkedin.com/jobs/view/junior-transport-specialist-at-nestl%C3%A9-4503003544
-linkedin-4501812035 | Operations Specialist | Bolt | Warszawa | 2026-12-15 | - | LinkedIn | 2026-12-16 | treść: tak | https://pl.linkedin.com/jobs/view/operations-specialist-at-bolt-4501812035
-linkedin-4499410767 | Import/Export Operations Specialist | NCH | Warszawa | 2026-12-16 | - | LinkedIn | 2026-12-08 | treść: tak | https://pl.linkedin.com/jobs/view/import-export-operations-specialist-at-nch-4499410767
-linkedin-4501151713 | EMEA Supplier Development Engineer - Fabrication | Eaton | Warszawa | 2026-12-16 | - | LinkedIn | 2026-12-16 | treść: nie | https://pl.linkedin.com/jobs/view/emea-supplier-development-engineer-fabrication-at-eaton-4501151713
-linkedin-4501148777 | EMEA Supplier Development Engineer - Machining | Eaton | Warszawa | 2026-12-16 | - | LinkedIn | 2026-12-16 | treść: tak | https://pl.linkedin.com/jobs/view/emea-supplier-development-engineer-machining-at-eaton-4501148777
-linkedin-4472191412 | IT Supply Chain Talent Development Program | Procter & Gamble | Warszawa | 2026-12-15 | - | LinkedIn | 2026-12-11 | treść: tak | https://pl.linkedin.com/jobs/view/it-supply-chain-talent-development-program-at-procter-gamble-4472191412
-linkedin-4475820788 | Inventory Manager | Sonova Group | Warszawa | 2026-12-16 | - | LinkedIn | 2026-11-25 | treść: tak | https://pl.linkedin.com/jobs/view/inventory-manager-at-sonova-group-4475820788
-linkedin-4502754308 | Inżynier / Inżynierka jakości produkcji (automotive) | Praca.pl | Błonie | 2026-12-15 | - | LinkedIn | 2026-12-16 | treść: nie | https://pl.linkedin.com/jobs/view/in%C5%BCynier-in%C5%BCynierka-jako%C5%9Bci-produkcji-automotive-at-praca-pl-4502754308
-linkedin-4502736858 | Inżynier Jakości (m/k) | Katcon | Błonie | 2026-12-15 | - | LinkedIn | 2026-12-16 | treść: tak | https://pl.linkedin.com/jobs/view/in%C5%BCynier-jako%C5%9Bci-m-k-at-katcon-4502736858
-linkedin-4501807244 | Specjalistka/Specjalista ds. zarządzania projektami i portfelami | PKO Bank Polski | Warszawa | 2026-12-15 | - | LinkedIn | 2026-12-16 | treść: tak | https://pl.linkedin.com/jobs/view/specjalistka-specjalista-ds-zarz%C4%85dzania-projektami-i-portfelami-at-pko-bank-polski-4501807244
-linkedin-4490283936 | Engineering Operations Coordinator | ALTEN | Warszawa | 2026-12-16 | - | LinkedIn | 2026-12-16 | treść: tak | https://pl.linkedin.com/jobs/view/engineering-operations-coordinator-at-alten-4490283936
-linkedin-4502726130 | Business Analysis Manager | Cisco | Warszawa | 2026-12-15 | - | LinkedIn | 2026-12-16 | treść: tak | https://pl.linkedin.com/jobs/view/business-analysis-manager-at-cisco-4502726130
-linkedin-4502752374 | Koordynator / Koordynatorka ds. Technicznych | Synevo Poland | Warszawa | 2026-12-15 | - | LinkedIn | 2026-12-16 | treść: nie | https://pl.linkedin.com/jobs/view/koordynator-koordynatorka-ds-technicznych-at-synevo-poland-4502752374
-linkedin-4503082006 | Supply Customer Operations Manager with additional languages | Reckitt | Warszawa | 2026-12-16 | - | LinkedIn | 2026-12-16 | treść: tak | https://pl.linkedin.com/jobs/view/supply-customer-operations-manager-with-additional-languages-at-reckitt-4503082006
-linkedin-4502708087 | Specjalista ds. Ekspozycji w Sklepach (K/M/N) | RTV EURO AGD | Warszawa | 2026-12-15 | - | LinkedIn | 2026-12-16 | treść: nie | https://pl.linkedin.com/jobs/view/specjalista-ds-ekspozycji-w-sklepach-k-m-n-at-rtv-euro-agd-4502708087
-linkedin-4502711650 | Projektant / Projektantka (Water & Wastewater Engineering) | Jacobs | Warszawa | 2026-12-15 | - | LinkedIn | 2026-12-16 | treść: tak | https://pl.linkedin.com/jobs/view/projektant-projektantka-water-wastewater-engineering-at-jacobs-4502711650
-linkedin-4501172020 | Deman Planner | Georg Fischer | Warszawa | 2026-12-16 | - | LinkedIn | 2026-12-16 | treść: nie | https://pl.linkedin.com/jobs/view/deman-planner-at-georg-fischer-4501172020
-linkedin-4503045693 | Analityk Sprzedaży / Analityczka Sprzedaży | DHL Express | Warszawa | 2026-12-16 | - | LinkedIn | 2026-12-16 | treść: tak | https://pl.linkedin.com/jobs/view/analityk-sprzeda%C5%BCy-analityczka-sprzeda%C5%BCy-at-dhl-express-4503045693
-theprotocol-it-5df92785e2 | Praca Business Support Operations (BSO) – Specjalista ... | ? | ? | 6 godzin temu | - | Google (SerpAPI) | 2026-12-16 | treść: nie | https://theprotocol.it/szczegoly/praca/business-support-operations-bso-specjalista---specjalistka-ds-wsparcia-operacji-logistycznych-nowa-wies-wroclawska-pow-wroclawski-ryszarda-chomicza-13d,oferta,01000000-3008-0b5b-e44a-08df5b56f812
-praca-11772021 | Marketing Manager - CHC Respiratory Category | ? | ? | 2 godziny temu | - | Google (SerpAPI) | 2026-12-16 | treść: tak | https://www.praca.pl/marketing-manager-chc-respiratory-category_11772021.html
-jobs-smartrecruiters-e2d3cd1f6f | CD PROJEKT RED Senior Engineer, Open World | ? | ? | 3 godziny temu | - | Google (SerpAPI) | 2026-12-16 | treść: tak | https://jobs.smartrecruiters.com/CDPROJEKTRED/744000167411963-senior-engineer-open-world
-jobs-smartrecruiters-49f196df33 | Sales Operations & Data Management Specialist | ? | ? | 3 godziny temu | - | Google (SerpAPI) | 2026-12-16 | treść: tak | https://jobs.smartrecruiters.com/BoschGroup/744000167377039-sales-operations-data-management-specialist
-jobs-smartrecruiters-bbb143f98d | (Senior) Security Engineer – SIEM & Automation (Freelancer) | ? | ? | 24 godziny temu | - | Google (SerpAPI) | 2026-12-16 | treść: tak | https://jobs.smartrecruiters.com/Netcompany1/744000167103272--senior-security-engineer-siem-automation-freelancer-
-jobs-smartrecruiters-6cf33bd57a | Bosch Group Full stack developer | ? | ? | 21 godzin temu | - | Google (SerpAPI) | 2026-12-16 | treść: tak | https://jobs.smartrecruiters.com/BoschGroup/744000167289709-full-stack-developer
+linkedin-4476114899 | Area Business Planning & Adoption Lead | Reckitt | Warszawa | 2026-12-17 | - | LinkedIn | 2026-11-26 | treść: tak | https://pl.linkedin.com/jobs/view/area-business-planning-adoption-lead-at-reckitt-4476114899
+linkedin-4503277083 | Supply Chain & Demand Planning Specialist | Agfa Radiology | Warszawa | 2026-12-16 | - | LinkedIn | 2026-12-17 | treść: tak | https://pl.linkedin.com/jobs/view/supply-chain-demand-planning-specialist-at-agfa-radiology-4503277083
+linkedin-4494442358 | Warehouse Manager | Danfoss | Grodzisk Mazowiecki | 2026-12-16 | - | LinkedIn | 2026-11-25 | treść: tak | https://pl.linkedin.com/jobs/view/warehouse-manager-at-danfoss-4494442358
+linkedin-4494771098 | Kierownik Magazynu | Danfoss | Grodzisk Mazowiecki | 2026-12-16 | - | LinkedIn | 2026-11-25 | treść: tak | https://pl.linkedin.com/jobs/view/kierownik-magazynu-at-danfoss-4494771098
+praca-11772510 | Supplier Quality Engineer (K/M) - NES Fircroft | ? | ? | 20 godzin temu | - | Google (SerpAPI) | 2026-12-17 | treść: tak | https://www.praca.pl/supplier-quality-engineer-k-m_11772510.html
+praca-11770644 | Koordynator ds. Planowania Produkcji i Logistyki (K/M) | ? | ? | 23 godziny temu | - | Google (SerpAPI) | 2026-12-17 | treść: tak | https://www.praca.pl/koordynator-ds-planowania-produkcji-i-logistyki-k-m_11770644.html
+praca-11759973 | Brygadzista / Brygadzistka Produkcji | ? | ? | 20 godzin temu | - | Google (SerpAPI) | 2026-12-17 | treść: tak | https://www.praca.pl/brygadzista-brygadzistka-produkcji_11759973.html
+praca-11772021 | Marketing Manager - CHC Respiratory Category | ? | ? | 21 godzin temu | - | Google (SerpAPI) | 2026-12-16 | treść: tak | https://www.praca.pl/marketing-manager-chc-respiratory-category_11772021.html
+jobs-smartrecruiters-e2d3cd1f6f | CD PROJEKT RED Senior Engineer, Open World | ? | ? | 23 godziny temu | - | Google (SerpAPI) | 2026-12-16 | treść: tak | https://jobs.smartrecruiters.com/CDPROJEKTRED/744000167411963-senior-engineer-open-world
+jobs-smartrecruiters-0f8eb0083f | AECOM Senior Cost Engineer - Project Controls | ? | ? | 7 godzin temu | - | Google (SerpAPI) | 2026-12-17 | treść: tak | https://jobs.smartrecruiters.com/aecom2/744000167590339-senior-cost-engineer-project-controls
