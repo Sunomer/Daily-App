@@ -1,5 +1,59 @@
 [
  {
+  "id": "6fc614d6e4",
+  "title": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
+  "source": "Reuters",
+  "date": "6 hours ago",
+  "first": "2026-12-17T11:33+01:00",
+  "link": "https://www.reuters.com/technology/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack-forbes-2026-12-17/",
+  "snippet": "Anthropic has suspended work ​with Mercor after a cyberattack hit the startup, ‌which provides data to train AI models, Forbes reported on Wednesday,..."
+ },
+ {
+  "id": "25817a02b5",
+  "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+  "source": "BleepingComputer",
+  "date": "9 hours ago",
+  "first": "2026-12-17T11:33+01:00",
+  "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+  "snippet": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered..."
+ },
+ {
+  "id": "7aeb4350c4",
+  "title": "'Substantial number' of customers hit in cyberattack, Athene says",
+  "source": "The Des Moines Register",
+  "date": "14 hours ago",
+  "first": "2026-12-17T11:33+01:00",
+  "link": "https://www.desmoinesregister.com/story/money/business/2026/12/16/athene-cyberattack-retirement-plan-insurance-breach/93261187007/",
+  "snippet": "West Des Moines retirement plan manager Athene says a cyberattack accessed the personal information of a \"substantial number\" of its customers."
+ },
+ {
+  "id": "d3630dda8e",
+  "title": "Pet names and executors among information exposed in Willful data breach",
+  "source": "CBC",
+  "date": "10 hours ago",
+  "first": "2026-12-17T11:33+01:00",
+  "link": "https://www.cbc.ca/news/business/willful-cyberattack-data-breach-9.7464819",
+  "snippet": "A Canadian company that helps people plan their wills has become the latest to report that some of its clients' personal data — from pet names to the first..."
+ },
+ {
+  "id": "46822bbb61",
+  "title": "The Justice Department Was Targeted In An AI-Powered Cyberattack",
+  "source": "Engadget",
+  "date": "9 hours ago",
+  "first": "2026-12-17T11:33+01:00",
+  "link": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/",
+  "snippet": "The Department of Justice has confirmed that it suffered a breach affecting a 'legacy system that was being decommissioned.'"
+ },
+ {
+  "id": "ab60c85c03",
+  "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+  "source": "The Record from Recorded Future News",
+  "date": "13 hours ago",
+  "first": "2026-12-17T11:33+01:00",
+  "link": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+  "snippet": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by..."
+ },
+ {
   "id": "af2ad39531",
   "title": "AI-Powered Cyberattacks Target The Justice Department",
   "source": "Forbes",

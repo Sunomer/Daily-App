@@ -1,8 +1,8 @@
 # Kandydaci – Newsy – elektronika i gry
 
-Ostatni przebieg: 2026-12-16 23:46 (Europe/Warsaw), słot: wieczor
+Ostatni przebieg: 2026-12-17 11:33 (Europe/Warsaw), słot: poludnie
 SerpAPI (Google News, 24 h): 0 wyszukiwań w tym przebiegu, 0 nowych pozycji, błędy: brak
-Zużycie SerpAPI w tym miesiącu: 61 z 250
+Zużycie SerpAPI w tym miesiącu: 62 z 250
 Pozycji w pliku (ostatnie 72 h): 20
 
 Format: id | tytuł | źródło | data w Google | pierwszy raz (Europe/Warsaw) | link | fragment

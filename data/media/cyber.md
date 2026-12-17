@@ -1,12 +1,18 @@
 # Kandydaci – Cyberataki
 
-Ostatni przebieg: 2026-12-16 23:46 (Europe/Warsaw), słot: wieczor
-SerpAPI (Google News, 24 h): 1 wyszukiwań w tym przebiegu, 9 nowych pozycji, błędy: brak
-Zużycie SerpAPI w tym miesiącu: 61 z 250
-Pozycji w pliku (ostatnie 72 h): 39
+Ostatni przebieg: 2026-12-17 11:33 (Europe/Warsaw), słot: poludnie
+SerpAPI (Google News, 24 h): 1 wyszukiwań w tym przebiegu, 6 nowych pozycji, błędy: brak
+Zużycie SerpAPI w tym miesiącu: 62 z 250
+Pozycji w pliku (ostatnie 72 h): 45
 
 Format: id | tytuł | źródło | data w Google | pierwszy raz (Europe/Warsaw) | link | fragment
 
+6fc614d6e4 | Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports | Reuters | 6 hours ago | 2026-12-17T11:33+01:00 | https://www.reuters.com/technology/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack-forbes-2026-12-17/ | Anthropic has suspended work ​with Mercor after a cyberattack hit the startup, ‌which provides data to train AI models, Forbes reported on Wednesday,...
+25817a02b5 | US Justice Department confirms cyberattack amid AI hacking wave | BleepingComputer | 9 hours ago | 2026-12-17T11:33+01:00 | https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/ | The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered...
+7aeb4350c4 | 'Substantial number' of customers hit in cyberattack, Athene says | The Des Moines Register | 14 hours ago | 2026-12-17T11:33+01:00 | https://www.desmoinesregister.com/story/money/business/2026/12/16/athene-cyberattack-retirement-plan-insurance-breach/93261187007/ | West Des Moines retirement plan manager Athene says a cyberattack accessed the personal information of a "substantial number" of its customers.
+d3630dda8e | Pet names and executors among information exposed in Willful data breach | CBC | 10 hours ago | 2026-12-17T11:33+01:00 | https://www.cbc.ca/news/business/willful-cyberattack-data-breach-9.7464819 | A Canadian company that helps people plan their wills has become the latest to report that some of its clients' personal data — from pet names to the first...
+46822bbb61 | The Justice Department Was Targeted In An AI-Powered Cyberattack | Engadget | 9 hours ago | 2026-12-17T11:33+01:00 | https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/ | The Department of Justice has confirmed that it suffered a breach affecting a 'legacy system that was being decommissioned.'
+ab60c85c03 | CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug | The Record from Recorded Future News | 13 hours ago | 2026-12-17T11:33+01:00 | https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS | Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by...
 af2ad39531 | AI-Powered Cyberattacks Target The Justice Department | Forbes | 6 hours ago | 2026-12-16T23:46+01:00 | https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/ | Hacking groups have targeted the Department of Justice using AI-powered tools, attacking the DOJ's emergency alert system designed to keep employees safe.
 2b04c27867 | Principal CEO: Signs ‘AI was involved’ in cyberattack | CNBC | 4 hours ago | 2026-12-16T23:46+01:00 | https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html | Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.
 d62b49c2bd | Justice Department investigating cyberattack on legacy system | Politico | 2 hours ago | 2026-12-16T23:46+01:00 | https://www.politico.com/news/2026/12/16/doj-cyberattack-legacy-system-ai-microsoft-01216051 | Security researchers said the AI-driven attack stole data from a crisis communications system used to send alerts during emergencies.
