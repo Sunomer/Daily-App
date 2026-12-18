@@ -1,5 +1,86 @@
 [
  {
+  "id": "be0d81fe0a",
+  "title": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
+  "source": "Reuters",
+  "date": "12 hours ago",
+  "first": "2026-12-18T11:03+01:00",
+  "link": "https://www.reuters.com/legal/litigation/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause-2026-12-17/",
+  "snippet": "Mercor faced a cyberattack, its CEO said on Thursday, a day after Forbes reported that Anthropic suspended its work ​with the AI startup, marking a second..."
+ },
+ {
+  "id": "45b9ec9960",
+  "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+  "source": "Dark Reading",
+  "date": "11 hours ago",
+  "first": "2026-12-18T11:03+01:00",
+  "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+  "snippet": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions."
+ },
+ {
+  "id": "4b9ed4ea03",
+  "title": "Nevada Health Link says data breach affected about 41,000 consumers",
+  "source": "FOX5 Vegas",
+  "date": "8 hours ago",
+  "first": "2026-12-18T11:03+01:00",
+  "link": "https://www.fox5vegas.com/2026/12/18/nevada-health-link-says-data-breach-affected-about-41000-consumers/",
+  "snippet": "Nevada Health Link says its vendor Vimo reported unauthorized access to personal information affecting about 41000 consumers."
+ },
+ {
+  "id": "300d334a44",
+  "title": "State Department takes systems offline over potential data breach: Report",
+  "source": "The Hill",
+  "date": "10 hours ago",
+  "first": "2026-12-18T11:03+01:00",
+  "link": "https://thehill.com/policy/technology/6289554-state-department-systems-offline-potential-breach/",
+  "snippet": "The State Department investigated a potential security breach by taking systems offline to patch a Microsoft zero-day vulnerability."
+ },
+ {
+  "id": "e71cce1bc6",
+  "title": "Social insurance, health-care numbers breached in Alberta government cyberattack",
+  "source": "Yahoo! Finance Canada",
+  "date": "7 hours ago",
+  "first": "2026-12-18T11:03+01:00",
+  "link": "https://ca.finance.yahoo.com/news/cp-newsalert-alberta-says-sins-204106460.html",
+  "snippet": "EDMONTON — The Alberta government says social insurance numbers, health-care numbers, addresses and more have been breached in a cybersecurity attack and..."
+ },
+ {
+  "id": "b34e660b8b",
+  "title": "Cyberattack on Poland's Orlen disrupts operations in three countries",
+  "source": "Euronews.com",
+  "date": "3 hours ago",
+  "first": "2026-12-18T11:03+01:00",
+  "link": "https://www.euronews.com/2026/12/18/cyberattack-on-polish-oil-giant-orlen-disrupts-operations-in-three-european-countries",
+  "snippet": "Polish oil giant Orlen was hit by a major cyberattack on Thursday, disrupting operations in Poland, Lithuania and the Czech Republic and forcing the company..."
+ },
+ {
+  "id": "bd123b4e98",
+  "title": "Omaha cyberattack linked to others targeting state and local governments",
+  "source": "Nebraska Examiner",
+  "date": "10 hours ago",
+  "first": "2026-12-18T11:03+01:00",
+  "link": "https://nebraskaexaminer.com/2026/12/17/omaha-cyberattack-linked-to-others-targeting-state-and-local-governments/",
+  "snippet": "A cyberattack affecting Omaha's city-county IT network was part of a larger AI attack on municipal and government agencies through a Microsoft flaw,..."
+ },
+ {
+  "id": "86a5009fe5",
+  "title": "Officials identify security flaw behind cyberattack that disrupted Omaha, Douglas County services",
+  "source": "KMTV 3 News Now Omaha",
+  "date": "6 hours ago",
+  "first": "2026-12-18T11:03+01:00",
+  "link": "https://www.3newsnow.com/news/local-news/officials-identify-security-flaw-behind-cyberattack-that-disrupted-omaha-douglas-county-services",
+  "snippet": "Officials say hackers exploited a critical security vulnerability in Microsoft technology to carry out a cyberattack that disrupted several city and county..."
+ },
+ {
+  "id": "816f10b5e8",
+  "title": "Booking.com data breach puts passport and ID data at risk",
+  "source": "Bitdefender",
+  "date": "23 minutes ago",
+  "first": "2026-12-18T11:03+01:00",
+  "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/booking-com-data-breach-december-2026",
+  "snippet": "Booking.com warns of a third-party breach that may have exposed passport and ID data. Here's how to reduce the risk of identity theft."
+ },
+ {
   "id": "4f22125ffd",
   "title": "ReEmployCT Cyberattack Recovery",
   "source": "CT.GOV-Connecticut's Official State Website (.gov)",
@@ -403,95 +484,5 @@
   "first": "2026-12-16T00:49+01:00",
   "link": "https://www.govtech.com/education/higher-ed/spokane-colleges-go-offline-following-data-breach",
   "snippet": "A community college district in Spokane, Wash., took many of its systems offline as a precautionary measure after a cyber attack this week, though students..."
- },
- {
-  "id": "2a82ce5f75",
-  "title": "Principal Financial cyberattack aftermath drags into second week",
-  "source": "Cybersecurity Dive",
-  "date": "3 hours ago",
-  "first": "2026-12-14T21:00+01:00",
-  "link": "https://www.cybersecuritydive.com/news/principal-financial-cyberattack-second-week-401k/877211/",
-  "snippet": "Employees at major companies including American Express and Fidelity National Financial can't access their 401(k) accounts."
- },
- {
-  "id": "82a4e3761c",
-  "title": "Ransomware group ‘Akira’ targeted in global operation",
-  "source": "Europol",
-  "date": "6 hours ago",
-  "first": "2026-12-14T21:00+01:00",
-  "link": "https://www.europol.europa.eu/media-press/newsroom/news/ransomware-group-akira-targeted-in-global-operation",
-  "snippet": "Actions across multiple jurisdictions lead to one arrest, infrastructure taken down and seizures of assets including cryptocurrency wallets."
- },
- {
-  "id": "fae12f6346",
-  "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
-  "source": "PBS",
-  "date": "7 hours ago",
-  "first": "2026-12-14T21:00+01:00",
-  "link": "https://www.pbs.org/newshour/world/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june",
-  "snippet": "British Prime Minister Andy Burnham said the U.K. is “almost certain” the FSB domestic security agency was responsible, calling it “the first Russian..."
- },
- {
-  "id": "c7e8b7d363",
-  "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
-  "source": "The Register",
-  "date": "5 hours ago",
-  "first": "2026-12-14T21:00+01:00",
-  "link": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408",
-  "snippet": "Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw."
- },
- {
-  "id": "02c8a8844e",
-  "title": "NASA, federal agencies hit in AI-powered cyberattack campaign: report",
-  "source": "Fox Business",
-  "date": "3 hours ago",
-  "first": "2026-12-14T21:00+01:00",
-  "link": "https://www.foxbusiness.com/fox-news-tech/nasa-federal-agencies-hit-ai-powered-cyberattack-campaign-report",
-  "snippet": "An AI-powered hacking campaign exploiting a Microsoft IIS web server vulnerability has reportedly compromised more than 300 global organizations."
- },
- {
-  "id": "ce3bb624c9",
-  "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
-  "source": "AP News",
-  "date": "1 hour ago",
-  "first": "2026-12-14T21:00+01:00",
-  "link": "https://apnews.com/article/britain-cyberattack-russia-a8646cad0806bb776a974cf14f9840ba",
-  "snippet": "British Prime Minister Andy Burnham says Russia was behind a cyberattack on the U.K. energy sector in June."
- },
- {
-  "id": "71bc79cfbf",
-  "title": "UK 'almost certain' Russia behind energy cyberattack in June, Burnham says",
-  "source": "Reuters",
-  "date": "10 hours ago",
-  "first": "2026-12-14T21:00+01:00",
-  "link": "https://www.reuters.com/world/uk/uk-almost-certain-russia-behind-energy-cyberattack-burnham-says-2026-12-14/",
-  "snippet": "MIAMI, Dec 14 (Reuters) - Britain is \"almost certain\" that Russia's FSB security service launched a cyberattack on the ​UK energy sector in June,..."
- },
- {
-  "id": "a67f3b19e2",
-  "title": "Multistate outage hits Utah’s state employee payroll system after cyberattack",
-  "source": "Utah News Dispatch",
-  "date": "3 hours ago",
-  "first": "2026-12-14T21:00+01:00",
-  "link": "https://utahnewsdispatch.com/2026/12/14/utah-state-employee-payroll-system-outage-cyberattack/",
-  "snippet": "Just weeks before Christmas, Utah's state employee payroll system has been hit as part of a national wave of cyberattacks."
- },
- {
-  "id": "9001507fcd",
-  "title": "Alaska state government payment system taken down amid multi-state cyberattack",
-  "source": "KTOO",
-  "date": "10 minutes ago",
-  "first": "2026-12-14T21:00+01:00",
-  "link": "https://www.ktoo.org/2026/12/14/alaska-state-government-payment-system-taken-down-amid-multi-state-cyberattack/",
-  "snippet": "The main website for Alaska's Integrated Resource Information System, called IRIS, returned a “page not found” error for much of the day after the Alaska..."
- },
- {
-  "id": "2c38da2627",
-  "title": "More Major Companies Report Retirement-Plan Blackouts After Principal Financial Hack",
-  "source": "Forbes",
-  "date": "5 hours ago",
-  "first": "2026-12-14T21:00+01:00",
-  "link": "https://www.forbes.com/sites/maryroeloffs/2026/12/14/more-major-companies-report-retirement-plan-blackouts-after-principal-financial-hack/",
-  "snippet": "Millions of workers remain locked out of retirement investments, loans, and withdrawals with no restoration timeline."
  }
 ]
