@@ -1,5 +1,86 @@
 [
  {
+  "id": "9729429ddf",
+  "title": "City, county officials identify source of cyberattack causing metro outages",
+  "source": "KETV",
+  "date": "4 hours ago",
+  "first": "2026-12-18T21:02+01:00",
+  "link": "https://www.ketv.com/article/omaha-officials-identify-source-of-cyberattack/74736860",
+  "snippet": "Omaha and Douglas County officials said a cyberattack causing outages across the metro entered the city-county IT network through a critical Microsoft..."
+ },
+ {
+  "id": "4c319c4a75",
+  "title": "Fake Job Interview Led to 1Password Data Breach",
+  "source": "SecurityWeek",
+  "date": "6 hours ago",
+  "first": "2026-12-18T21:02+01:00",
+  "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+  "snippet": "A threat actor targeted a 1Password developer with a fake job interview and stole customer data after compromising their GitHub account."
+ },
+ {
+  "id": "f8f8db255a",
+  "title": "October 2026 Healthcare Data Breach Report",
+  "source": "The HIPAA Journal",
+  "date": "4 hours ago",
+  "first": "2026-12-18T21:02+01:00",
+  "link": "https://www.hipaajournal.com/october-2026-healthcare-data-breach-report/",
+  "snippet": "The U.S. Department of Health and Human Services (HHS) Office for Civil Rights (OCR) data breach portal shows that in October 2026, 87 large healthcare In..."
+ },
+ {
+  "id": "1ebae33e2c",
+  "title": "Deloitte faces class-action lawsuit over US payroll data breach",
+  "source": "https://www.big4news.com/",
+  "date": "3 hours ago",
+  "first": "2026-12-18T21:02+01:00",
+  "link": "https://www.big4news.com/p/eloitte-payroll-data-breach-class-action",
+  "snippet": "Deloitte faces a proposed US class action over its September 2026 payroll data breach, alleging inadequate cybersecurity safeguards and delayed..."
+ },
+ {
+  "id": "c03c8bb828",
+  "title": "41,000 Nevadans affected by Nevada Health Link data breach",
+  "source": "The Nevada Independent",
+  "date": "3 hours ago",
+  "first": "2026-12-18T21:02+01:00",
+  "link": "https://thenevadaindependent.com/article/41000-nevadans-affected-by-nevada-health-link-data-breach",
+  "snippet": "About 41,000 people were impacted by a data breach involving Nevada's health insurance marketplace, according to a Thursday press release from the Nevada..."
+ },
+ {
+  "id": "d8ff1df246",
+  "title": "OhioHealth says data breach exposed personal information of millions dating back to July",
+  "source": "WOSU Public Media",
+  "date": "4 hours ago",
+  "first": "2026-12-18T21:02+01:00",
+  "link": "https://www.wosu.org/2026-12-18/ohiohealth-says-data-breach-exposed-personal-information-of-millions-dating-back-to-july",
+  "snippet": "OhioHealth said Friday the personal information of about three million people may have been accessed during a data breach nearly five months ago."
+ },
+ {
+  "id": "333eb68308",
+  "title": "Maryland restores most unemployment benefits as cyberattack recovery continues",
+  "source": "The Baltimore Banner",
+  "date": "4 hours ago",
+  "first": "2026-12-18T21:02+01:00",
+  "link": "https://www.thebanner.com/politics-power/state-government/moore-unemployment-benefits-cyberattack-VI5TXK34YZFJ7DUTTKMYXQ32AI/",
+  "snippet": "Maryland has found a temporary workaround to keep unemployment insurance payments rolling for those already eligible after an artificial..."
+ },
+ {
+  "id": "6a071414b2",
+  "title": "Nevada Health Link breach hits 41,000 as state cyber troubles mount",
+  "source": "Reno Gazette Journal",
+  "date": "25 minutes ago",
+  "first": "2026-12-18T21:02+01:00",
+  "link": "https://www.rgj.com/story/news/2026/12/18/data-breach-hits-41000-nevada-health-link-users-after-december-outage/93297804007/",
+  "snippet": "Nevada's online health insurance marketplace got hit with a data breach that exposed personal details for 41,000 people — the second significant state..."
+ },
+ {
+  "id": "ee1e85045d",
+  "title": "OhioHealth data breach exposes personal information of nearly 3 million people",
+  "source": "WSYX",
+  "date": "4 hours ago",
+  "first": "2026-12-18T21:02+01:00",
+  "link": "https://abc6onyourside.com/news/local/ohiohealth-data-breach-exposes-personal-information-of-nearly-3-million-people-unauthorized-individual-activity-notification-mail-letter-systems-healthcare-law-enforcement-investifation-website-credit-monitoring-identity-protection-services-enrollment",
+  "snippet": "COLUMBUS, Ohio (WSYX) — OhioHealth is notifying approximately 3 million people, including patients, physicians and advanced practice providers after an..."
+ },
+ {
   "id": "be0d81fe0a",
   "title": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
   "source": "Reuters",
