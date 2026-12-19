@@ -1,5 +1,50 @@
 [
  {
+  "id": "fdaa3dff76",
+  "title": "41,000 Nevadans affected by Nevada Health Link data breach",
+  "source": "Carson Now",
+  "date": "1 hour ago",
+  "first": "2026-12-19T20:17+01:00",
+  "link": "https://www.carsonnow.org/12/19/2026/41000-nevadans-affected-by-nevada-health-link-data-breach",
+  "snippet": "About 41,000 people were impacted by a data breach involving Nevada's health insurance marketplace, according to a Thursday press release from the Nevada..."
+ },
+ {
+  "id": "ec3542222f",
+  "title": "Kentucky to receive nearly $900K in AT&T data breach settlement",
+  "source": "WHAS11",
+  "date": "2 hours ago",
+  "first": "2026-12-19T20:17+01:00",
+  "link": "https://www.whas11.com/video/news/local/kentucky-to-receive-nearly-900k-in-att-data-breach-settlement/417-6e5b79ca-775e-4f78-9f76-13bcdef78ff7",
+  "snippet": "Kentucky Attorney General Russell Coleman says AT&T failed to protect personal information in two data breaches involving millions of customer records."
+ },
+ {
+  "id": "ab15cea3c3",
+  "title": "Oxnard Union confirms data breach two weeks after cyberattack",
+  "source": "Ventura County Star",
+  "date": "6 hours ago",
+  "first": "2026-12-19T20:17+01:00",
+  "link": "https://www.vcstar.com/story/news/education/schoolwatch/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/93304429007/",
+  "snippet": "Oxnard Union High School District administration confirmed Dec. 18 that student and staff's personal data was compromised in a cyber attack two weeks..."
+ },
+ {
+  "id": "ae8539b86c",
+  "title": "OhioHealth data breach: Names, social security numbers of 3 million possibly accessed",
+  "source": "FOX 8 News",
+  "date": "2 hours ago",
+  "first": "2026-12-19T20:17+01:00",
+  "link": "https://fox8.com/news/ohiohealth-data-breach-names-social-security-numbers-of-3-million-possibly-accessed/",
+  "snippet": "Letters are being mailed to those who have been reportedly impacted. OhioHealth is also offering free credit monitoring and identity protection."
+ },
+ {
+  "id": "bf63670fe8",
+  "title": "What Ransomware Recovery Really Costs a Small Business",
+  "source": "Cybersecurity Insiders",
+  "date": "2 hours ago",
+  "first": "2026-12-19T20:17+01:00",
+  "link": "https://www.cybersecurity-insiders.com/what-ransomware-recovery-really-costs-a-small-business/",
+  "snippet": "When a small business gets hit by ransomware, the first question is always the same: how much is the ransom? It is the wrong first question. The ransom is…"
+ },
+ {
   "id": "6675674299",
   "title": "Australian retailers Kmart, Aldi disclose cyberattacks",
   "source": "Reuters",

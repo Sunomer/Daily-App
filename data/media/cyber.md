@@ -1,12 +1,17 @@
 # Kandydaci – Cyberataki
 
-Ostatni przebieg: 2026-12-19 16:12 (Europe/Warsaw), słot: wieczor
+Ostatni przebieg: 2026-12-19 20:17 (Europe/Warsaw), słot: wieczor
 SerpAPI (Google News, 24 h): 1 wyszukiwań w tym przebiegu, 5 nowych pozycji, błędy: brak
-Zużycie SerpAPI w tym miesiącu: 73 z 250
-Pozycji w pliku (ostatnie 72 h): 55
+Zużycie SerpAPI w tym miesiącu: 74 z 250
+Pozycji w pliku (ostatnie 72 h): 60
 
 Format: id | tytuł | źródło | data w Google | pierwszy raz (Europe/Warsaw) | link | fragment
 
+fdaa3dff76 | 41,000 Nevadans affected by Nevada Health Link data breach | Carson Now | 1 hour ago | 2026-12-19T20:17+01:00 | https://www.carsonnow.org/12/19/2026/41000-nevadans-affected-by-nevada-health-link-data-breach | About 41,000 people were impacted by a data breach involving Nevada's health insurance marketplace, according to a Thursday press release from the Nevada...
+ec3542222f | Kentucky to receive nearly $900K in AT&T data breach settlement | WHAS11 | 2 hours ago | 2026-12-19T20:17+01:00 | https://www.whas11.com/video/news/local/kentucky-to-receive-nearly-900k-in-att-data-breach-settlement/417-6e5b79ca-775e-4f78-9f76-13bcdef78ff7 | Kentucky Attorney General Russell Coleman says AT&T failed to protect personal information in two data breaches involving millions of customer records.
+ab15cea3c3 | Oxnard Union confirms data breach two weeks after cyberattack | Ventura County Star | 6 hours ago | 2026-12-19T20:17+01:00 | https://www.vcstar.com/story/news/education/schoolwatch/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/93304429007/ | Oxnard Union High School District administration confirmed Dec. 18 that student and staff's personal data was compromised in a cyber attack two weeks...
+ae8539b86c | OhioHealth data breach: Names, social security numbers of 3 million possibly accessed | FOX 8 News | 2 hours ago | 2026-12-19T20:17+01:00 | https://fox8.com/news/ohiohealth-data-breach-names-social-security-numbers-of-3-million-possibly-accessed/ | Letters are being mailed to those who have been reportedly impacted. OhioHealth is also offering free credit monitoring and identity protection.
+bf63670fe8 | What Ransomware Recovery Really Costs a Small Business | Cybersecurity Insiders | 2 hours ago | 2026-12-19T20:17+01:00 | https://www.cybersecurity-insiders.com/what-ransomware-recovery-really-costs-a-small-business/ | When a small business gets hit by ransomware, the first question is always the same: how much is the ransom? It is the wrong first question. The ransom is…
 6675674299 | Australian retailers Kmart, Aldi disclose cyberattacks | Reuters | 5 hours ago | 2026-12-19T16:12+01:00 | https://www.reuters.com/legal/litigation/australian-retailer-kmart-apologises-after-customers-hit-cyberattack-2026-12-19/ | Australian retailers Kmart and Aldi reported separate cybersecurity attacks on Saturday, ​with Kmart apologising after attackers accessed customer...
 c5fc3b4fd5 | Maryland launches workaround for unemployment claims amid cyberattack outage | Maryland Matters | 14 hours ago | 2026-12-19T16:12+01:00 | https://marylandmatters.org/2026/12/18/maryland-launches-workaround-for-unemployment-claims-amid-cyberattack-outage/ | Maryland has rolled out a temporary workaround for those already receiving unemployment benefits as the state's main system remains offline following what's...
 c8bdfe19ec | Australian retailer Officeworks confirms separate Bazaarvoice data breach | Beinsure | 43 minutes ago | 2026-12-19T16:12+01:00 | https://beinsure.com/news/australian-retailer-officeworks-confirms-separate-bazaarvoice-data-breach/ | Officeworks, a major Australian retailer owned by Wesfarmers, has notified customers of a separate cybersecurity incident involving US-based technology...
