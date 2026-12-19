@@ -1,5 +1,50 @@
 [
  {
+  "id": "6675674299",
+  "title": "Australian retailers Kmart, Aldi disclose cyberattacks",
+  "source": "Reuters",
+  "date": "5 hours ago",
+  "first": "2026-12-19T16:12+01:00",
+  "link": "https://www.reuters.com/legal/litigation/australian-retailer-kmart-apologises-after-customers-hit-cyberattack-2026-12-19/",
+  "snippet": "Australian retailers Kmart and Aldi reported separate cybersecurity attacks on Saturday, ​with Kmart apologising after attackers accessed customer..."
+ },
+ {
+  "id": "c5fc3b4fd5",
+  "title": "Maryland launches workaround for unemployment claims amid cyberattack outage",
+  "source": "Maryland Matters",
+  "date": "14 hours ago",
+  "first": "2026-12-19T16:12+01:00",
+  "link": "https://marylandmatters.org/2026/12/18/maryland-launches-workaround-for-unemployment-claims-amid-cyberattack-outage/",
+  "snippet": "Maryland has rolled out a temporary workaround for those already receiving unemployment benefits as the state's main system remains offline following what's..."
+ },
+ {
+  "id": "c8bdfe19ec",
+  "title": "Australian retailer Officeworks confirms separate Bazaarvoice data breach",
+  "source": "Beinsure",
+  "date": "43 minutes ago",
+  "first": "2026-12-19T16:12+01:00",
+  "link": "https://beinsure.com/news/australian-retailer-officeworks-confirms-separate-bazaarvoice-data-breach/",
+  "snippet": "Officeworks, a major Australian retailer owned by Wesfarmers, has notified customers of a separate cybersecurity incident involving US-based technology..."
+ },
+ {
+  "id": "6ee16f5045",
+  "title": "DoorDash suffers massive data breach, with 270 million customers affected",
+  "source": "Mashable",
+  "date": "7 hours ago",
+  "first": "2026-12-19T16:12+01:00",
+  "link": "https://mashable.com/tech/doordash-data-breach",
+  "snippet": "Food delivery service DoorDash was hacked, and the news isn't good for its customers."
+ },
+ {
+  "id": "d98fb4cf78",
+  "title": "South Africa battles festive season cargo backlog after cyberattack disrupts five major container terminals",
+  "source": "Business Insider Africa",
+  "date": "4 hours ago",
+  "first": "2026-12-19T16:12+01:00",
+  "link": "https://africa.businessinsider.com/local/markets/south-africa-battles-festive-season-cargo-backlog-after-cyberattack-disrupts-five/11mzt82",
+  "snippet": "South Africa lifts force majeure across its container terminals following a cyberattack that disrupted international trade and cargo handling."
+ },
+ {
   "id": "ef295d7f91",
   "title": "Arizona vendors remain unpaid after cyberattack on state payroll contractor",
   "source": "AZ Family",
@@ -448,95 +493,5 @@
   "first": "2026-12-16T23:46+01:00",
   "link": "https://www.ktre.com/2026/12/16/nacogdoches-hospital-district-nears-end-cyberattack-recovery/",
   "snippet": "NACOGDOCHES, Texas (KTRE) - The Nacogdoches County Hospital District says it is nearly finished cleaning up after a cyberattack at the former Nacogdoches..."
- },
- {
-  "id": "ecb668c022",
-  "title": "Nestlé hit with lawsuit as cyberattack fallout escalates",
-  "source": "FoodNavigator.com",
-  "date": "5 hours ago",
-  "first": "2026-12-16T15:51+01:00",
-  "link": "https://www.foodnavigator.com/Article/2026/12/16/nestle-faces-us-lawsuit-after-cyberattack-and-80m-ransom-demand/",
-  "snippet": "Nestlé faces legal action following a major cyberattack that exposed sensitive personal data, with hackers reportedly demanding an $80 million ransom."
- },
- {
-  "id": "e9f232d0ea",
-  "title": "Brunello Cucinelli Hit by Possible Cyberattack",
-  "source": "WSJ",
-  "date": "1 hour ago",
-  "first": "2026-12-16T15:51+01:00",
-  "link": "https://www.wsj.com/business/retail/brunello-cucinelli-hit-by-possible-cyberattack-fc2d97de",
-  "snippet": "The company said a group claimed to have accessed data relating to job applications and information on shipments."
- },
- {
-  "id": "4c6a1648c6",
-  "title": "Countering Ransomware: Government Interventions, 1989–2026",
-  "source": "Royal United Services Institute (RUSI)",
-  "date": "4 hours ago",
-  "first": "2026-12-16T15:51+01:00",
-  "link": "https://my.rusi.org/resource/countering-ransomware-government-interventions-19892026.html",
-  "snippet": "Governments' ransomware response has evolved from isolated policing to coordinated campaigns targeting criminals, infrastructure, finance and victim..."
- },
- {
-  "id": "70ef3ecd7e",
-  "title": "Sainsbury’s data breach adds to UK cyber threat concerns as government warns of rising state-backed attacks",
-  "source": "Industrial Cyber",
-  "date": "6 hours ago",
-  "first": "2026-12-16T15:51+01:00",
-  "link": "https://industrialcyber.co/threat-landscape/sainsburys-data-breach-adds-to-uk-cyber-threat-concerns-as-government-warns-of-rising-state-backed-attacks/",
-  "snippet": "U.K.'s second-largest supermarket chain Sainsbury's disclosed a data breach affecting its Food to Order website, with criminals potentially accessing..."
- },
- {
-  "id": "65d4c96d9b",
-  "title": "Cyberattack-hit Woolworths won't resume online shopping until New Year",
-  "source": "Reuters",
-  "date": "7 hours ago",
-  "first": "2026-12-16T15:51+01:00",
-  "link": "https://www.reuters.com/world/asia-pacific/australias-woolworths-delays-online-shopping-restart-until-2027-after-2026-12-16/",
-  "snippet": "Australia's Woolworths said on Wednesday its online shopping services would not ​resume until the New Year after cyberattacks in early ‌December exposed the..."
- },
- {
-  "id": "05b21982af",
-  "title": "Cyberattack hits 4 Virginia state agencies, prompting new security measures",
-  "source": "WTOP News",
-  "date": "5 hours ago",
-  "first": "2026-12-16T15:51+01:00",
-  "link": "https://wtop.com/virginia/2026/12/cyberattack-hits-4-virginia-state-agencies-prompting-new-security-measures/",
-  "snippet": "Officials in Virginia said the Commonwealth was targeted by a cyberattack on unemployment systems in recent weeks and was the victim of a recent..."
- },
- {
-  "id": "8a5ac03a1d",
-  "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
-  "source": "Al Jazeera",
-  "date": "5 hours ago",
-  "first": "2026-12-16T15:51+01:00",
-  "link": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise",
-  "snippet": "Prime Minister Andy Burnham has promised a 'robust' response to the cyberattack, allegedly carried out by Russia."
- },
- {
-  "id": "190cfd366a",
-  "title": "CYBERATTACK-COMPANIES/",
-  "source": "AppleValleyNewsNow.com",
-  "date": "4 minutes ago",
-  "first": "2026-12-16T15:51+01:00",
-  "link": "https://www.applevalleynewsnow.com/news/shareable-stories/cyberattack-companies/image_7ea6ca1a-1b2a-5ad8-a291-90b782dd0e34.html",
-  "snippet": "The words \"Data Breach\" and PHP code are displayed on a screen in this illustration from Oct. 22."
- },
- {
-  "id": "0f4f3ac21a",
-  "title": "City lottery players hit by personal data breach",
-  "source": "BBC",
-  "date": "50 minutes ago",
-  "first": "2026-12-16T15:51+01:00",
-  "link": "https://www.bbc.com/news/articles/cqn83dnl93keo",
-  "snippet": "Thousands of lottery players in Gloucester have been affected by a data breach. The names, addresses, email addresses, dates of birth and lottery..."
- },
- {
-  "id": "9afa206495",
-  "title": "Hackers target Israeli company with military ties in destructive cyberattack",
-  "source": "The Record from Recorded Future News",
-  "date": "5 hours ago",
-  "first": "2026-12-16T15:51+01:00",
-  "link": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran",
-  "snippet": "The attack involved a previously undocumented strain of data-wiping malware dubbed RandReaper that was deployed across multiple computers on the company's..."
  }
 ]
