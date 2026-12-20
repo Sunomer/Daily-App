@@ -1,5 +1,86 @@
 [
  {
+  "id": "15a340cea6",
+  "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
+  "source": "Al Jazeera",
+  "date": "13 hours ago",
+  "first": "2026-12-20T10:44+01:00",
+  "link": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data",
+  "snippet": "Renfe hasn't confirmed how many customers have been affected but has asked website users to take precautions."
+ },
+ {
+  "id": "d7c5c76a3e",
+  "title": "Australia’s Home Affairs hit by cyber attack on online services",
+  "source": "Reuters",
+  "date": "8 hours ago",
+  "first": "2026-12-20T10:44+01:00",
+  "link": "https://www.reuters.com/world/australias-home-affairs-hit-by-cyber-attack-online-services-2026-12-20/",
+  "snippet": "Australia's Department of Home Affairs said on Sunday it was ​responding to a cyberattack that ‌had hit some \"non-core\" online services, the latest in a..."
+ },
+ {
+  "id": "273bf4ca2b",
+  "title": "Bank of Maharashtra Cyberattack: ₹92.54 Crore Siphoned",
+  "source": "shattered.io",
+  "date": "9 minutes ago",
+  "first": "2026-12-20T10:44+01:00",
+  "link": "https://shattered.io/bank-of-maharashtra-cyberattack-92-54-crore-bcci-1113-transactions-dec-20/",
+  "snippet": "Bank of Maharashtra cyberattack: about ₹92.54 crore siphoned in 1113 transactions to 57 banks. BCCI says its ₹3.92 crore was reversed."
+ },
+ {
+  "id": "97fb1d48dd",
+  "title": "Cyberattack hits Australia's Home Affairs department",
+  "source": "TRT World",
+  "date": "2 hours ago",
+  "first": "2026-12-20T10:44+01:00",
+  "link": "https://www.trtworld.com/article/49c109e860f0",
+  "snippet": "Breach latest in a string of cyber incidents affecting Australian organisations that are being investigated for links to criminal groups."
+ },
+ {
+  "id": "ef3c62f09a",
+  "title": "Cyberattack hits Australia's Home Affairs department",
+  "source": "DW.com",
+  "date": "2 hours ago",
+  "first": "2026-12-20T10:44+01:00",
+  "link": "https://www.dw.com/en/australia-cyberattacks-hacking-home-affairs/a-80267318",
+  "snippet": "Australia's Home Affairs department has reported a \"cyber incident\" affecting \"non-core online services.\" The country has seen a recent wave of cyberattacks..."
+ },
+ {
+  "id": "5cee8e4967",
+  "title": "Malaysia calms cyberattack fears, says no bank savings stolen",
+  "source": "South China Morning Post",
+  "date": "4 hours ago",
+  "first": "2026-12-20T10:44+01:00",
+  "link": "https://www.scmp.com/news/asia/southeast-asia/article/3378742/malaysia-calms-cyberattack-fears-says-no-bank-savings-stolen",
+  "snippet": "Minister Fahmi Fadzil assured public that bank accounts were secure, with new transfer limits imposed to protect money from scammers."
+ },
+ {
+  "id": "b2c857d801",
+  "title": "Customer data in 2 state health exchanges was 'exposed' after cyberattack hit tech vendor",
+  "source": "ABC7 Chicago",
+  "date": "18 hours ago",
+  "first": "2026-12-20T10:44+01:00",
+  "link": "https://abc7chicago.com/story/customer-data-2-state-health-exchanges-was-exposed-cyberattack-hit-tech-vendor/20178806/",
+  "snippet": "Customer data was “exposed” in Illinois and Nevada in cyberattacks that hit state health exchange marketplaces, a vendor says."
+ },
+ {
+  "id": "6898a3568c",
+  "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
+  "source": "Help Net Security",
+  "date": "44 minutes ago",
+  "first": "2026-12-20T10:44+01:00",
+  "link": "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/",
+  "snippet": "Here's an overview of some of last week's most interesting news, articles, interviews and videos: Digital identity bribery is possible with EU wallet."
+ },
+ {
+  "id": "692a0b336f",
+  "title": "Australia’s Home Affairs Department, which oversees cyber policy, hit by cyberattack",
+  "source": "Türkiye Today",
+  "date": "1 hour ago",
+  "first": "2026-12-20T10:44+01:00",
+  "link": "https://www.turkiyetoday.com/world/australia-cyberattack-hits-home-affairs-the-department-in-charge-of-cyber-policy-3234894",
+  "snippet": "Australia cyberattack wave has now reached the Home Affairs department, which took some online forms and portals offline as a precaution."
+ },
+ {
   "id": "fdaa3dff76",
   "title": "41,000 Nevadans affected by Nevada Health Link data breach",
   "source": "Carson Now",
@@ -457,86 +538,5 @@
   "first": "2026-12-17T11:33+01:00",
   "link": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
   "snippet": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by..."
- },
- {
-  "id": "af2ad39531",
-  "title": "AI-Powered Cyberattacks Target The Justice Department",
-  "source": "Forbes",
-  "date": "6 hours ago",
-  "first": "2026-12-16T23:46+01:00",
-  "link": "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/",
-  "snippet": "Hacking groups have targeted the Department of Justice using AI-powered tools, attacking the DOJ's emergency alert system designed to keep employees safe."
- },
- {
-  "id": "2b04c27867",
-  "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
-  "source": "CNBC",
-  "date": "4 hours ago",
-  "first": "2026-12-16T23:46+01:00",
-  "link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
-  "snippet": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage."
- },
- {
-  "id": "d62b49c2bd",
-  "title": "Justice Department investigating cyberattack on legacy system",
-  "source": "Politico",
-  "date": "2 hours ago",
-  "first": "2026-12-16T23:46+01:00",
-  "link": "https://www.politico.com/news/2026/12/16/doj-cyberattack-legacy-system-ai-microsoft-01216051",
-  "snippet": "Security researchers said the AI-driven attack stole data from a crisis communications system used to send alerts during emergencies."
- },
- {
-  "id": "c9b82af3b2",
-  "title": "A cyberattack seized the City of Omaha. Experts say they’re increasingly common.",
-  "source": "Nebraska Public Media",
-  "date": "2 hours ago",
-  "first": "2026-12-16T23:46+01:00",
-  "link": "https://nebraskapublicmedia.org/en/news/news-articles/a-cyberattack-seized-the-city-of-omaha-experts-say-theyre-increasingly-common/",
-  "snippet": "The cyberattack that shut down IT operations at the City of Omaha and Douglas County is one of the most recent examples of widespread attacks accelerated by..."
- },
- {
-  "id": "093b6eaa1a",
-  "title": "Brunello Cucinelli, Loro Piana probe reported cyberattack on Italian luxury firms",
-  "source": "Reuters",
-  "date": "4 hours ago",
-  "first": "2026-12-16T23:46+01:00",
-  "link": "https://www.reuters.com/world/italys-brunello-cucinelli-investigates-reports-hacker-attack-2026-12-16/",
-  "snippet": "Italian luxury group Brunello Cucinelli and LVMH-owned Loro Piana ​said on Wednesday they were investigating reports of a cyberattack targeting ‌several..."
- },
- {
-  "id": "9b34aae6e1",
-  "title": "Labcorp hit with class actions after hackers claim responsibility for data breach",
-  "source": "Courthouse News",
-  "date": "3 hours ago",
-  "first": "2026-12-16T23:46+01:00",
-  "link": "https://www.courthousenews.com/labcorp-hit-with-class-actions-after-hackers-claim-responsibility-for-data-breach/",
-  "snippet": "Cybercriminal group Inception has claimed responsibility for a cyberattack on Labcorp."
- },
- {
-  "id": "ce68be0da7",
-  "title": "Empower Data Breach: Discloses No Customer Funds Taken",
-  "source": "401k Specialist",
-  "date": "4 hours ago",
-  "first": "2026-12-16T23:46+01:00",
-  "link": "https://401kspecialistmag.com/empower-data-breach/",
-  "snippet": "Empower reports unauthorized access to customer data but says no funds were taken, services remain uninterrupted and the threat is contained."
- },
- {
-  "id": "022f09b65b",
-  "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
-  "source": "SecurityWeek",
-  "date": "11 hours ago",
-  "first": "2026-12-16T23:46+01:00",
-  "link": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
-  "snippet": "MetLife, Athene, and Allstate have disclosed cyberattacks in SEC filings, as a wave of incidents continues to hit the insurance sector."
- },
- {
-  "id": "e259435d77",
-  "title": "‘Really long 11 months’: Nacogdoches hospital district nears end of cyberattack recovery",
-  "source": "KTRE",
-  "date": "1 hour ago",
-  "first": "2026-12-16T23:46+01:00",
-  "link": "https://www.ktre.com/2026/12/16/nacogdoches-hospital-district-nears-end-cyberattack-recovery/",
-  "snippet": "NACOGDOCHES, Texas (KTRE) - The Nacogdoches County Hospital District says it is nearly finished cleaning up after a cyberattack at the former Nacogdoches..."
  }
 ]
