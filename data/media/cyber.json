@@ -1,5 +1,86 @@
 [
  {
+  "id": "857cbaf3a7",
+  "title": "Cyberattack hits Australia’s Home Affairs Department",
+  "source": "Al Jazeera",
+  "date": "10 hours ago",
+  "first": "2026-12-20T20:35+01:00",
+  "link": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department",
+  "snippet": "Department says it is “responding to a cyber incident affecting a limited number of non-core online services”."
+ },
+ {
+  "id": "055be320b9",
+  "title": "Cyberattack disrupts Libyan state websites",
+  "source": "Reuters",
+  "date": "7 hours ago",
+  "first": "2026-12-20T20:35+01:00",
+  "link": "https://www.reuters.com/world/africa/cyberattack-disrupts-libyan-state-websites-2026-12-20/",
+  "snippet": "A cyberattack targeting servers ​operated by Libya's state-owned ‌telecommunications company partially disrupted access to ​several government websites,..."
+ },
+ {
+  "id": "f3aad41f80",
+  "title": "Quest data breach may have exposed patient information for millions",
+  "source": "Hartford Courant",
+  "date": "1 hour ago",
+  "first": "2026-12-20T20:35+01:00",
+  "link": "https://www.courant.com/2026/12/20/quest-data-breach-may-have-exposed-patient-information-for-millions/",
+  "snippet": "Quest Diagnostics data breach in October has potentially exposed patients personal information to an unauthorized third party."
+ },
+ {
+  "id": "26654180ca",
+  "title": "Major energy company data breach exposes personal information",
+  "source": "Fox News",
+  "date": "7 hours ago",
+  "first": "2026-12-20T20:35+01:00",
+  "link": "https://www.foxnews.com/tech/major-energy-company-data-breach-exposes-personal-information",
+  "snippet": "NRG Energy disclosed a data breach exposing customer names, addresses and dates of birth. The company says financial data remains secure and service is..."
+ },
+ {
+  "id": "76afc6d10c",
+  "title": "Feds, bank representatives assuring Canadians on money security after cyberattack warnings",
+  "source": "CBC",
+  "date": "19 minutes ago",
+  "first": "2026-12-20T20:35+01:00",
+  "link": "https://www.cbc.ca/news/politics/canada-bank-security-cyberattack-finance-minister-champagne-9.7469533",
+  "snippet": "After the federal government published a checklist on preparing for digital disruption earlier this week amid public concerns over cyberattacks,..."
+ },
+ {
+  "id": "2538a23531",
+  "title": "Australia's home affairs department hit by cyberattack",
+  "source": "Euronews",
+  "date": "9 hours ago",
+  "first": "2026-12-20T20:35+01:00",
+  "link": "https://www.euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack",
+  "snippet": "Home Affairs Minister Tony Burke issued a stark warning earlier this month about the growing potential for artificial intelligence to be exploited in..."
+ },
+ {
+  "id": "48735e28e5",
+  "title": "Cyberattack exposes personal data of Swiss canton civil servants",
+  "source": "Anadolu Ajansı",
+  "date": "5 hours ago",
+  "first": "2026-12-20T20:35+01:00",
+  "link": "https://www.aa.com.tr/en/europe/cyberattack-exposes-personal-data-of-swiss-canton-civil-servants/4165215",
+  "snippet": "Nearly 20000 email addresses reportedly stolen from public-sector workers' federation in Valais / Anadolu."
+ },
+ {
+  "id": "a75f46df8d",
+  "title": "Cyberattack strikes Australia’s Home Affairs department",
+  "source": "Taipei Times",
+  "date": "4 hours ago",
+  "first": "2026-12-20T20:35+01:00",
+  "link": "https://www.taipeitimes.com/News/front/archives/2026/12/21/2003869827",
+  "snippet": "Australia's Department of Home Affairs yesterday said that it was investigating a “cyber incident,” joining scores of organizations nationwide falling..."
+ },
+ {
+  "id": "273788bf0d",
+  "title": "Omaha-Douglas County cyberattack: Officials continue to work on service restoration",
+  "source": "WOWT",
+  "date": "4 minutes ago",
+  "first": "2026-12-20T20:35+01:00",
+  "link": "https://www.wowt.com/2026/12/20/omaha-douglas-county-cyberattack-officials-continue-work-service-restoration/",
+  "snippet": "Officials are still working to restore services in Omaha and Douglas County a week after the start of a cyberattack."
+ },
+ {
   "id": "15a340cea6",
   "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
   "source": "Al Jazeera",
@@ -484,59 +565,5 @@
   "first": "2026-12-17T20:57+01:00",
   "link": "https://mashable.com/tech/doordash-cyberattack-how-to-check-if-data-exposed",
   "snippet": "DoorDash's AI-assisted data breach may have exposed millions of email addresses. Here's how to check if yours was."
- },
- {
-  "id": "6fc614d6e4",
-  "title": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
-  "source": "Reuters",
-  "date": "6 hours ago",
-  "first": "2026-12-17T11:33+01:00",
-  "link": "https://www.reuters.com/technology/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack-forbes-2026-12-17/",
-  "snippet": "Anthropic has suspended work ​with Mercor after a cyberattack hit the startup, ‌which provides data to train AI models, Forbes reported on Wednesday,..."
- },
- {
-  "id": "25817a02b5",
-  "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-  "source": "BleepingComputer",
-  "date": "9 hours ago",
-  "first": "2026-12-17T11:33+01:00",
-  "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-  "snippet": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered..."
- },
- {
-  "id": "7aeb4350c4",
-  "title": "'Substantial number' of customers hit in cyberattack, Athene says",
-  "source": "The Des Moines Register",
-  "date": "14 hours ago",
-  "first": "2026-12-17T11:33+01:00",
-  "link": "https://www.desmoinesregister.com/story/money/business/2026/12/16/athene-cyberattack-retirement-plan-insurance-breach/93261187007/",
-  "snippet": "West Des Moines retirement plan manager Athene says a cyberattack accessed the personal information of a \"substantial number\" of its customers."
- },
- {
-  "id": "d3630dda8e",
-  "title": "Pet names and executors among information exposed in Willful data breach",
-  "source": "CBC",
-  "date": "10 hours ago",
-  "first": "2026-12-17T11:33+01:00",
-  "link": "https://www.cbc.ca/news/business/willful-cyberattack-data-breach-9.7464819",
-  "snippet": "A Canadian company that helps people plan their wills has become the latest to report that some of its clients' personal data — from pet names to the first..."
- },
- {
-  "id": "46822bbb61",
-  "title": "The Justice Department Was Targeted In An AI-Powered Cyberattack",
-  "source": "Engadget",
-  "date": "9 hours ago",
-  "first": "2026-12-17T11:33+01:00",
-  "link": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/",
-  "snippet": "The Department of Justice has confirmed that it suffered a breach affecting a 'legacy system that was being decommissioned.'"
- },
- {
-  "id": "ab60c85c03",
-  "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
-  "source": "The Record from Recorded Future News",
-  "date": "13 hours ago",
-  "first": "2026-12-17T11:33+01:00",
-  "link": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
-  "snippet": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by..."
  }
 ]
