@@ -1,5 +1,95 @@
 [
  {
+  "id": "e1e1a05111",
+  "title": "Cyberattack targets Libya’s government websites, disrupts services",
+  "source": "Al Jazeera",
+  "date": "11 hours ago",
+  "first": "2026-12-21T12:12+01:00",
+  "link": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services",
+  "snippet": "Technical teams are investigating the cyberattack on Libya's servers as its origins and full impact remain unclear."
+ },
+ {
+  "id": "87a8c49ee2",
+  "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+  "source": "SecurityWeek",
+  "date": "1 hour ago",
+  "first": "2026-12-21T12:12+01:00",
+  "link": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+  "snippet": "Musical instrument retailer Guitar Center has disclosed a data breach exposing payment card information of nearly 4.4 million people."
+ },
+ {
+  "id": "2bf8e3b809",
+  "title": "Native Instruments discloses customer data breach caused by an unrevoked credential",
+  "source": "Help Net Security",
+  "date": "3 hours ago",
+  "first": "2026-12-21T12:12+01:00",
+  "link": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/",
+  "snippet": "Native Instruments customers' names, email and postal addresses may have been copied in a data breach caused by a credential left active."
+ },
+ {
+  "id": "1b43916de1",
+  "title": "Belgian tax authority hit by cyberattack affecting 600,000 people",
+  "source": "Euronews.com",
+  "date": "3 hours ago",
+  "first": "2026-12-21T12:12+01:00",
+  "link": "https://www.euronews.com/2026/12/21/belgian-tax-authority-hit-by-cyberattack-affecting-600000-people",
+  "snippet": "Personal data, including names and postcodes, was stolen in the attack, while around 27000 people also had their addresses and bank account numbers exposed."
+ },
+ {
+  "id": "02efdfe6c8",
+  "title": "Carnegie Mellon University dealing with suspected AI-powered cyberattack, email shows",
+  "source": "WPXI",
+  "date": "9 hours ago",
+  "first": "2026-12-21T12:12+01:00",
+  "link": "https://www.wpxi.com/news/local/carnegie-mellon-university-dealing-with-suspected-ai-powered-cyberattack-email-shows/Y3U6ARM43FBMTC4YVBVDCWSPQY/",
+  "snippet": "Carnegie Mellon University is dealing with a suspected AI-based cyberattack that apparently started late last week."
+ },
+ {
+  "id": "3e51ad1612",
+  "title": "Dutch passengers may be among those affected by Eurostar cyberattack",
+  "source": "NL Times",
+  "date": "5 hours ago",
+  "first": "2026-12-21T12:12+01:00",
+  "link": "https://nltimes.nl/2026/12/21/dutch-passengers-may-among-affected-eurostar-cyberattack-0",
+  "snippet": "The high-speed rail company Eurostar says it has become the victim of a cyberattack that may have exposed passengers' personal information,..."
+ },
+ {
+  "id": "a22f06147a",
+  "title": "Kansas cyberattack leaves some people waiting even longer for unemployment payments",
+  "source": "KCUR",
+  "date": "1 hour ago",
+  "first": "2026-12-21T12:12+01:00",
+  "link": "https://www.kcur.org/2026-12-21/kansas-cyberattack-leaves-some-people-waiting-even-longer-for-unemployment-payments",
+  "snippet": "Sarah Tucker has been trying for months to get unemployment payments. The cyberattack is yet another delay."
+ },
+ {
+  "id": "108934b75f",
+  "title": "A cyberattack every week in 2027. Hotel software is already on the list.",
+  "source": "Hospitality Net",
+  "date": "4 hours ago",
+  "first": "2026-12-21T12:12+01:00",
+  "link": "https://www.hospitalitynet.org/opinion/4136149/a-cyberattack-every-week-in-2027-hotel-software-is-already-on-the-list",
+  "snippet": "Bill Gates predicts weekly cyberattacks in 2027; hotels face growing risk as attackers shift to PMS, channel managers and booking vendors,..."
+ },
+ {
+  "id": "437eb52fdb",
+  "title": "Akira Ransomware: Tactics, CVEs and Defense",
+  "source": "cyfirma",
+  "date": "6 hours ago",
+  "first": "2026-12-21T12:12+01:00",
+  "link": "https://www.cyfirma.com/cyberpedia/akira-ransomware-group/",
+  "snippet": "Akira ransomware explained: how it gets in through VPNs and Veeam, the CVEs in the CISA advisory, ESXi attacks, CYFIRMA's tracking and defense by stage."
+ },
+ {
+  "id": "9e7a0af51a",
+  "title": "Ransomware group n0n claims to have breached Amazon and other major corporations",
+  "source": "SC Media",
+  "date": "9 hours ago",
+  "first": "2026-12-21T12:12+01:00",
+  "link": "https://www.scworld.com/brief/ransomware-group-n0n-claims-to-have-breached-amazon-and-other-major-corporations",
+  "snippet": "As noted by Tech Radar, the emerging ransomware group known as n0n has publicly claimed to have stolen over 102 million records associated with Amazon..."
+ },
+ {
   "id": "857cbaf3a7",
   "title": "Cyberattack hits Australia’s Home Affairs Department",
   "source": "Al Jazeera",
@@ -394,176 +484,5 @@
   "first": "2026-12-18T21:02+01:00",
   "link": "https://abc6onyourside.com/news/local/ohiohealth-data-breach-exposes-personal-information-of-nearly-3-million-people-unauthorized-individual-activity-notification-mail-letter-systems-healthcare-law-enforcement-investifation-website-credit-monitoring-identity-protection-services-enrollment",
   "snippet": "COLUMBUS, Ohio (WSYX) — OhioHealth is notifying approximately 3 million people, including patients, physicians and advanced practice providers after an..."
- },
- {
-  "id": "be0d81fe0a",
-  "title": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
-  "source": "Reuters",
-  "date": "12 hours ago",
-  "first": "2026-12-18T11:03+01:00",
-  "link": "https://www.reuters.com/legal/litigation/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause-2026-12-17/",
-  "snippet": "Mercor faced a cyberattack, its CEO said on Thursday, a day after Forbes reported that Anthropic suspended its work ​with the AI startup, marking a second..."
- },
- {
-  "id": "45b9ec9960",
-  "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
-  "source": "Dark Reading",
-  "date": "11 hours ago",
-  "first": "2026-12-18T11:03+01:00",
-  "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-  "snippet": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions."
- },
- {
-  "id": "4b9ed4ea03",
-  "title": "Nevada Health Link says data breach affected about 41,000 consumers",
-  "source": "FOX5 Vegas",
-  "date": "8 hours ago",
-  "first": "2026-12-18T11:03+01:00",
-  "link": "https://www.fox5vegas.com/2026/12/18/nevada-health-link-says-data-breach-affected-about-41000-consumers/",
-  "snippet": "Nevada Health Link says its vendor Vimo reported unauthorized access to personal information affecting about 41000 consumers."
- },
- {
-  "id": "300d334a44",
-  "title": "State Department takes systems offline over potential data breach: Report",
-  "source": "The Hill",
-  "date": "10 hours ago",
-  "first": "2026-12-18T11:03+01:00",
-  "link": "https://thehill.com/policy/technology/6289554-state-department-systems-offline-potential-breach/",
-  "snippet": "The State Department investigated a potential security breach by taking systems offline to patch a Microsoft zero-day vulnerability."
- },
- {
-  "id": "e71cce1bc6",
-  "title": "Social insurance, health-care numbers breached in Alberta government cyberattack",
-  "source": "Yahoo! Finance Canada",
-  "date": "7 hours ago",
-  "first": "2026-12-18T11:03+01:00",
-  "link": "https://ca.finance.yahoo.com/news/cp-newsalert-alberta-says-sins-204106460.html",
-  "snippet": "EDMONTON — The Alberta government says social insurance numbers, health-care numbers, addresses and more have been breached in a cybersecurity attack and..."
- },
- {
-  "id": "b34e660b8b",
-  "title": "Cyberattack on Poland's Orlen disrupts operations in three countries",
-  "source": "Euronews.com",
-  "date": "3 hours ago",
-  "first": "2026-12-18T11:03+01:00",
-  "link": "https://www.euronews.com/2026/12/18/cyberattack-on-polish-oil-giant-orlen-disrupts-operations-in-three-european-countries",
-  "snippet": "Polish oil giant Orlen was hit by a major cyberattack on Thursday, disrupting operations in Poland, Lithuania and the Czech Republic and forcing the company..."
- },
- {
-  "id": "bd123b4e98",
-  "title": "Omaha cyberattack linked to others targeting state and local governments",
-  "source": "Nebraska Examiner",
-  "date": "10 hours ago",
-  "first": "2026-12-18T11:03+01:00",
-  "link": "https://nebraskaexaminer.com/2026/12/17/omaha-cyberattack-linked-to-others-targeting-state-and-local-governments/",
-  "snippet": "A cyberattack affecting Omaha's city-county IT network was part of a larger AI attack on municipal and government agencies through a Microsoft flaw,..."
- },
- {
-  "id": "86a5009fe5",
-  "title": "Officials identify security flaw behind cyberattack that disrupted Omaha, Douglas County services",
-  "source": "KMTV 3 News Now Omaha",
-  "date": "6 hours ago",
-  "first": "2026-12-18T11:03+01:00",
-  "link": "https://www.3newsnow.com/news/local-news/officials-identify-security-flaw-behind-cyberattack-that-disrupted-omaha-douglas-county-services",
-  "snippet": "Officials say hackers exploited a critical security vulnerability in Microsoft technology to carry out a cyberattack that disrupted several city and county..."
- },
- {
-  "id": "816f10b5e8",
-  "title": "Booking.com data breach puts passport and ID data at risk",
-  "source": "Bitdefender",
-  "date": "23 minutes ago",
-  "first": "2026-12-18T11:03+01:00",
-  "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/booking-com-data-breach-december-2026",
-  "snippet": "Booking.com warns of a third-party breach that may have exposed passport and ID data. Here's how to reduce the risk of identity theft."
- },
- {
-  "id": "4f22125ffd",
-  "title": "ReEmployCT Cyberattack Recovery",
-  "source": "CT.GOV-Connecticut's Official State Website (.gov)",
-  "date": "10 minutes ago",
-  "first": "2026-12-17T20:57+01:00",
-  "link": "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery",
-  "snippet": "Preliminary estimated re-launch timing for ReEmployCT is Tuesday, December 22, 2026. The agency is currently manually reviewing payments for continuing..."
- },
- {
-  "id": "a215475e4d",
-  "title": "Cyberattack hits Orlen gas trading, plus Czech and Lithuanian operations",
-  "source": "Reuters",
-  "date": "3 hours ago",
-  "first": "2026-12-17T20:57+01:00",
-  "link": "https://www.reuters.com/business/energy/polands-orlen-confirms-cyberattack-halts-gas-trading-exchange-2026-12-17/",
-  "snippet": "Polish energy group Orlen was hit by a cyberattack on Thursday that forced its Plock refinery to disconnect from ​IT systems and disrupted gas trading,..."
- },
- {
-  "id": "35764ec902",
-  "title": "Nestlé cyberattack: What happened, when and why it matters",
-  "source": "FoodNavigator.com",
-  "date": "9 hours ago",
-  "first": "2026-12-17T20:57+01:00",
-  "link": "https://www.foodnavigator.com/Article/2026/12/17/nestle-cyberattack-what-happened-when-and-why-it-matters/",
-  "snippet": "Nestlé's cyberattack exposes growing cybersecurity risks across the food and beverage industry, from data theft and ransom demands to legal action."
- },
- {
-  "id": "c89dadd631",
-  "title": "N0n Group Makes Up Quarter of Ransomware Attacks in November",
-  "source": "Infosecurity Magazine",
-  "date": "9 hours ago",
-  "first": "2026-12-17T20:57+01:00",
-  "link": "https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/",
-  "snippet": "NCC Group highlighted N0n's extensive investment in AI tooling to help it emerge as the most active ransomware group in November."
- },
- {
-  "id": "b8f47f2ba1",
-  "title": "Polish energy giant Orlen hit by major cyberattack says attack came ‘from the east’",
-  "source": "TVP World",
-  "date": "2 hours ago",
-  "first": "2026-12-17T20:57+01:00",
-  "link": "https://tvpworld.com/97088461/polish-energy-giant-orlen-hit-by-major-cyberattack",
-  "snippet": "Polish energy giant Orlen has been hit by a major cyberattack that it says likely originated “from the east”."
- },
- {
-  "id": "83d6fe601a",
-  "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
-  "source": "The Record from Recorded Future News",
-  "date": "6 hours ago",
-  "first": "2026-12-17T20:57+01:00",
-  "link": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
-  "snippet": "Italian luxury fashion houses Brunello Cucinelli and Loro Piana said they are investigating suspected cyberattacks after a ransomware group claimed to have..."
- },
- {
-  "id": "baa3647c93",
-  "title": "Omaha cyberattack: Some services set to reopen as recovery continues",
-  "source": "WOWT",
-  "date": "47 minutes ago",
-  "first": "2026-12-17T20:57+01:00",
-  "link": "https://www.wowt.com/2026/12/17/omaha-cyberattack-some-services-set-reopen-recovery-continues/",
-  "snippet": "Omaha and Douglas County continue working to restore services after a cyberattack disrupted their systems."
- },
- {
-  "id": "fbf4bb0649",
-  "title": "DoorDash faces possible class action over data breach",
-  "source": "Minnesota Lawyer",
-  "date": "2 hours ago",
-  "first": "2026-12-17T20:57+01:00",
-  "link": "https://minnlawyer.com/2026/12/17/doordash-faces-possible-class-action-over-data-breach/",
-  "snippet": "Minnesota plaintiff sues DoorDash over a 2026 data breach allegedly exposing millions of consumer records, claiming negligence and inadequate cybersecurity."
- },
- {
-  "id": "9b5c003198",
-  "title": "CNY Fertility Data Breach Potentially Exposes SSNs; Lawsuit Possible",
-  "source": "ClassAction.org",
-  "date": "3 hours ago",
-  "first": "2026-12-17T20:57+01:00",
-  "link": "https://www.classaction.org/data-breach-lawsuits/cny-fertility-december-2026",
-  "snippet": "Affected by the CNY Fertility data breach? Learn more about the incident and why attorneys are considering a class action lawsuit."
- },
- {
-  "id": "f304fe3ea9",
-  "title": "DoorDash cyberattack: How to check if your data was exposed",
-  "source": "Mashable",
-  "date": "4 hours ago",
-  "first": "2026-12-17T20:57+01:00",
-  "link": "https://mashable.com/tech/doordash-cyberattack-how-to-check-if-data-exposed",
-  "snippet": "DoorDash's AI-assisted data breach may have exposed millions of email addresses. Here's how to check if yours was."
  }
 ]
