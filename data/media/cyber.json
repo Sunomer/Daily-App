@@ -1,5 +1,95 @@
 [
  {
+  "id": "2724c625f7",
+  "title": "Carnegie Mellon adds safeguards after cyberattack on computer systems",
+  "source": "WTAE",
+  "date": "2 hours ago",
+  "first": "2026-12-21T23:44+01:00",
+  "link": "https://www.wtae.com/article/carnegie-mellon-ai-cyberattack/74762584",
+  "snippet": "Carnegie Mellon University systems were the target of an AI-assisted cyberattack, according to the university."
+ },
+ {
+  "id": "e45b3f03b1",
+  "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
+  "source": "Al Jazeera",
+  "date": "2 hours ago",
+  "first": "2026-12-21T23:44+01:00",
+  "link": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted",
+  "snippet": "Authority says citizens' information was protected, just days after a cyberattack on Spain's rail operator."
+ },
+ {
+  "id": "7cec90b9ea",
+  "title": "Spain's traffic authority says services hit by cyberattack",
+  "source": "Reuters",
+  "date": "6 hours ago",
+  "first": "2026-12-21T23:44+01:00",
+  "link": "https://www.reuters.com/technology/spains-traffic-authority-says-services-affected-cybersecurity-incident-2026-12-21/",
+  "snippet": "Spain's traffic and road safety authority said ​on Monday that some of its services had ‌been hit by a cyberattack and that disruptions could last several..."
+ },
+ {
+  "id": "7f6869c6a4",
+  "title": "Cyberattack disrupts Orlando Health's 24-hospital network and Alabama affiliate Baptist Health",
+  "source": "CEO Economy",
+  "date": "5 hours ago",
+  "first": "2026-12-21T23:44+01:00",
+  "link": "https://ceoeconomy.com/article/cyberattack-disrupts-orlando-healths-24-hospital-network-and-alabama-a",
+  "snippet": "A cyber event has knocked out phone lines and electronic systems across Orlando Health's 24 Florida hospitals and sister system Baptist Health in Alabama…"
+ },
+ {
+  "id": "ea3e93a165",
+  "title": "AT&T to Spend $75 Million on Cybersecurity After FCC Probe Into Data Breach",
+  "source": "WSJ",
+  "date": "3 hours ago",
+  "first": "2026-12-21T23:44+01:00",
+  "link": "https://www.wsj.com/business/telecom/at-t-to-spend-75-million-on-cybersecurity-after-fcc-probe-into-data-breach-89c18fc4",
+  "snippet": "The company will also make a voluntary contribution of $15 million to the U.S. Treasury as part of the resolution."
+ },
+ {
+  "id": "18fab1f941",
+  "title": "'Cyberattack' disrupts phone lines and electronic systems at Orlando Health, Baptist Health",
+  "source": "WVTM Channel 13",
+  "date": "3 hours ago",
+  "first": "2026-12-21T23:44+01:00",
+  "link": "https://www.wvtm13.com/article/orlando-health-baptist-health-cyber-attack-alabama/74759353",
+  "snippet": "A cyberattack has disrupted electronic systems and phone lines at a health care network with locations in Central Alabama."
+ },
+ {
+  "id": "ef64235997",
+  "title": "Kansas Gov. Kelly issues disaster declaration after AI-driven cyberattack",
+  "source": "KSHB 41 Kansas City",
+  "date": "6 hours ago",
+  "first": "2026-12-21T23:44+01:00",
+  "link": "https://www.kshb.com/news/local-news/kansas-gov-kelly-issues-disaster-declaration-after-ai-driven-cyberattack",
+  "snippet": "Kansas Gov. Laura Kelly issued a disaster declaration as the state continues to recover from an AI-driven cyberattack earlier this month."
+ },
+ {
+  "id": "e585ff31b5",
+  "title": "North Carolina to receive $2 million in AT&T data breach settlement",
+  "source": "FOX5 Vegas",
+  "date": "27 minutes ago",
+  "first": "2026-12-21T23:44+01:00",
+  "link": "https://www.fox5vegas.com/video/2026/12/22/north-carolina-receive-2-million-att-data-breach-settlement/",
+  "snippet": "North Carolina will receive more than $2 million as part of a $59 million settlement with AT&T over allegations that the company failed to protect..."
+ },
+ {
+  "id": "7d6ab90925",
+  "title": "Hong Kong eyes hefty fines for data breach reporting failures",
+  "source": "Business Insurance",
+  "date": "3 hours ago",
+  "first": "2026-12-21T23:44+01:00",
+  "link": "https://www.businessinsurance.com/hong-kong-eyes-hefty-fines-for-data-breach-reporting-failures/",
+  "snippet": "Hong Kong's data privacy regulators have proposed requiring organizations to notify the privacy watchdog and affected individuals within 48 hours of..."
+ },
+ {
+  "id": "f4c4c9a03c",
+  "title": "Cyberattack hits some Wyoming state government servers",
+  "source": "Wyoming Public Media",
+  "date": "5 hours ago",
+  "first": "2026-12-21T23:44+01:00",
+  "link": "https://www.wyomingpublicmedia.org/politics-government/2026-12-21/cyberattack-hits-some-wyoming-state-government-servers",
+  "snippet": "Some state websites, including the secretary of state's business e-filing page, returned error codes Monday morning."
+ },
+ {
   "id": "e1e1a05111",
   "title": "Cyberattack targets Libya’s government websites, disrupts services",
   "source": "Al Jazeera",
@@ -403,86 +493,5 @@
   "first": "2026-12-19T10:38+01:00",
   "link": "https://www.usnews.com/news/us/articles/2026-12-18/customer-data-in-2-state-health-exchanges-was-exposed-after-cyberattack-hit-tech-vendor",
   "snippet": "A company that helps run health insurance exchanges said Friday that customer data in Illinois and Nevada was “exposed” in a cybersecurity attack that..."
- },
- {
-  "id": "9729429ddf",
-  "title": "City, county officials identify source of cyberattack causing metro outages",
-  "source": "KETV",
-  "date": "4 hours ago",
-  "first": "2026-12-18T21:02+01:00",
-  "link": "https://www.ketv.com/article/omaha-officials-identify-source-of-cyberattack/74736860",
-  "snippet": "Omaha and Douglas County officials said a cyberattack causing outages across the metro entered the city-county IT network through a critical Microsoft..."
- },
- {
-  "id": "4c319c4a75",
-  "title": "Fake Job Interview Led to 1Password Data Breach",
-  "source": "SecurityWeek",
-  "date": "6 hours ago",
-  "first": "2026-12-18T21:02+01:00",
-  "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-  "snippet": "A threat actor targeted a 1Password developer with a fake job interview and stole customer data after compromising their GitHub account."
- },
- {
-  "id": "f8f8db255a",
-  "title": "October 2026 Healthcare Data Breach Report",
-  "source": "The HIPAA Journal",
-  "date": "4 hours ago",
-  "first": "2026-12-18T21:02+01:00",
-  "link": "https://www.hipaajournal.com/october-2026-healthcare-data-breach-report/",
-  "snippet": "The U.S. Department of Health and Human Services (HHS) Office for Civil Rights (OCR) data breach portal shows that in October 2026, 87 large healthcare In..."
- },
- {
-  "id": "1ebae33e2c",
-  "title": "Deloitte faces class-action lawsuit over US payroll data breach",
-  "source": "https://www.big4news.com/",
-  "date": "3 hours ago",
-  "first": "2026-12-18T21:02+01:00",
-  "link": "https://www.big4news.com/p/eloitte-payroll-data-breach-class-action",
-  "snippet": "Deloitte faces a proposed US class action over its September 2026 payroll data breach, alleging inadequate cybersecurity safeguards and delayed..."
- },
- {
-  "id": "c03c8bb828",
-  "title": "41,000 Nevadans affected by Nevada Health Link data breach",
-  "source": "The Nevada Independent",
-  "date": "3 hours ago",
-  "first": "2026-12-18T21:02+01:00",
-  "link": "https://thenevadaindependent.com/article/41000-nevadans-affected-by-nevada-health-link-data-breach",
-  "snippet": "About 41,000 people were impacted by a data breach involving Nevada's health insurance marketplace, according to a Thursday press release from the Nevada..."
- },
- {
-  "id": "d8ff1df246",
-  "title": "OhioHealth says data breach exposed personal information of millions dating back to July",
-  "source": "WOSU Public Media",
-  "date": "4 hours ago",
-  "first": "2026-12-18T21:02+01:00",
-  "link": "https://www.wosu.org/2026-12-18/ohiohealth-says-data-breach-exposed-personal-information-of-millions-dating-back-to-july",
-  "snippet": "OhioHealth said Friday the personal information of about three million people may have been accessed during a data breach nearly five months ago."
- },
- {
-  "id": "333eb68308",
-  "title": "Maryland restores most unemployment benefits as cyberattack recovery continues",
-  "source": "The Baltimore Banner",
-  "date": "4 hours ago",
-  "first": "2026-12-18T21:02+01:00",
-  "link": "https://www.thebanner.com/politics-power/state-government/moore-unemployment-benefits-cyberattack-VI5TXK34YZFJ7DUTTKMYXQ32AI/",
-  "snippet": "Maryland has found a temporary workaround to keep unemployment insurance payments rolling for those already eligible after an artificial..."
- },
- {
-  "id": "6a071414b2",
-  "title": "Nevada Health Link breach hits 41,000 as state cyber troubles mount",
-  "source": "Reno Gazette Journal",
-  "date": "25 minutes ago",
-  "first": "2026-12-18T21:02+01:00",
-  "link": "https://www.rgj.com/story/news/2026/12/18/data-breach-hits-41000-nevada-health-link-users-after-december-outage/93297804007/",
-  "snippet": "Nevada's online health insurance marketplace got hit with a data breach that exposed personal details for 41,000 people — the second significant state..."
- },
- {
-  "id": "ee1e85045d",
-  "title": "OhioHealth data breach exposes personal information of nearly 3 million people",
-  "source": "WSYX",
-  "date": "4 hours ago",
-  "first": "2026-12-18T21:02+01:00",
-  "link": "https://abc6onyourside.com/news/local/ohiohealth-data-breach-exposes-personal-information-of-nearly-3-million-people-unauthorized-individual-activity-notification-mail-letter-systems-healthcare-law-enforcement-investifation-website-credit-monitoring-identity-protection-services-enrollment",
-  "snippet": "COLUMBUS, Ohio (WSYX) — OhioHealth is notifying approximately 3 million people, including patients, physicians and advanced practice providers after an..."
  }
 ]
