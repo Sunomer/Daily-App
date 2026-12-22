@@ -1,5 +1,68 @@
 [
  {
+  "id": "03beff685c",
+  "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+  "source": "SecurityWeek",
+  "date": "1 hour ago",
+  "first": "2026-12-22T11:47+01:00",
+  "link": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+  "snippet": "Ivanti has suspended ITSM cloud after a threat actor has been compromising customer environments in an AI-assisted attack."
+ },
+ {
+  "id": "86415cace8",
+  "title": "Connecticut unemployment system expected to relaunch after cyberattack",
+  "source": "WFSB",
+  "date": "1 hour ago",
+  "first": "2026-12-22T11:47+01:00",
+  "link": "https://www.wfsb.com/2026/12/22/connecticut-unemployment-system-expected-relaunch-after-cyberattack/",
+  "snippet": "The state's unemployment system is expected to return today, 10 days after the Department of Labor shut it down following a cyberattack."
+ },
+ {
+  "id": "14809ab731",
+  "title": "What now? Trends and tips in data breach class actions",
+  "source": "Nixon Peabody",
+  "date": "9 hours ago",
+  "first": "2026-12-22T11:47+01:00",
+  "link": "https://www.nixonpeabody.com/insights/videos/2026/12/21/trends-and-tips-in-data-breach-class-actions",
+  "snippet": "Leslie Hartford and Andrew Winetroub discuss trends in data breach class actions, as well as important tips for companies before the breach happens."
+ },
+ {
+  "id": "8537dd2ae6",
+  "title": "Muziker data breach exposes customer and order information",
+  "source": "Bitdefender",
+  "date": "1 hour ago",
+  "first": "2026-12-22T11:47+01:00",
+  "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/muziker-data-breach",
+  "snippet": "Muziker disclosed a data breach affecting customer and order data. Find out what was exposed and how to avoid fake refunds and delivery scams."
+ },
+ {
+  "id": "5b77dc31a7",
+  "title": "Ransomware gang claims Apple data breach, alleging theft of confidential blueprints and thousands of internal records",
+  "source": "Escudo Digital",
+  "date": "1 hour ago",
+  "first": "2026-12-22T11:47+01:00",
+  "link": "https://www.escudodigital.com/en/cybersecurity/ransomware-gang-claims-apple-data-breach-alleging-theft-of-confidential-blueprints-and-thousands-of-internal-records.html",
+  "snippet": "The attackers have given Apple until January 13 to respond before threatening to leak alleged engineering blueprints for iPhones, iPads and the company's..."
+ },
+ {
+  "id": "556bf2de34",
+  "title": "Belgian education technology provider hit by cyberattack",
+  "source": "A News",
+  "date": "28 minutes ago",
+  "first": "2026-12-22T11:47+01:00",
+  "link": "https://www.anews.com.tr/world/2026/12/22/belgian-education-technology-provider-hit-by-cyberattack",
+  "snippet": "Belgian education IT provider Signpost has been hit by a cyberattack that reportedly exposed personal and banking data, broadcaster RTL reported Tuesday."
+ },
+ {
+  "id": "96acf2d627",
+  "title": "Officials offer way to file weekly Kansas unemployment claims after cyberattack",
+  "source": "Kansas Reflector",
+  "date": "12 hours ago",
+  "first": "2026-12-22T11:47+01:00",
+  "link": "https://kansasreflector.com/2026/12/21/officials-offer-way-to-file-weekly-kansas-unemployment-claims-after-cyberattack/",
+  "snippet": "The Kansas unemployment system remains offline two weeks after a cyberattack, and Gov. Laura Kelly on Monday issued a state of disaster declaration and an..."
+ },
+ {
   "id": "2724c625f7",
   "title": "Carnegie Mellon adds safeguards after cyberattack on computer systems",
   "source": "WTAE",
@@ -430,68 +493,5 @@
   "first": "2026-12-19T16:12+01:00",
   "link": "https://africa.businessinsider.com/local/markets/south-africa-battles-festive-season-cargo-backlog-after-cyberattack-disrupts-five/11mzt82",
   "snippet": "South Africa lifts force majeure across its container terminals following a cyberattack that disrupted international trade and cargo handling."
- },
- {
-  "id": "ef295d7f91",
-  "title": "Arizona vendors remain unpaid after cyberattack on state payroll contractor",
-  "source": "AZ Family",
-  "date": "6 hours ago",
-  "first": "2026-12-19T10:38+01:00",
-  "link": "https://www.azfamily.com/2026/12/19/arizona-vendors-remain-unpaid-after-cyberattack-state-payroll-contractor/",
-  "snippet": "State officials said in general that vendors are not being paid right now for the services they are performing for the state."
- },
- {
-  "id": "2caaaea75d",
-  "title": "New cyberattack detector keeps false alarms low in tests / Newswise",
-  "source": "Newswise",
-  "date": "6 hours ago",
-  "first": "2026-12-19T10:38+01:00",
-  "link": "https://www.newswise.com/articles/new-cyberattack-detector-keeps-false-alarms-low-in-tests",
-  "snippet": "When a network security system mistakes harmless traffic for a cyberattack, analysts may spend valuable time investigating an alert that poses no real..."
- },
- {
-  "id": "b3e8ea7708",
-  "title": "Kentucky part of $59 million settlement in AT&T data breach case",
-  "source": "WKYT",
-  "date": "8 hours ago",
-  "first": "2026-12-19T10:38+01:00",
-  "link": "https://www.wkyt.com/2026/12/19/kentucky-part-59-million-settlement-att-data-breach-case/",
-  "snippet": "FRANKFORT, Ky. (WKYT) - Kentucky is one of 43 states represented in a $59 million settlement against AT&T in a data breach case."
- },
- {
-  "id": "a0c2894ad1",
-  "title": "AT&T settles for $90 million following massive data breach",
-  "source": "SC Media",
-  "date": "8 hours ago",
-  "first": "2026-12-19T10:38+01:00",
-  "link": "https://www.scworld.com/brief/att-settles-for-90-million-following-massive-data-breach",
-  "snippet": "Per SDx Central, AT&T has agreed to a $90 million settlement with the Federal Communications Commission following a 2024 cybersecurity incident involving..."
- },
- {
-  "id": "b40f7122c8",
-  "title": "AT&T agrees to $59 million data breach settlement with Hawaii, 42 other states",
-  "source": "Hawaii News Now",
-  "date": "7 hours ago",
-  "first": "2026-12-19T10:38+01:00",
-  "link": "https://www.hawaiinewsnow.com/2026/12/19/att-agrees-59-million-data-breach-settlement-with-hawaii-42-other-states/",
-  "snippet": "AT&T has agreed to a $59 million dollar settlement with Hawaii and 42 other states over two data breaches."
- },
- {
-  "id": "c8d53cb9a6",
-  "title": "AG James Wins $1.1M From Evolve Bank Over NY Data Breach",
-  "source": "Bushwick Daily",
-  "date": "2 hours ago",
-  "first": "2026-12-19T10:38+01:00",
-  "link": "https://bushwickdaily.com/news/attorney-general-james-secures-11-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/",
-  "snippet": "Attorney General Letitia James won $1.1 million and security mandates from Evolve Bank after a 2023 breach exposed over 900000 New Yorkers."
- },
- {
-  "id": "3b83e3088d",
-  "title": "Customer Data in 2 State Health Exchanges Was 'Exposed' After Cyberattack Hit Tech Vendor",
-  "source": "U.S. News & World Report",
-  "date": "13 hours ago",
-  "first": "2026-12-19T10:38+01:00",
-  "link": "https://www.usnews.com/news/us/articles/2026-12-18/customer-data-in-2-state-health-exchanges-was-exposed-after-cyberattack-hit-tech-vendor",
-  "snippet": "A company that helps run health insurance exchanges said Friday that customer data in Illinois and Nevada was “exposed” in a cybersecurity attack that..."
  }
 ]
