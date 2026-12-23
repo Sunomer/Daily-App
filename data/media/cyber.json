@@ -1,5 +1,95 @@
 [
  {
+  "id": "c5dd11cfe3",
+  "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+  "source": "TechCrunch",
+  "date": "4 hours ago",
+  "first": "2026-12-23T21:53+01:00",
+  "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+  "snippet": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
+ },
+ {
+  "id": "b0f0e184c6",
+  "title": "Erie Insurance discloses operations disruption, data theft from cyberattack",
+  "source": "Cybersecurity Dive",
+  "date": "3 hours ago",
+  "first": "2026-12-23T21:53+01:00",
+  "link": "https://www.cybersecuritydive.com/news/erie-insurance-disruption-data-theft-cyberattack/886683/",
+  "snippet": "The incident is the latest in a series of recent attacks hitting insurance and financial services firms."
+ },
+ {
+  "id": "0754c25319",
+  "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+  "source": "The Record from Recorded Future News",
+  "date": "48 minutes ago",
+  "first": "2026-12-23T21:53+01:00",
+  "link": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+  "snippet": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city's nearly 500000 residents amid a raft of..."
+ },
+ {
+  "id": "baebe1d49d",
+  "title": "Rethinking Data Breach Notification Laws: When the Data Is Already Out There, What Does Another Notification Accomplish?",
+  "source": "JD Supra",
+  "date": "1 hour ago",
+  "first": "2026-12-23T21:53+01:00",
+  "link": "https://www.jdsupra.com/legalnews/rethinking-data-breach-notification-5848995/",
+  "snippet": "For years, I have questioned what would happen when big data became too big—when so much personal information had been collected, aggregated, shared..."
+ },
+ {
+  "id": "e6f99b6e70",
+  "title": "Ransomware group takes credit for cyberattack on Omaha city, county systems",
+  "source": "Omaha Reader",
+  "date": "3 hours ago",
+  "first": "2026-12-23T21:53+01:00",
+  "link": "https://thereader.com/2026/12/23/ransomware-group-takes-credit-for-cyberattack-on-omaha-city-county-systems/",
+  "snippet": "The cyberattack on IT infrastructure for the City of Omaha and Douglas County was a ransomware attack, the city and county said, and a well-known ransomware..."
+ },
+ {
+  "id": "1867224abf",
+  "title": "Voya Faces Lawsuit Following Data Breach",
+  "source": "plansponsor",
+  "date": "5 hours ago",
+  "first": "2026-12-23T21:53+01:00",
+  "link": "https://www.plansponsor.com/voya-faces-lawsuit-following-data-breach/",
+  "snippet": "An October data breach that led to customers' personally identifiable information being accessed by an unauthorized party is now the subject of at least one..."
+ },
+ {
+  "id": "3f371abcaf",
+  "title": "Omaha/Douglas County cyberattack update: What's back online as of Wednesday",
+  "source": "KETV",
+  "date": "2 hours ago",
+  "first": "2026-12-23T21:53+01:00",
+  "link": "https://www.ketv.com/article/omahadouglas-county-cyberattack-update-whats-back-online-as-of-monday/74761318",
+  "snippet": "After more than a week, the City of Omaha and Douglas County are still working to restore systems after a cyberattack."
+ },
+ {
+  "id": "bc48ae2308",
+  "title": "City of Omaha, Douglas County: \"data was stolen\" in Ongoing Cyberattack",
+  "source": "KMTV 3 News Now",
+  "date": "35 minutes ago",
+  "first": "2026-12-23T21:53+01:00",
+  "link": "https://www.3newsnow.com/central-omaha/city-of-omaha-douglas-county-data-was-stolen-in-ongoing-cyberattack",
+  "snippet": "Omaha and Douglas County confirm data was stolen in a cyberattack. This has impacted city and county services and we still don't know when everything will..."
+ },
+ {
+  "id": "8e22fd6f97",
+  "title": "Cyberattack hits Buckeye Broadband’s billing vendor, online payment system down",
+  "source": "WTVG",
+  "date": "2 hours ago",
+  "first": "2026-12-23T21:53+01:00",
+  "link": "https://www.13abc.com/2026/12/23/cyberattack-hits-buckeye-broadbands-billing-vendor-online-payment-system-down/",
+  "snippet": "Buckeye Broadband customers' personal data not affected by cybersecurity incident, company says."
+ },
+ {
+  "id": "76ab2bb14b",
+  "title": "Cracks in the Armor: Inside the WhiteArmor Ransomware Affiliate Panel",
+  "source": "CloudSEK",
+  "date": "3 hours ago",
+  "first": "2026-12-23T21:53+01:00",
+  "link": "https://www.cloudsek.com/blog/whitearmor-ransomware-affiliate-panel-inside-extortion-operations",
+  "snippet": "A newly emerged ransomware group, WhiteArmor, has claimed over two dozen victims, including Maersk and Foxconn, with ransom demands reaching $20 million."
+ },
+ {
   "id": "00e330a8dc",
   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
   "source": "SecurityWeek",
@@ -403,86 +493,5 @@
   "first": "2026-12-21T12:12+01:00",
   "link": "https://www.scworld.com/brief/ransomware-group-n0n-claims-to-have-breached-amazon-and-other-major-corporations",
   "snippet": "As noted by Tech Radar, the emerging ransomware group known as n0n has publicly claimed to have stolen over 102 million records associated with Amazon..."
- },
- {
-  "id": "857cbaf3a7",
-  "title": "Cyberattack hits Australia’s Home Affairs Department",
-  "source": "Al Jazeera",
-  "date": "10 hours ago",
-  "first": "2026-12-20T20:35+01:00",
-  "link": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department",
-  "snippet": "Department says it is “responding to a cyber incident affecting a limited number of non-core online services”."
- },
- {
-  "id": "055be320b9",
-  "title": "Cyberattack disrupts Libyan state websites",
-  "source": "Reuters",
-  "date": "7 hours ago",
-  "first": "2026-12-20T20:35+01:00",
-  "link": "https://www.reuters.com/world/africa/cyberattack-disrupts-libyan-state-websites-2026-12-20/",
-  "snippet": "A cyberattack targeting servers ​operated by Libya's state-owned ‌telecommunications company partially disrupted access to ​several government websites,..."
- },
- {
-  "id": "f3aad41f80",
-  "title": "Quest data breach may have exposed patient information for millions",
-  "source": "Hartford Courant",
-  "date": "1 hour ago",
-  "first": "2026-12-20T20:35+01:00",
-  "link": "https://www.courant.com/2026/12/20/quest-data-breach-may-have-exposed-patient-information-for-millions/",
-  "snippet": "Quest Diagnostics data breach in October has potentially exposed patients personal information to an unauthorized third party."
- },
- {
-  "id": "26654180ca",
-  "title": "Major energy company data breach exposes personal information",
-  "source": "Fox News",
-  "date": "7 hours ago",
-  "first": "2026-12-20T20:35+01:00",
-  "link": "https://www.foxnews.com/tech/major-energy-company-data-breach-exposes-personal-information",
-  "snippet": "NRG Energy disclosed a data breach exposing customer names, addresses and dates of birth. The company says financial data remains secure and service is..."
- },
- {
-  "id": "76afc6d10c",
-  "title": "Feds, bank representatives assuring Canadians on money security after cyberattack warnings",
-  "source": "CBC",
-  "date": "19 minutes ago",
-  "first": "2026-12-20T20:35+01:00",
-  "link": "https://www.cbc.ca/news/politics/canada-bank-security-cyberattack-finance-minister-champagne-9.7469533",
-  "snippet": "After the federal government published a checklist on preparing for digital disruption earlier this week amid public concerns over cyberattacks,..."
- },
- {
-  "id": "2538a23531",
-  "title": "Australia's home affairs department hit by cyberattack",
-  "source": "Euronews",
-  "date": "9 hours ago",
-  "first": "2026-12-20T20:35+01:00",
-  "link": "https://www.euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack",
-  "snippet": "Home Affairs Minister Tony Burke issued a stark warning earlier this month about the growing potential for artificial intelligence to be exploited in..."
- },
- {
-  "id": "48735e28e5",
-  "title": "Cyberattack exposes personal data of Swiss canton civil servants",
-  "source": "Anadolu Ajansı",
-  "date": "5 hours ago",
-  "first": "2026-12-20T20:35+01:00",
-  "link": "https://www.aa.com.tr/en/europe/cyberattack-exposes-personal-data-of-swiss-canton-civil-servants/4165215",
-  "snippet": "Nearly 20000 email addresses reportedly stolen from public-sector workers' federation in Valais / Anadolu."
- },
- {
-  "id": "a75f46df8d",
-  "title": "Cyberattack strikes Australia’s Home Affairs department",
-  "source": "Taipei Times",
-  "date": "4 hours ago",
-  "first": "2026-12-20T20:35+01:00",
-  "link": "https://www.taipeitimes.com/News/front/archives/2026/12/21/2003869827",
-  "snippet": "Australia's Department of Home Affairs yesterday said that it was investigating a “cyber incident,” joining scores of organizations nationwide falling..."
- },
- {
-  "id": "273788bf0d",
-  "title": "Omaha-Douglas County cyberattack: Officials continue to work on service restoration",
-  "source": "WOWT",
-  "date": "4 minutes ago",
-  "first": "2026-12-20T20:35+01:00",
-  "link": "https://www.wowt.com/2026/12/20/omaha-douglas-county-cyberattack-officials-continue-work-service-restoration/",
-  "snippet": "Officials are still working to restore services in Omaha and Douglas County a week after the start of a cyberattack."
  }
 ]
