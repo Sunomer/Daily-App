@@ -1,5 +1,86 @@
 [
  {
+  "id": "00e330a8dc",
+  "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+  "source": "SecurityWeek",
+  "date": "2 hours ago",
+  "first": "2026-12-23T11:54+01:00",
+  "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+  "snippet": "Voya Financial says hackers stole the names and Social Security numbers of thousands of financial advisors via its online portals."
+ },
+ {
+  "id": "5c9dde3476",
+  "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+  "source": "BleepingComputer",
+  "date": "2 hours ago",
+  "first": "2026-12-23T11:54+01:00",
+  "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+  "snippet": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington..."
+ },
+ {
+  "id": "0f5e388f67",
+  "title": "Abbott Notifies 14.5 Million Individuals About July 2026 Data Breach",
+  "source": "The HIPAA Journal",
+  "date": "12 hours ago",
+  "first": "2026-12-23T11:54+01:00",
+  "link": "https://www.hipaajournal.com/abbott-investigating-cyberattack-claims/",
+  "snippet": "Abbott has started mailing notification letters to individuals affected by a July 2026 cybersecurity incident. As The HIPAA Journal previously reported The..."
+ },
+ {
+  "id": "45f7b623fb",
+  "title": "Still not sure how to prepare for a cyberattack? Your questions, answered",
+  "source": "CBC",
+  "date": "5 hours ago",
+  "first": "2026-12-23T11:54+01:00",
+  "link": "https://www.cbc.ca/news/canada/emergency-preparedness-cyberattack-9.7471038",
+  "snippet": "How to be prepared in the event of a cyberattack has become a major topic of conversation in light of a recent string of artificial intelligence-driven..."
+ },
+ {
+  "id": "6baaec3dc8",
+  "title": "Voya Sued Over Data Breach",
+  "source": "planadviser",
+  "date": "9 hours ago",
+  "first": "2026-12-23T11:54+01:00",
+  "link": "https://www.planadviser.com/voya-sued-over-data-breach/",
+  "snippet": "Voya Financial Inc. is facing at least one lawsuit in connection with an October data breach that led to customers' personally identifiable information..."
+ },
+ {
+  "id": "25bfe255ce",
+  "title": "Officials: data stolen in ransomware cyberattack on Omaha and Douglas County",
+  "source": "KMTV 3 News Now",
+  "date": "9 hours ago",
+  "first": "2026-12-23T11:54+01:00",
+  "link": "https://www.3newsnow.com/central-omaha/data-stolen-in-ransomware-cyberattack-on-omaha-and-douglas-county",
+  "snippet": "The City of Omaha and Douglas County confirm a ransomware attack stole data. We do not know what specific data is impacted."
+ },
+ {
+  "id": "a55dadf00f",
+  "title": "Data breach at telehealth company impacted 115,000 current and former Chicago students",
+  "source": "Chalkbeat",
+  "date": "11 hours ago",
+  "first": "2026-12-23T11:54+01:00",
+  "link": "https://www.chalkbeat.org/chicago/2026/12/23/hazel-health-data-breach-reveals-student-information/",
+  "snippet": "Hazel Health, which used to provide virtual therapy to Chicago Public Schools high school students, said a September data breach impacted 115000 current and..."
+ },
+ {
+  "id": "2ec280ea03",
+  "title": "Omaha's Metropolitan Utilities District reports billing delays after cyberattack on vendor",
+  "source": "Nebraska Public Media",
+  "date": "12 hours ago",
+  "first": "2026-12-23T11:54+01:00",
+  "link": "https://nebraskapublicmedia.org/en/news/news-articles/omahas-metropolitan-utilities-district-reports-billing-delays-after-cyberattack-on-vendor/",
+  "snippet": "Billing could be delayed for some customers of the Metropolitan Utilities District after a cyberattack against a third-party vendor used by the utility for..."
+ },
+ {
+  "id": "0739e28f39",
+  "title": "USPS Says It Contained Cyberattack After Finding Suspicious Activity on Servers",
+  "source": "Homeland Security Today",
+  "date": "1 hour ago",
+  "first": "2026-12-23T11:54+01:00",
+  "link": "https://www.hstoday.us/subject-matter-areas/cybersecurity/usps-says-it-contained-cyberattack-after-finding-suspicious-activity-on-servers/",
+  "snippet": "The United States Postal Service (USPS) said it recently investigated and contained a cyberattack after hackers posted allegedly stolen data online."
+ },
+ {
   "id": "4f9353611e",
   "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
   "source": "CyberScoop",
@@ -403,86 +484,5 @@
   "first": "2026-12-20T20:35+01:00",
   "link": "https://www.wowt.com/2026/12/20/omaha-douglas-county-cyberattack-officials-continue-work-service-restoration/",
   "snippet": "Officials are still working to restore services in Omaha and Douglas County a week after the start of a cyberattack."
- },
- {
-  "id": "15a340cea6",
-  "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
-  "source": "Al Jazeera",
-  "date": "13 hours ago",
-  "first": "2026-12-20T10:44+01:00",
-  "link": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data",
-  "snippet": "Renfe hasn't confirmed how many customers have been affected but has asked website users to take precautions."
- },
- {
-  "id": "d7c5c76a3e",
-  "title": "Australia’s Home Affairs hit by cyber attack on online services",
-  "source": "Reuters",
-  "date": "8 hours ago",
-  "first": "2026-12-20T10:44+01:00",
-  "link": "https://www.reuters.com/world/australias-home-affairs-hit-by-cyber-attack-online-services-2026-12-20/",
-  "snippet": "Australia's Department of Home Affairs said on Sunday it was ​responding to a cyberattack that ‌had hit some \"non-core\" online services, the latest in a..."
- },
- {
-  "id": "273bf4ca2b",
-  "title": "Bank of Maharashtra Cyberattack: ₹92.54 Crore Siphoned",
-  "source": "shattered.io",
-  "date": "9 minutes ago",
-  "first": "2026-12-20T10:44+01:00",
-  "link": "https://shattered.io/bank-of-maharashtra-cyberattack-92-54-crore-bcci-1113-transactions-dec-20/",
-  "snippet": "Bank of Maharashtra cyberattack: about ₹92.54 crore siphoned in 1113 transactions to 57 banks. BCCI says its ₹3.92 crore was reversed."
- },
- {
-  "id": "97fb1d48dd",
-  "title": "Cyberattack hits Australia's Home Affairs department",
-  "source": "TRT World",
-  "date": "2 hours ago",
-  "first": "2026-12-20T10:44+01:00",
-  "link": "https://www.trtworld.com/article/49c109e860f0",
-  "snippet": "Breach latest in a string of cyber incidents affecting Australian organisations that are being investigated for links to criminal groups."
- },
- {
-  "id": "ef3c62f09a",
-  "title": "Cyberattack hits Australia's Home Affairs department",
-  "source": "DW.com",
-  "date": "2 hours ago",
-  "first": "2026-12-20T10:44+01:00",
-  "link": "https://www.dw.com/en/australia-cyberattacks-hacking-home-affairs/a-80267318",
-  "snippet": "Australia's Home Affairs department has reported a \"cyber incident\" affecting \"non-core online services.\" The country has seen a recent wave of cyberattacks..."
- },
- {
-  "id": "5cee8e4967",
-  "title": "Malaysia calms cyberattack fears, says no bank savings stolen",
-  "source": "South China Morning Post",
-  "date": "4 hours ago",
-  "first": "2026-12-20T10:44+01:00",
-  "link": "https://www.scmp.com/news/asia/southeast-asia/article/3378742/malaysia-calms-cyberattack-fears-says-no-bank-savings-stolen",
-  "snippet": "Minister Fahmi Fadzil assured public that bank accounts were secure, with new transfer limits imposed to protect money from scammers."
- },
- {
-  "id": "b2c857d801",
-  "title": "Customer data in 2 state health exchanges was 'exposed' after cyberattack hit tech vendor",
-  "source": "ABC7 Chicago",
-  "date": "18 hours ago",
-  "first": "2026-12-20T10:44+01:00",
-  "link": "https://abc7chicago.com/story/customer-data-2-state-health-exchanges-was-exposed-cyberattack-hit-tech-vendor/20178806/",
-  "snippet": "Customer data was “exposed” in Illinois and Nevada in cyberattacks that hit state health exchange marketplaces, a vendor says."
- },
- {
-  "id": "6898a3568c",
-  "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
-  "source": "Help Net Security",
-  "date": "44 minutes ago",
-  "first": "2026-12-20T10:44+01:00",
-  "link": "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/",
-  "snippet": "Here's an overview of some of last week's most interesting news, articles, interviews and videos: Digital identity bribery is possible with EU wallet."
- },
- {
-  "id": "692a0b336f",
-  "title": "Australia’s Home Affairs Department, which oversees cyber policy, hit by cyberattack",
-  "source": "Türkiye Today",
-  "date": "1 hour ago",
-  "first": "2026-12-20T10:44+01:00",
-  "link": "https://www.turkiyetoday.com/world/australia-cyberattack-hits-home-affairs-the-department-in-charge-of-cyber-policy-3234894",
-  "snippet": "Australia cyberattack wave has now reached the Home Affairs department, which took some online forms and portals offline as a precaution."
  }
 ]
