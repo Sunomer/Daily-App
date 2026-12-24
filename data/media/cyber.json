@@ -1,5 +1,86 @@
 [
  {
+  "id": "6b941314f5",
+  "title": "Before Orlando Health cyber event, extortion group executed data breach, lawsuit says",
+  "source": "WKMG",
+  "date": "2 hours ago",
+  "first": "2026-12-24T21:51+01:00",
+  "link": "https://www.clickorlando.com/news/local/2026/12/24/before-orlando-health-cyber-event-extortion-group-executed-data-breach-lawsuit-says/",
+  "snippet": "A ransomware and data extortion group claimed responsibility for a data breach of Orlando Health in November — a month before the hospital system released a..."
+ },
+ {
+  "id": "f8107ebb8c",
+  "title": "Customers hit Chicago bank with class action over data breach",
+  "source": "Courthouse News",
+  "date": "2 hours ago",
+  "first": "2026-12-24T21:51+01:00",
+  "link": "https://www.courthousenews.com/customers-hit-chicago-bank-with-class-action-over-data-breach/",
+  "snippet": "CIBC's clients say they weren't notified for a month after their social security numbers were compromised, robbing them of precious time to brace against..."
+ },
+ {
+  "id": "ed8b646e84",
+  "title": "Concern over growing AI cyberattack threats",
+  "source": "ABC7 New York",
+  "date": "3 hours ago",
+  "first": "2026-12-24T21:51+01:00",
+  "link": "https://abc7ny.com/technology/concern-over-growing-ai-cyberattack-threats/20193428/",
+  "snippet": "NYC Comptroller Mark Levine is sounding the alarm over AI-powered cyberattacks, warning that recent breaches could be just the beginning."
+ },
+ {
+  "id": "d8712e868c",
+  "title": "Cyberattack on France’s Interior Ministry Exposes Sensitive Police Data",
+  "source": "Security Affairs",
+  "date": "6 hours ago",
+  "first": "2026-12-24T21:51+01:00",
+  "link": "https://securityaffairs.com/206335/data-breach/cyberattack-on-frances-interior-ministry-exposes-sensitive-police-data.html",
+  "snippet": "France's Interior Ministry confirms a cyberattack exposed sensitive police data, allowing attackers to reach sensitive files."
+ },
+ {
+  "id": "485b1a6651",
+  "title": "Erie Insurance cyberattack spurs three lawsuits within a week",
+  "source": "Erie Times-News",
+  "date": "1 hour ago",
+  "first": "2026-12-24T21:51+01:00",
+  "link": "https://www.goerie.com/story/news/local/2026/12/24/erie-insurance-faces-lawsuits-after-second-data-breach/93371099007/",
+  "snippet": "Erie Insurance faces lawsuits after a second cybersecurity breach in 18 months exposed customers' personal data."
+ },
+ {
+  "id": "5479da32ee",
+  "title": "Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached",
+  "source": "Reuters",
+  "date": "4 hours ago",
+  "first": "2026-12-24T21:51+01:00",
+  "link": "https://www.reuters.com/legal/litigation/singapore-healthcare-group-targeted-suspected-ai-hack-over-1-million-residents-2026-12-24/",
+  "snippet": "Singapore public healthcare group NHG Health was the target of a suspected cyberattack perpetrated using AI tools, ​and could potentially have leaked the..."
+ },
+ {
+  "id": "d0950f9d58",
+  "title": "Electric Plant Board of Russellville’s printing vendor experiences cyberattack",
+  "source": "WBKO",
+  "date": "2 hours ago",
+  "first": "2026-12-24T21:51+01:00",
+  "link": "https://www.wbko.com/video/2026/12/24/electric-plant-board-russellvilles-printing-vendor-experiences-cyberattack/",
+  "snippet": "All electric bills for the week of Dec. 21 with a due date of Jan. 12 are being printed in-house and mailed directly to the EPB office."
+ },
+ {
+  "id": "0bdc250cea",
+  "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+  "source": "BleepingComputer",
+  "date": "7 hours ago",
+  "first": "2026-12-24T21:51+01:00",
+  "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+  "snippet": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to..."
+ },
+ {
+  "id": "ed302db685",
+  "title": "Iran president 'strongly rejects' French cyberattack accusations",
+  "source": "Middle East Eye",
+  "date": "3 hours ago",
+  "first": "2026-12-24T21:51+01:00",
+  "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-president-strongly-rejects-french-cyberattack-accusations",
+  "snippet": "Iranian President Masoud Pezeshkian denied his country's involvement in any cyberattack targeting France during a conversation with his French counterpart,..."
+ },
+ {
   "id": "d2ab5ce72a",
   "title": "Orlando Health wrestles with cyberattack",
   "source": "Chief Healthcare Executive",
@@ -475,95 +556,5 @@
   "first": "2026-12-21T23:44+01:00",
   "link": "https://www.wyomingpublicmedia.org/politics-government/2026-12-21/cyberattack-hits-some-wyoming-state-government-servers",
   "snippet": "Some state websites, including the secretary of state's business e-filing page, returned error codes Monday morning."
- },
- {
-  "id": "e1e1a05111",
-  "title": "Cyberattack targets Libya’s government websites, disrupts services",
-  "source": "Al Jazeera",
-  "date": "11 hours ago",
-  "first": "2026-12-21T12:12+01:00",
-  "link": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services",
-  "snippet": "Technical teams are investigating the cyberattack on Libya's servers as its origins and full impact remain unclear."
- },
- {
-  "id": "87a8c49ee2",
-  "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
-  "source": "SecurityWeek",
-  "date": "1 hour ago",
-  "first": "2026-12-21T12:12+01:00",
-  "link": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
-  "snippet": "Musical instrument retailer Guitar Center has disclosed a data breach exposing payment card information of nearly 4.4 million people."
- },
- {
-  "id": "2bf8e3b809",
-  "title": "Native Instruments discloses customer data breach caused by an unrevoked credential",
-  "source": "Help Net Security",
-  "date": "3 hours ago",
-  "first": "2026-12-21T12:12+01:00",
-  "link": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/",
-  "snippet": "Native Instruments customers' names, email and postal addresses may have been copied in a data breach caused by a credential left active."
- },
- {
-  "id": "1b43916de1",
-  "title": "Belgian tax authority hit by cyberattack affecting 600,000 people",
-  "source": "Euronews.com",
-  "date": "3 hours ago",
-  "first": "2026-12-21T12:12+01:00",
-  "link": "https://www.euronews.com/2026/12/21/belgian-tax-authority-hit-by-cyberattack-affecting-600000-people",
-  "snippet": "Personal data, including names and postcodes, was stolen in the attack, while around 27000 people also had their addresses and bank account numbers exposed."
- },
- {
-  "id": "02efdfe6c8",
-  "title": "Carnegie Mellon University dealing with suspected AI-powered cyberattack, email shows",
-  "source": "WPXI",
-  "date": "9 hours ago",
-  "first": "2026-12-21T12:12+01:00",
-  "link": "https://www.wpxi.com/news/local/carnegie-mellon-university-dealing-with-suspected-ai-powered-cyberattack-email-shows/Y3U6ARM43FBMTC4YVBVDCWSPQY/",
-  "snippet": "Carnegie Mellon University is dealing with a suspected AI-based cyberattack that apparently started late last week."
- },
- {
-  "id": "3e51ad1612",
-  "title": "Dutch passengers may be among those affected by Eurostar cyberattack",
-  "source": "NL Times",
-  "date": "5 hours ago",
-  "first": "2026-12-21T12:12+01:00",
-  "link": "https://nltimes.nl/2026/12/21/dutch-passengers-may-among-affected-eurostar-cyberattack-0",
-  "snippet": "The high-speed rail company Eurostar says it has become the victim of a cyberattack that may have exposed passengers' personal information,..."
- },
- {
-  "id": "a22f06147a",
-  "title": "Kansas cyberattack leaves some people waiting even longer for unemployment payments",
-  "source": "KCUR",
-  "date": "1 hour ago",
-  "first": "2026-12-21T12:12+01:00",
-  "link": "https://www.kcur.org/2026-12-21/kansas-cyberattack-leaves-some-people-waiting-even-longer-for-unemployment-payments",
-  "snippet": "Sarah Tucker has been trying for months to get unemployment payments. The cyberattack is yet another delay."
- },
- {
-  "id": "108934b75f",
-  "title": "A cyberattack every week in 2027. Hotel software is already on the list.",
-  "source": "Hospitality Net",
-  "date": "4 hours ago",
-  "first": "2026-12-21T12:12+01:00",
-  "link": "https://www.hospitalitynet.org/opinion/4136149/a-cyberattack-every-week-in-2027-hotel-software-is-already-on-the-list",
-  "snippet": "Bill Gates predicts weekly cyberattacks in 2027; hotels face growing risk as attackers shift to PMS, channel managers and booking vendors,..."
- },
- {
-  "id": "437eb52fdb",
-  "title": "Akira Ransomware: Tactics, CVEs and Defense",
-  "source": "cyfirma",
-  "date": "6 hours ago",
-  "first": "2026-12-21T12:12+01:00",
-  "link": "https://www.cyfirma.com/cyberpedia/akira-ransomware-group/",
-  "snippet": "Akira ransomware explained: how it gets in through VPNs and Veeam, the CVEs in the CISA advisory, ESXi attacks, CYFIRMA's tracking and defense by stage."
- },
- {
-  "id": "9e7a0af51a",
-  "title": "Ransomware group n0n claims to have breached Amazon and other major corporations",
-  "source": "SC Media",
-  "date": "9 hours ago",
-  "first": "2026-12-21T12:12+01:00",
-  "link": "https://www.scworld.com/brief/ransomware-group-n0n-claims-to-have-breached-amazon-and-other-major-corporations",
-  "snippet": "As noted by Tech Radar, the emerging ransomware group known as n0n has publicly claimed to have stolen over 102 million records associated with Amazon..."
  }
 ]
