@@ -1,12 +1,20 @@
 # Kandydaci – Cyberataki
 
-Ostatni przebieg: 2026-12-23 21:53 (Europe/Warsaw), słot: wieczor
-SerpAPI (Google News, 24 h): 1 wyszukiwań w tym przebiegu, 10 nowych pozycji, błędy: brak
-Zużycie SerpAPI w tym miesiącu: 90 z 250
-Pozycji w pliku (ostatnie 72 h): 55
+Ostatni przebieg: 2026-12-24 11:55 (Europe/Warsaw), słot: poludnie
+SerpAPI (Google News, 24 h): 1 wyszukiwań w tym przebiegu, 8 nowych pozycji, błędy: brak
+Zużycie SerpAPI w tym miesiącu: 91 z 250
+Pozycji w pliku (ostatnie 72 h): 63
 
 Format: id | tytuł | źródło | data w Google | pierwszy raz (Europe/Warsaw) | link | fragment
 
+d2ab5ce72a | Orlando Health wrestles with cyberattack | Chief Healthcare Executive | 2 hours ago | 2026-12-24T11:55+01:00 | https://www.chiefhealthcareexecutive.com/view/orlando-health-wrestles-with-cyberattack | The health system says it has been dealing with an incident impacting electronic systems. Cybersecurity experts warn that attacks can disrupt services and...
+f994c30a04 | Experts give warnings after CNY Fertility reveals November data breach | WSTM | 54 minutes ago | 2026-12-24T11:55+01:00 | https://cnycentral.com/news/local/experts-give-warnings-after-cny-fertility-reveals-november-data-breach | A data breach at CNY Fertility has prompted at least four federal lawsuits, raising concerns over who may have gained access to some of patients' most...
+98117b0ea9 | French Interior Ministry Targeted by Cyberattack on Phone System | Bloomberg.com | 2 hours ago | 2026-12-24T11:55+01:00 | https://www.bloomberg.com/news/articles/2026-12-24/french-interior-ministry-targeted-by-cyberattack-on-phone-system | France's interior ministry said its mobile phone management system was targeted by a cyberattack. The attack on the HESPERIS system, primarily used by...
+b2b230f247 | Omaha, Douglas County race to restore systems after ransomware attack steals data | KETV | 7 hours ago | 2026-12-24T11:55+01:00 | https://www.ketv.com/article/omaha-douglas-county-ransomware-attack-data-stolen/74786769 | After more than a week, the city of Omaha and Douglas County are still working to restore systems following a cyberattack.
+38264cf583 | Data breach hits 1 million Coop customers in Norway amid rising cyber threats | Anadolu Ajansı | 2 hours ago | 2026-12-24T11:55+01:00 | https://www.aa.com.tr/en/europe/data-breach-hits-1-million-coop-customers-in-norway-amid-rising-cyber-threats/4169626 | Norwegian retailers Coop, Megaflis warn customers of potential fraud following cyberattack on shared service provider / Anadolu.
+ae698cbb32 | Ransomware group takes credit for cyberattack on Omaha city, county systems | Nebraska Public Media | 17 hours ago | 2026-12-24T11:55+01:00 | https://nebraskapublicmedia.org/es/news/news-articles/ransomware-group-takes-credit-for-cyberattack-on-omaha-city-county-systems/ | The cyberattack on IT infrastructure for the City of Omaha and Douglas County was a ransomware attack, and a well-known ransomware group has taken credit.
+e9fdd62b3a | Data breach at South Korean power corp leads to leak of classified military documents | Reuters | 9 hours ago | 2026-12-24T11:55+01:00 | https://www.reuters.com/legal/litigation/data-breach-south-korean-power-corp-leads-leak-classified-military-documents-2026-12-24/ | A data security breach at South Korea's state power company led to ​the leak of six confidential military ‌documents last month related to a project to...
+a32bf55658 | Casio data breach puts 1.35 million customer records at risk | Bitdefender | 1 hour ago | 2026-12-24T11:55+01:00 | https://www.bitdefender.com/en-us/blog/hotforsecurity/casio-data-breach | A cyberattack on Casio's product review provider, Yotpo, may have exposed customer contact information in three countries, raising the risk of post-breach...
 c5dd11cfe3 | Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off | TechCrunch | 4 hours ago | 2026-12-23T21:53+01:00 | https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/ | AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.
 b0f0e184c6 | Erie Insurance discloses operations disruption, data theft from cyberattack | Cybersecurity Dive | 3 hours ago | 2026-12-23T21:53+01:00 | https://www.cybersecuritydive.com/news/erie-insurance-disruption-data-theft-cyberattack/886683/ | The incident is the latest in a series of recent attacks hitting insurance and financial services firms.
 0754c25319 | City of Omaha confirms ransomware attack as states declare cyber emergencies | The Record from Recorded Future News | 48 minutes ago | 2026-12-23T21:53+01:00 | https://therecord.media/omaha-cyberattack-ransomware-nebraska | The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city's nearly 500000 residents amid a raft of...
