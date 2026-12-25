@@ -1,12 +1,19 @@
 # Kandydaci – Cyberataki
 
-Ostatni przebieg: 2026-12-25 12:05 (Europe/Warsaw), słot: poludnie
-SerpAPI (Google News, 24 h): 1 wyszukiwań w tym przebiegu, 10 nowych pozycji, błędy: brak
-Zużycie SerpAPI w tym miesiącu: 95 z 250
-Pozycji w pliku (ostatnie 72 h): 55
+Ostatni przebieg: 2026-12-25 21:51 (Europe/Warsaw), słot: wieczor
+SerpAPI (Google News, 24 h): 1 wyszukiwań w tym przebiegu, 7 nowych pozycji, błędy: brak
+Zużycie SerpAPI w tym miesiącu: 98 z 250
+Pozycji w pliku (ostatnie 72 h): 62
 
 Format: id | tytuł | źródło | data w Google | pierwszy raz (Europe/Warsaw) | link | fragment
 
+adfb5525df | Canadian banks face a cash shortage after cyberattack warning | The Next Web | 8 hours ago | 2026-12-25T21:51+01:00 | https://thenextweb.com/news/canadian-banks-cash-shortage-cyberattack-warning | 'Keep some of our beautiful banknotes on hand', said central bank governor Tiff Macklem. Small bills are now the hardest to find at some branches.
+55584350a8 | Iberia cyberattack exposes passenger data in lost luggage system breach | Euronews.com | 4 hours ago | 2026-12-25T21:51+01:00 | https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach | The cyberattack on Iberia has exposed phone numbers, ticket numbers and baggage delivery addresses of some passengers. The airline says no passwords or...
+bf6ae382d6 | Erie Insurance discloses data breach | Coverager | 6 hours ago | 2026-12-25T21:51+01:00 | https://coverager.com/erie-insurance-discloses-data-breach/ | Erie Insurance is dealing with its second cyber incident in 18 months, and this time the insurer says data left its network.
+3a1d8ceb04 | Nexi Confirms Data Breach Involving Payment Card Details and Some CVVs | Security Affairs | 3 hours ago | 2026-12-25T21:51+01:00 | https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html | Nexi confirms a breach exposed payment card details, including some CVVs, but says only a small fraction of cards were affected.
+672555db67 | Orlando Health confirms cyberattack, nurse sues hospital over system outage | WFTV | 16 hours ago | 2026-12-25T21:51+01:00 | https://www.wftv.com/news/local/orlando-health-confirms-cyberattack-nurse-sues-hospital-over-system-outage/Q2YA3WN7TFAV7KY2S4NCHEEGIY/ | Orlando Health confirms a cyberattack caused its Dec. 21 outage while an employee sues the system over negligence.
+d6b644a6dd | Publicis: the French giant targeted by an alleged cyberattack | FrenchBreaches | 3 hours ago | 2026-12-25T21:51+01:00 | https://frenchbreaches.com/en/alertes/publicis-groupe-starcom-cyberattack-advertising-data-leak-my3b9y3teftbylevesu | Publicis Groupe is the target of a hack claim concerning its agency Starcom. Consumer advertising data may be compromised.
+3c0dcaf692 | Iran disputes French account of Macron-Pezeshkian call, rejects cyberattack allegations | Middle East Monitor | 4 hours ago | 2026-12-25T21:51+01:00 | https://www.middleeastmonitor.com/20261225-iran-disputes-french-account-of-macron-pezeshkian-call-rejects-cyberattack-allegations/ | An Iranian presidential official on Friday disputed France's account of a phone call between Presidents Masoud Pezeshkian and Emmanuel Macron,...
 b2487d5623 | Bank of India Halts Fund Transfers After Suspected Data Breach | Bloomberg.com | 7 hours ago | 2026-12-25T12:05+01:00 | https://www.bloomberg.com/news/articles/2026-12-25/bank-of-india-halts-fund-transfers-after-suspected-data-breach | Bank of India temporarily halted fund transfers and beneficiary additions after detecting an attempted data breach as lenders globally grapple with a wave...
 7e1918ea1f | Orlando Health confirms cyberattack from A.I.-powered hacking tool | WKMG | 7 hours ago | 2026-12-25T12:05+01:00 | https://www.clickorlando.com/news/local/2026/12/25/orlando-health-confirms-cyberattack-from-ai-powered-hacking-tool/ | Orlando Health has confirmed that what it's been calling a “Cyber Event” is in fact a cyberattack.
 597f54c653 | South Korea: Suspected AI-assisted cyberattack may have exposed 860,000 travelers’ data | Anadolu Ajansı | 1 hour ago | 2026-12-25T12:05+01:00 | https://www.aa.com.tr/en/economy/south-korea-suspected-ai-assisted-cyberattack-may-have-exposed-860-000-travelers-data/4170814 | Potentially compromised information includes names, dates of birth, partial passport numbers and customs declaration records / Anadolu.

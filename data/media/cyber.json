@@ -1,5 +1,68 @@
 [
  {
+  "id": "adfb5525df",
+  "title": "Canadian banks face a cash shortage after cyberattack warning",
+  "source": "The Next Web",
+  "date": "8 hours ago",
+  "first": "2026-12-25T21:51+01:00",
+  "link": "https://thenextweb.com/news/canadian-banks-cash-shortage-cyberattack-warning",
+  "snippet": "'Keep some of our beautiful banknotes on hand', said central bank governor Tiff Macklem. Small bills are now the hardest to find at some branches."
+ },
+ {
+  "id": "55584350a8",
+  "title": "Iberia cyberattack exposes passenger data in lost luggage system breach",
+  "source": "Euronews.com",
+  "date": "4 hours ago",
+  "first": "2026-12-25T21:51+01:00",
+  "link": "https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach",
+  "snippet": "The cyberattack on Iberia has exposed phone numbers, ticket numbers and baggage delivery addresses of some passengers. The airline says no passwords or..."
+ },
+ {
+  "id": "bf6ae382d6",
+  "title": "Erie Insurance discloses data breach",
+  "source": "Coverager",
+  "date": "6 hours ago",
+  "first": "2026-12-25T21:51+01:00",
+  "link": "https://coverager.com/erie-insurance-discloses-data-breach/",
+  "snippet": "Erie Insurance is dealing with its second cyber incident in 18 months, and this time the insurer says data left its network."
+ },
+ {
+  "id": "3a1d8ceb04",
+  "title": "Nexi Confirms Data Breach Involving Payment Card Details and Some CVVs",
+  "source": "Security Affairs",
+  "date": "3 hours ago",
+  "first": "2026-12-25T21:51+01:00",
+  "link": "https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html",
+  "snippet": "Nexi confirms a breach exposed payment card details, including some CVVs, but says only a small fraction of cards were affected."
+ },
+ {
+  "id": "672555db67",
+  "title": "Orlando Health confirms cyberattack, nurse sues hospital over system outage",
+  "source": "WFTV",
+  "date": "16 hours ago",
+  "first": "2026-12-25T21:51+01:00",
+  "link": "https://www.wftv.com/news/local/orlando-health-confirms-cyberattack-nurse-sues-hospital-over-system-outage/Q2YA3WN7TFAV7KY2S4NCHEEGIY/",
+  "snippet": "Orlando Health confirms a cyberattack caused its Dec. 21 outage while an employee sues the system over negligence."
+ },
+ {
+  "id": "d6b644a6dd",
+  "title": "Publicis: the French giant targeted by an alleged cyberattack",
+  "source": "FrenchBreaches",
+  "date": "3 hours ago",
+  "first": "2026-12-25T21:51+01:00",
+  "link": "https://frenchbreaches.com/en/alertes/publicis-groupe-starcom-cyberattack-advertising-data-leak-my3b9y3teftbylevesu",
+  "snippet": "Publicis Groupe is the target of a hack claim concerning its agency Starcom. Consumer advertising data may be compromised."
+ },
+ {
+  "id": "3c0dcaf692",
+  "title": "Iran disputes French account of Macron-Pezeshkian call, rejects cyberattack allegations",
+  "source": "Middle East Monitor",
+  "date": "4 hours ago",
+  "first": "2026-12-25T21:51+01:00",
+  "link": "https://www.middleeastmonitor.com/20261225-iran-disputes-french-account-of-macron-pezeshkian-call-rejects-cyberattack-allegations/",
+  "snippet": "An Iranian presidential official on Friday disputed France's account of a phone call between Presidents Masoud Pezeshkian and Emmanuel Macron,..."
+ },
+ {
   "id": "b2487d5623",
   "title": "Bank of India Halts Fund Transfers After Suspected Data Breach",
   "source": "Bloomberg.com",
