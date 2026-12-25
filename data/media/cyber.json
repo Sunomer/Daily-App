@@ -1,5 +1,95 @@
 [
  {
+  "id": "b2487d5623",
+  "title": "Bank of India Halts Fund Transfers After Suspected Data Breach",
+  "source": "Bloomberg.com",
+  "date": "7 hours ago",
+  "first": "2026-12-25T12:05+01:00",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-25/bank-of-india-halts-fund-transfers-after-suspected-data-breach",
+  "snippet": "Bank of India temporarily halted fund transfers and beneficiary additions after detecting an attempted data breach as lenders globally grapple with a wave..."
+ },
+ {
+  "id": "7e1918ea1f",
+  "title": "Orlando Health confirms cyberattack from A.I.-powered hacking tool",
+  "source": "WKMG",
+  "date": "7 hours ago",
+  "first": "2026-12-25T12:05+01:00",
+  "link": "https://www.clickorlando.com/news/local/2026/12/25/orlando-health-confirms-cyberattack-from-ai-powered-hacking-tool/",
+  "snippet": "Orlando Health has confirmed that what it's been calling a “Cyber Event” is in fact a cyberattack."
+ },
+ {
+  "id": "597f54c653",
+  "title": "South Korea: Suspected AI-assisted cyberattack may have exposed 860,000 travelers’ data",
+  "source": "Anadolu Ajansı",
+  "date": "1 hour ago",
+  "first": "2026-12-25T12:05+01:00",
+  "link": "https://www.aa.com.tr/en/economy/south-korea-suspected-ai-assisted-cyberattack-may-have-exposed-860-000-travelers-data/4170814",
+  "snippet": "Potentially compromised information includes names, dates of birth, partial passport numbers and customs declaration records / Anadolu."
+ },
+ {
+  "id": "af7e5a595d",
+  "title": "Orlando Health acknowledges ‘AI-enabled’ cyberattack on health system",
+  "source": "Orlando Sentinel",
+  "date": "9 hours ago",
+  "first": "2026-12-25T12:05+01:00",
+  "link": "https://www.orlandosentinel.com/2026/12/24/orlando-health-acknowledges-ai-enabled-cyberattack-on-health-system/",
+  "snippet": "\"We are actively defending select systems against Artex, an AI-enabled hacking tool,\" the hospital system said on Christmas Eve."
+ },
+ {
+  "id": "19db58be95",
+  "title": "Orlando Health cyberattack disrupts care, patient claims, as lawsuits allege data theft",
+  "source": "FOX 35 Orlando",
+  "date": "9 hours ago",
+  "first": "2026-12-25T12:05+01:00",
+  "link": "https://www.fox35orlando.com/news/orlando-health-cyberattack-disrupts-care-patient-claims-lawsuits-allege-data-theft",
+  "snippet": "A cyber incident at Orlando Health is entering its fourth day, disrupting access to medical services and raising concerns about the security of patient..."
+ },
+ {
+  "id": "0b45240440",
+  "title": "My Number data from 300,000 accounts possibly leaked in cyberattack",
+  "source": "The Japan Times",
+  "date": "2 hours ago",
+  "first": "2026-12-25T12:05+01:00",
+  "link": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/mynumber-cyberattack-personal-info/",
+  "snippet": "The government has suspended Mynaportal services following the breach with a goal of restoring digital services in the new year."
+ },
+ {
+  "id": "e33ca490dc",
+  "title": "Owner of multiple Alabama hospitals takes some IT systems offline after cyberattack",
+  "source": "WBRC",
+  "date": "9 hours ago",
+  "first": "2026-12-25T12:05+01:00",
+  "link": "https://www.wbrc.com/2026/12/25/owner-multiple-alabama-hospitals-takes-some-it-systems-offline-after-cyberattack/",
+  "snippet": "BIRMINGHAM, Ala. (WBRC) - Orlando Health, the owner of six Alabama hospitals, have taken some information technology systems offline after a recent..."
+ },
+ {
+  "id": "a23bbc384b",
+  "title": "In call with Macron, Iranian president rejects cyberattack accusations",
+  "source": "Al Jazeera",
+  "date": "11 hours ago",
+  "first": "2026-12-25T12:05+01:00",
+  "link": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations",
+  "snippet": "French president urges Tehran to stop 'hostile actions' as Paris blames the IRGC for hacks on supermarket fridges."
+ },
+ {
+  "id": "52629f6f02",
+  "title": "Orlando Health confirms it took systems offline to defend against cyberattack",
+  "source": "Spectrum News 13",
+  "date": "9 hours ago",
+  "first": "2026-12-25T12:05+01:00",
+  "link": "https://mynews13.com/fl/orlando/news/2026/12/25/orlando-health-confirms-it-defended-against-cyberattack",
+  "snippet": "In a statement, a spokesperson said the decision was made \"out of an abundance of caution to protect our patients, team members and organization.\""
+ },
+ {
+  "id": "229f29faba",
+  "title": "Ransomware group claims responsibility for Omaha cyberattack, demands payment deadline",
+  "source": "KMTV 3 News Now",
+  "date": "14 hours ago",
+  "first": "2026-12-25T12:05+01:00",
+  "link": "https://www.3newsnow.com/central-omaha/ransomware-group-claims-responsibility-for-omaha-cyberattack-demands-payment-deadline",
+  "snippet": "INC Ransom claims it hacked Omaha and Douglas County's IT system and is demanding a ransom or it will release stolen data publicly."
+ },
+ {
   "id": "6b941314f5",
   "title": "Before Orlando Health cyber event, extortion group executed data breach, lawsuit says",
   "source": "WKMG",
@@ -403,158 +493,5 @@
   "first": "2026-12-22T22:01+01:00",
   "link": "https://www.classaction.org/data-breach-lawsuits/premier-medical-laboratory-december-2026",
   "snippet": "Suspect your information could have been exposed in the alleged Premier Medical Laboratory data breach? Learn more about the possible cyberattack."
- },
- {
-  "id": "03beff685c",
-  "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
-  "source": "SecurityWeek",
-  "date": "1 hour ago",
-  "first": "2026-12-22T11:47+01:00",
-  "link": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
-  "snippet": "Ivanti has suspended ITSM cloud after a threat actor has been compromising customer environments in an AI-assisted attack."
- },
- {
-  "id": "86415cace8",
-  "title": "Connecticut unemployment system expected to relaunch after cyberattack",
-  "source": "WFSB",
-  "date": "1 hour ago",
-  "first": "2026-12-22T11:47+01:00",
-  "link": "https://www.wfsb.com/2026/12/22/connecticut-unemployment-system-expected-relaunch-after-cyberattack/",
-  "snippet": "The state's unemployment system is expected to return today, 10 days after the Department of Labor shut it down following a cyberattack."
- },
- {
-  "id": "14809ab731",
-  "title": "What now? Trends and tips in data breach class actions",
-  "source": "Nixon Peabody",
-  "date": "9 hours ago",
-  "first": "2026-12-22T11:47+01:00",
-  "link": "https://www.nixonpeabody.com/insights/videos/2026/12/21/trends-and-tips-in-data-breach-class-actions",
-  "snippet": "Leslie Hartford and Andrew Winetroub discuss trends in data breach class actions, as well as important tips for companies before the breach happens."
- },
- {
-  "id": "8537dd2ae6",
-  "title": "Muziker data breach exposes customer and order information",
-  "source": "Bitdefender",
-  "date": "1 hour ago",
-  "first": "2026-12-22T11:47+01:00",
-  "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/muziker-data-breach",
-  "snippet": "Muziker disclosed a data breach affecting customer and order data. Find out what was exposed and how to avoid fake refunds and delivery scams."
- },
- {
-  "id": "5b77dc31a7",
-  "title": "Ransomware gang claims Apple data breach, alleging theft of confidential blueprints and thousands of internal records",
-  "source": "Escudo Digital",
-  "date": "1 hour ago",
-  "first": "2026-12-22T11:47+01:00",
-  "link": "https://www.escudodigital.com/en/cybersecurity/ransomware-gang-claims-apple-data-breach-alleging-theft-of-confidential-blueprints-and-thousands-of-internal-records.html",
-  "snippet": "The attackers have given Apple until January 13 to respond before threatening to leak alleged engineering blueprints for iPhones, iPads and the company's..."
- },
- {
-  "id": "556bf2de34",
-  "title": "Belgian education technology provider hit by cyberattack",
-  "source": "A News",
-  "date": "28 minutes ago",
-  "first": "2026-12-22T11:47+01:00",
-  "link": "https://www.anews.com.tr/world/2026/12/22/belgian-education-technology-provider-hit-by-cyberattack",
-  "snippet": "Belgian education IT provider Signpost has been hit by a cyberattack that reportedly exposed personal and banking data, broadcaster RTL reported Tuesday."
- },
- {
-  "id": "96acf2d627",
-  "title": "Officials offer way to file weekly Kansas unemployment claims after cyberattack",
-  "source": "Kansas Reflector",
-  "date": "12 hours ago",
-  "first": "2026-12-22T11:47+01:00",
-  "link": "https://kansasreflector.com/2026/12/21/officials-offer-way-to-file-weekly-kansas-unemployment-claims-after-cyberattack/",
-  "snippet": "The Kansas unemployment system remains offline two weeks after a cyberattack, and Gov. Laura Kelly on Monday issued a state of disaster declaration and an..."
- },
- {
-  "id": "2724c625f7",
-  "title": "Carnegie Mellon adds safeguards after cyberattack on computer systems",
-  "source": "WTAE",
-  "date": "2 hours ago",
-  "first": "2026-12-21T23:44+01:00",
-  "link": "https://www.wtae.com/article/carnegie-mellon-ai-cyberattack/74762584",
-  "snippet": "Carnegie Mellon University systems were the target of an AI-assisted cyberattack, according to the university."
- },
- {
-  "id": "e45b3f03b1",
-  "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
-  "source": "Al Jazeera",
-  "date": "2 hours ago",
-  "first": "2026-12-21T23:44+01:00",
-  "link": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted",
-  "snippet": "Authority says citizens' information was protected, just days after a cyberattack on Spain's rail operator."
- },
- {
-  "id": "7cec90b9ea",
-  "title": "Spain's traffic authority says services hit by cyberattack",
-  "source": "Reuters",
-  "date": "6 hours ago",
-  "first": "2026-12-21T23:44+01:00",
-  "link": "https://www.reuters.com/technology/spains-traffic-authority-says-services-affected-cybersecurity-incident-2026-12-21/",
-  "snippet": "Spain's traffic and road safety authority said ​on Monday that some of its services had ‌been hit by a cyberattack and that disruptions could last several..."
- },
- {
-  "id": "7f6869c6a4",
-  "title": "Cyberattack disrupts Orlando Health's 24-hospital network and Alabama affiliate Baptist Health",
-  "source": "CEO Economy",
-  "date": "5 hours ago",
-  "first": "2026-12-21T23:44+01:00",
-  "link": "https://ceoeconomy.com/article/cyberattack-disrupts-orlando-healths-24-hospital-network-and-alabama-a",
-  "snippet": "A cyber event has knocked out phone lines and electronic systems across Orlando Health's 24 Florida hospitals and sister system Baptist Health in Alabama…"
- },
- {
-  "id": "ea3e93a165",
-  "title": "AT&T to Spend $75 Million on Cybersecurity After FCC Probe Into Data Breach",
-  "source": "WSJ",
-  "date": "3 hours ago",
-  "first": "2026-12-21T23:44+01:00",
-  "link": "https://www.wsj.com/business/telecom/at-t-to-spend-75-million-on-cybersecurity-after-fcc-probe-into-data-breach-89c18fc4",
-  "snippet": "The company will also make a voluntary contribution of $15 million to the U.S. Treasury as part of the resolution."
- },
- {
-  "id": "18fab1f941",
-  "title": "'Cyberattack' disrupts phone lines and electronic systems at Orlando Health, Baptist Health",
-  "source": "WVTM Channel 13",
-  "date": "3 hours ago",
-  "first": "2026-12-21T23:44+01:00",
-  "link": "https://www.wvtm13.com/article/orlando-health-baptist-health-cyber-attack-alabama/74759353",
-  "snippet": "A cyberattack has disrupted electronic systems and phone lines at a health care network with locations in Central Alabama."
- },
- {
-  "id": "ef64235997",
-  "title": "Kansas Gov. Kelly issues disaster declaration after AI-driven cyberattack",
-  "source": "KSHB 41 Kansas City",
-  "date": "6 hours ago",
-  "first": "2026-12-21T23:44+01:00",
-  "link": "https://www.kshb.com/news/local-news/kansas-gov-kelly-issues-disaster-declaration-after-ai-driven-cyberattack",
-  "snippet": "Kansas Gov. Laura Kelly issued a disaster declaration as the state continues to recover from an AI-driven cyberattack earlier this month."
- },
- {
-  "id": "e585ff31b5",
-  "title": "North Carolina to receive $2 million in AT&T data breach settlement",
-  "source": "FOX5 Vegas",
-  "date": "27 minutes ago",
-  "first": "2026-12-21T23:44+01:00",
-  "link": "https://www.fox5vegas.com/video/2026/12/22/north-carolina-receive-2-million-att-data-breach-settlement/",
-  "snippet": "North Carolina will receive more than $2 million as part of a $59 million settlement with AT&T over allegations that the company failed to protect..."
- },
- {
-  "id": "7d6ab90925",
-  "title": "Hong Kong eyes hefty fines for data breach reporting failures",
-  "source": "Business Insurance",
-  "date": "3 hours ago",
-  "first": "2026-12-21T23:44+01:00",
-  "link": "https://www.businessinsurance.com/hong-kong-eyes-hefty-fines-for-data-breach-reporting-failures/",
-  "snippet": "Hong Kong's data privacy regulators have proposed requiring organizations to notify the privacy watchdog and affected individuals within 48 hours of..."
- },
- {
-  "id": "f4c4c9a03c",
-  "title": "Cyberattack hits some Wyoming state government servers",
-  "source": "Wyoming Public Media",
-  "date": "5 hours ago",
-  "first": "2026-12-21T23:44+01:00",
-  "link": "https://www.wyomingpublicmedia.org/politics-government/2026-12-21/cyberattack-hits-some-wyoming-state-government-servers",
-  "snippet": "Some state websites, including the secretary of state's business e-filing page, returned error codes Monday morning."
  }
 ]
