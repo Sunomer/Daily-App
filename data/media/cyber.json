@@ -1,5 +1,95 @@
 [
  {
+  "id": "c3c7e73698",
+  "title": "Booba Project Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+  "source": "SOCRadar",
+  "date": "4 hours ago",
+  "first": "2026-12-26T11:36+01:00",
+  "link": "https://socradar.io/free-tools/ransomware-intelligence/groups/booba-project",
+  "snippet": "Ransomware group profile: Booba Project. 122 victims in the last 12 months. TTPs, tools, industries and countries, IOCs."
+ },
+ {
+  "id": "979f5aa9d6",
+  "title": "Fujicco data breach reached customers who ordered by phone",
+  "source": "Hacked.com",
+  "date": "3 hours ago",
+  "first": "2026-12-26T11:36+01:00",
+  "link": "https://hacked.com/news/fujicco-data-breach-phone-orders/",
+  "snippet": "Japan's Fujicco confirmed 2434597 records leaked. Its online store shared a customer database with the system used to process telephone orders."
+ },
+ {
+  "id": "2ffa18c7ba",
+  "title": "Orlando Health restores some patient portal services after cyberattack",
+  "source": "FOX 35 Orlando",
+  "date": "10 hours ago",
+  "first": "2026-12-26T11:36+01:00",
+  "link": "https://www.fox35orlando.com/news/orlando-health-restores-some-patient-portal-services-after-cyberattack",
+  "snippet": "Orlando Health has begun restoring some online patient services following a cyberattack that prompted the health care organization to take select technology..."
+ },
+ {
+  "id": "100f16fc37",
+  "title": "Security expert says companies need to address AI threat as Orlando Health handles cyberattack",
+  "source": "WESH",
+  "date": "13 hours ago",
+  "first": "2026-12-26T11:36+01:00",
+  "link": "https://www.wesh.com/article/security-expert-talks-ai-threat-orlando-health-defends-cyberattack/74794513",
+  "snippet": "Orlando Health announced on Christmas Eve it is actively defending select systems from a cyberattack by the AI enabled hacking tool called Artex."
+ },
+ {
+  "id": "6ad3fe5923",
+  "title": "Poland Data Breach Reports Hit Record 90,000 After Supplier Hacks",
+  "source": "ClashReport",
+  "date": "3 hours ago",
+  "first": "2026-12-26T11:36+01:00",
+  "link": "https://clashreport.com/world/articles/poland-faces-record-90-000-data-breach-reports-as-supplier-hacks-spread-nkv7wkxq1wl",
+  "snippet": "Poland's data protection office has received about 90000 breach reports in 2026, many of them duplicates triggered by hacks on software suppliers."
+ },
+ {
+  "id": "fa7dc53991",
+  "title": "When Product Reviews Become a Cyber Risk: Kathmandu and Rip Curl Data Breach",
+  "source": "HackerNoon",
+  "date": "24 minutes ago",
+  "first": "2026-12-26T11:36+01:00",
+  "link": "https://hackernoon.com/when-product-reviews-become-a-cyber-risk-kathmandu-and-rip-curl-data-breach",
+  "snippet": "Buying a jacket shouldn't expose your data across third-party apps. Why the Yotpo breach across Kathmandu and Rip Curl is a wake-up call on supply-chain..."
+ },
+ {
+  "id": "9e62bbc972",
+  "title": "Cyberattack at SUEZ: 27 water service sites down, is your municipality affected?",
+  "source": "FrenchBreaches",
+  "date": "7 hours ago",
+  "first": "2026-12-26T11:36+01:00",
+  "link": "https://frenchbreaches.com/en/blog/suez-cyberattack-list-affected-cities-water-sites",
+  "snippet": "SUEZ cyberattack: 27 water service sites down and 77 more municipalities potentially affected. Discover the updated list of cities in France."
+ },
+ {
+  "id": "ef00ae0b8c",
+  "title": "Orlando Health cyberattack disrupts patient services as hospital system battles AI-enabled threat",
+  "source": "Caribbean National Weekly",
+  "date": "3 hours ago",
+  "first": "2026-12-26T11:36+01:00",
+  "link": "https://www.caribbeannationalweekly.com/posts/orlando-health-cyberattack-disrupts-patient-services-as-hospital-system-battles-ai-enabled-threat",
+  "snippet": "Orlando Health is working to restore critical computer systems following a cyberattack that disrupted electronic medical records, communications and patient..."
+ },
+ {
+  "id": "2a1019d861",
+  "title": "A cyberattack, a Russian connection, and a lesson for Orlen. An expert assesses the company’s response",
+  "source": "Defence24.com",
+  "date": "6 hours ago",
+  "first": "2026-12-26T11:36+01:00",
+  "link": "https://defence24.com/industry/a-cyberattack-a-russian-connection-and-a-lesson-for-orlen-an-expert-assesses-the-companys-response",
+  "snippet": "Although Orlen has already managed to bring the problems under control and repair the damage caused by the December 17 cyberattack, the incident has raised..."
+ },
+ {
+  "id": "1076b51d4a",
+  "title": "Japan Investigates Data Breach Affecting 300,000 Mynaportal Users",
+  "source": "اسلام تايمز",
+  "date": "5 hours ago",
+  "first": "2026-12-26T11:36+01:00",
+  "link": "https://www.islamtimes.com/en/news/1320310/japan-investigates-data-breach-affecting-300-000-mynaportal-users",
+  "snippet": "Islam Times - Japan has reported a major cybersecurity breach involving its government services platform Mynaportal, with the personal information of..."
+ },
+ {
   "id": "adfb5525df",
   "title": "Canadian banks face a cash shortage after cyberattack warning",
   "source": "The Next Web",
@@ -475,86 +565,5 @@
   "first": "2026-12-23T11:54+01:00",
   "link": "https://www.hstoday.us/subject-matter-areas/cybersecurity/usps-says-it-contained-cyberattack-after-finding-suspicious-activity-on-servers/",
   "snippet": "The United States Postal Service (USPS) said it recently investigated and contained a cyberattack after hackers posted allegedly stolen data online."
- },
- {
-  "id": "4f9353611e",
-  "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
-  "source": "CyberScoop",
-  "date": "3 hours ago",
-  "first": "2026-12-22T22:01+01:00",
-  "link": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
-  "snippet": "The U.S. Postal Service confirmed it investigated and contained a cyberattack after The Cabal extortion group claimed theft of customer, employee,..."
- },
- {
-  "id": "0fc4be5eb1",
-  "title": "Bank Loses $235 Million in Cyberattack",
-  "source": "Futurism",
-  "date": "5 hours ago",
-  "first": "2026-12-22T22:01+01:00",
-  "link": "https://futurism.com/future-society/bank-loses-235-million-cyberattack",
-  "snippet": "French bank Crédit Mutuel Arkéa was hit by a cyberattack, with hackers getting away with an estimated $235 million."
- },
- {
-  "id": "c515222530",
-  "title": "Wyoming links weekend cyberattack to AI-assisted exploitation of server vulnerabilities",
-  "source": "StateScoop",
-  "date": "3 hours ago",
-  "first": "2026-12-22T22:01+01:00",
-  "link": "https://statescoop.com/wyoming-links-weekend-cyberattack-to-ai-assisted-exploitation-of-server-vulnerabilities/",
-  "snippet": "Wyoming is coordinating with federal and state cybersecurity partners to investigate the breach, assess the potential data exposure and strengthen..."
- },
- {
-  "id": "0e93bd7c06",
-  "title": "Erie Insurance Discloses Data Breach, Shuts Down Online and App Services",
-  "source": "Insurance Journal",
-  "date": "6 hours ago",
-  "first": "2026-12-22T22:01+01:00",
-  "link": "https://www.insurancejournal.com/news/national/2026/12/22/896770.htm",
-  "snippet": "Erie Insurance is telling customers that its online account services and mobile app are temporarily unavailable as the insurer deals with a data breach."
- },
- {
-  "id": "cd20216b17",
-  "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-  "source": "BleepingComputer",
-  "date": "5 hours ago",
-  "first": "2026-12-22T22:01+01:00",
-  "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-  "snippet": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen..."
- },
- {
-  "id": "e492fc310c",
-  "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
-  "source": "The Record from Recorded Future News",
-  "date": "5 hours ago",
-  "first": "2026-12-22T22:01+01:00",
-  "link": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
-  "snippet": "After discovering the hackers in USPS systems, they “took appropriate steps to investigate, contain, and remediate the activity.”"
- },
- {
-  "id": "7bcd813d39",
-  "title": "Rethinking Data Breach Notification Laws: Regulatory Expectations Must Evolve",
-  "source": "JD Supra",
-  "date": "1 hour ago",
-  "first": "2026-12-22T22:01+01:00",
-  "link": "https://www.jdsupra.com/legalnews/rethinking-data-breach-notification-7018858/",
-  "snippet": "What we are experiencing currently is fundamentally changing the incident response landscape. Organizations are struggling to secure experienced legal..."
- },
- {
-  "id": "919ce8abbc",
-  "title": "Your next cyberattack may come with a 72-hour federal deadline",
-  "source": "Feedstuffs",
-  "date": "5 hours ago",
-  "first": "2026-12-22T22:01+01:00",
-  "link": "https://www.feedstuffs.com/agribusiness-news/your-next-cyberattack-may-come-with-a-72-hour-federal-deadline",
-  "snippet": "Check your receipts or headcount now to see if a pending federal rule requires your feedyard, hog operation or feed mill 72 hours to report a cyberattack."
- },
- {
-  "id": "15ff371799",
-  "title": "Premier Medical Laboratory Data Breach? Attorneys Investigate Reports",
-  "source": "ClassAction.org",
-  "date": "2 hours ago",
-  "first": "2026-12-22T22:01+01:00",
-  "link": "https://www.classaction.org/data-breach-lawsuits/premier-medical-laboratory-december-2026",
-  "snippet": "Suspect your information could have been exposed in the alleged Premier Medical Laboratory data breach? Learn more about the possible cyberattack."
  }
 ]
