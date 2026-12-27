@@ -1,5 +1,95 @@
 [
  {
+  "id": "36d678e7e2",
+  "title": "Vodafone says it was hit by cyberattack before Christmas",
+  "source": "Reuters",
+  "date": "4 hours ago",
+  "first": "2026-12-27T21:00+01:00",
+  "link": "https://www.reuters.com/business/media-telecom/vodafone-hit-by-cyberattack-before-christmas-times-reports-2026-12-27/",
+  "snippet": "Vodafone said on Sunday thay ​it was hit by a cyberattack ‌on 22 December."
+ },
+ {
+  "id": "740459231b",
+  "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+  "source": "TechCrunch",
+  "date": "3 hours ago",
+  "first": "2026-12-27T21:00+01:00",
+  "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+  "snippet": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\""
+ },
+ {
+  "id": "759ccc3e21",
+  "title": "Blood lab data breach may have exposed private test results data of more than 2M patients",
+  "source": "FOX 5 New York",
+  "date": "2 hours ago",
+  "first": "2026-12-27T21:00+01:00",
+  "link": "https://www.fox5ny.com/news/quest-diagnostics-data-breach-2-million-patients",
+  "snippet": "A blood testing giant says a data breach in October may have exposed private data for millions of patients, including private test results and Social..."
+ },
+ {
+  "id": "62577d5f6d",
+  "title": "Cancer patient struggles with Orlando Health patient portal after cyberattack",
+  "source": "WFTV",
+  "date": "4 hours ago",
+  "first": "2026-12-27T21:00+01:00",
+  "link": "https://www.wftv.com/news/local/cancer-patient-struggles-with-orlando-health-patient-portal-after-cyberattack/5QZR335RZBAUTFUGMTY3TXLZPE/",
+  "snippet": "A cancer patient faces delays after Orlando Health's cyber-attack disrupted critical blood tests and medical services."
+ },
+ {
+  "id": "376871dd77",
+  "title": "Vodafone hit by cyberattack before Christmas",
+  "source": "The Times",
+  "date": "3 hours ago",
+  "first": "2026-12-27T21:00+01:00",
+  "link": "https://www.thetimes.com/business/companies-markets/article/vodafone-cyberattack-hack-uk-customer-data-accessed-sdkd3cpqx",
+  "snippet": "The telecoms giant said it immediately took the affected systems offline after a breach on December 22 accessed 'limited information about some customers'"
+ },
+ {
+  "id": "44edcabdf2",
+  "title": "UK mobile giant Vodafone says its digital business was hit by a cyberattack",
+  "source": "South China Morning Post",
+  "date": "3 hours ago",
+  "first": "2026-12-27T21:00+01:00",
+  "link": "https://www.scmp.com/news/world/europe/article/3379466/uk-mobile-giant-vodafone-says-its-digital-business-was-hit-cyberattack",
+  "snippet": "The company said 'limited information' about some customers was accessed and that affected users were told by email on Sunday."
+ },
+ {
+  "id": "493f2cd2b7",
+  "title": "VodafoneThree UK customers affected by cyberattack",
+  "source": "Euronews.com",
+  "date": "2 hours ago",
+  "first": "2026-12-27T21:00+01:00",
+  "link": "https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches",
+  "snippet": "The attack comes as Britain's cyber chief warns that artificial intelligence could help criminals and hostile states target critical infrastructure within..."
+ },
+ {
+  "id": "8ff11ecc11",
+  "title": "Springer Nature cyberattack disrupts access to scientific research worldwide",
+  "source": "TRT World",
+  "date": "1 hour ago",
+  "first": "2026-12-27T21:00+01:00",
+  "link": "https://www.trtworld.com/article/1d7712ec4ad8",
+  "snippet": "The publisher taken several platforms offline, affecting access to journals, manuscript submissions and peer reviews, as it investigates the incident and..."
+ },
+ {
+  "id": "a1e41ff4e4",
+  "title": "Cyberattack targets Europe's largest hacker association ahead of annual conference",
+  "source": "Anadolu Ajansı",
+  "date": "2 hours ago",
+  "first": "2026-12-27T21:00+01:00",
+  "link": "https://www.aa.com.tr/en/europe/cyberattack-targets-europes-largest-hacker-association-ahead-of-annual-conference/4172674",
+  "snippet": "Unauthorized emails sent to over 5100 addresses urge recipients not to attend event in Hamburg; organizers dismiss warnings as unfounded / Anadolu."
+ },
+ {
+  "id": "5b681e89c9",
+  "title": "Rogers warns of data breach impacting internet and TV customers",
+  "source": "BleepingComputer",
+  "date": "4 hours ago",
+  "first": "2026-12-27T21:00+01:00",
+  "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+  "snippet": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing..."
+ },
+ {
   "id": "6b522b85e0",
   "title": "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage",
   "source": "Security Affairs",
@@ -484,77 +574,5 @@
   "first": "2026-12-24T21:51+01:00",
   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-president-strongly-rejects-french-cyberattack-accusations",
   "snippet": "Iranian President Masoud Pezeshkian denied his country's involvement in any cyberattack targeting France during a conversation with his French counterpart,..."
- },
- {
-  "id": "d2ab5ce72a",
-  "title": "Orlando Health wrestles with cyberattack",
-  "source": "Chief Healthcare Executive",
-  "date": "2 hours ago",
-  "first": "2026-12-24T11:55+01:00",
-  "link": "https://www.chiefhealthcareexecutive.com/view/orlando-health-wrestles-with-cyberattack",
-  "snippet": "The health system says it has been dealing with an incident impacting electronic systems. Cybersecurity experts warn that attacks can disrupt services and..."
- },
- {
-  "id": "f994c30a04",
-  "title": "Experts give warnings after CNY Fertility reveals November data breach",
-  "source": "WSTM",
-  "date": "54 minutes ago",
-  "first": "2026-12-24T11:55+01:00",
-  "link": "https://cnycentral.com/news/local/experts-give-warnings-after-cny-fertility-reveals-november-data-breach",
-  "snippet": "A data breach at CNY Fertility has prompted at least four federal lawsuits, raising concerns over who may have gained access to some of patients' most..."
- },
- {
-  "id": "98117b0ea9",
-  "title": "French Interior Ministry Targeted by Cyberattack on Phone System",
-  "source": "Bloomberg.com",
-  "date": "2 hours ago",
-  "first": "2026-12-24T11:55+01:00",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-24/french-interior-ministry-targeted-by-cyberattack-on-phone-system",
-  "snippet": "France's interior ministry said its mobile phone management system was targeted by a cyberattack. The attack on the HESPERIS system, primarily used by..."
- },
- {
-  "id": "b2b230f247",
-  "title": "Omaha, Douglas County race to restore systems after ransomware attack steals data",
-  "source": "KETV",
-  "date": "7 hours ago",
-  "first": "2026-12-24T11:55+01:00",
-  "link": "https://www.ketv.com/article/omaha-douglas-county-ransomware-attack-data-stolen/74786769",
-  "snippet": "After more than a week, the city of Omaha and Douglas County are still working to restore systems following a cyberattack."
- },
- {
-  "id": "38264cf583",
-  "title": "Data breach hits 1 million Coop customers in Norway amid rising cyber threats",
-  "source": "Anadolu Ajansı",
-  "date": "2 hours ago",
-  "first": "2026-12-24T11:55+01:00",
-  "link": "https://www.aa.com.tr/en/europe/data-breach-hits-1-million-coop-customers-in-norway-amid-rising-cyber-threats/4169626",
-  "snippet": "Norwegian retailers Coop, Megaflis warn customers of potential fraud following cyberattack on shared service provider / Anadolu."
- },
- {
-  "id": "ae698cbb32",
-  "title": "Ransomware group takes credit for cyberattack on Omaha city, county systems",
-  "source": "Nebraska Public Media",
-  "date": "17 hours ago",
-  "first": "2026-12-24T11:55+01:00",
-  "link": "https://nebraskapublicmedia.org/es/news/news-articles/ransomware-group-takes-credit-for-cyberattack-on-omaha-city-county-systems/",
-  "snippet": "The cyberattack on IT infrastructure for the City of Omaha and Douglas County was a ransomware attack, and a well-known ransomware group has taken credit."
- },
- {
-  "id": "e9fdd62b3a",
-  "title": "Data breach at South Korean power corp leads to leak of classified military documents",
-  "source": "Reuters",
-  "date": "9 hours ago",
-  "first": "2026-12-24T11:55+01:00",
-  "link": "https://www.reuters.com/legal/litigation/data-breach-south-korean-power-corp-leads-leak-classified-military-documents-2026-12-24/",
-  "snippet": "A data security breach at South Korea's state power company led to ​the leak of six confidential military ‌documents last month related to a project to..."
- },
- {
-  "id": "a32bf55658",
-  "title": "Casio data breach puts 1.35 million customer records at risk",
-  "source": "Bitdefender",
-  "date": "1 hour ago",
-  "first": "2026-12-24T11:55+01:00",
-  "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/casio-data-breach",
-  "snippet": "A cyberattack on Casio's product review provider, Yotpo, may have exposed customer contact information in three countries, raising the risk of post-breach..."
  }
 ]
