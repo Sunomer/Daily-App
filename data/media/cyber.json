@@ -1,5 +1,86 @@
 [
  {
+  "id": "ef82767c86",
+  "title": "AI firm Mistral hit by cyberattack, underscoring hacking threats",
+  "source": "Semafor",
+  "date": "1 hour ago",
+  "first": "2026-12-28T13:26+01:00",
+  "link": "https://www.semafor.com/article/12/28/2026/ai-firm-mistral-hit-by-cyberattack-underscoring-hacking-threats",
+  "snippet": "The attacks highlight the risk facing firms including those at the forefront of AI."
+ },
+ {
+  "id": "92107bb764",
+  "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+  "source": "SecurityWeek",
+  "date": "7 hours ago",
+  "first": "2026-12-28T13:26+01:00",
+  "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+  "snippet": "Rogers is warning internet and TV customers in three provinces that hackers may have accessed their contact details and account numbers."
+ },
+ {
+  "id": "a36a4dfe91",
+  "title": "Samsung suffers data breach after cyberattack on semiconductor partner",
+  "source": "Anadolu Ajansı",
+  "date": "48 minutes ago",
+  "first": "2026-12-28T13:26+01:00",
+  "link": "https://www.aa.com.tr/en/asia-pacific/samsung-suffers-data-breach-after-cyberattack-on-semiconductor-partner/4173442",
+  "snippet": "South Korean technology giant Samsung Electronics suffered a data breach following a cyberattack on a partner company of its semiconductor division,..."
+ },
+ {
+  "id": "958f4c2faf",
+  "title": "Bank of India Halts Fund Transfers After Suspected Data Breach",
+  "source": "Insurance Journal",
+  "date": "55 minutes ago",
+  "first": "2026-12-28T13:26+01:00",
+  "link": "https://www.insurancejournal.com/news/international/2026/12/28/897128.htm",
+  "snippet": "Bank of India temporarily halted fund transfers and beneficiary additions after detecting an attempted data breach as lenders globally grapple with a wave..."
+ },
+ {
+  "id": "0ba2521527",
+  "title": "GC Biopharma confirms internal documents leaked after cyberattack",
+  "source": "Hacked.com",
+  "date": "3 hours ago",
+  "first": "2026-12-28T13:26+01:00",
+  "link": "https://hacked.com/news/gc-biopharma-confirms-document-leak-inc-ransom/",
+  "snippet": "The South Korean drugmaker says it found no sign that personal data or core technology leaked. INC Ransom claims it took 1.72 terabytes of files."
+ },
+ {
+  "id": "81efd23144",
+  "title": "Cybersecurity News: Orlando Health cyberattack, Pentagon’s corporate offensive, government servers exposed",
+  "source": "CISO Series",
+  "date": "1 hour ago",
+  "first": "2026-12-28T13:26+01:00",
+  "link": "https://cisoseries.com/cybersecurity-news-orlando-health-cyberattack-pentagons-corporate-offensive-government-servers-exposed/",
+  "snippet": "Orlando Health confirms ARTEX cyberattack, Pentagon turns to private sector for offensive cyber, Exposed servers reveal AI agent activity."
+ },
+ {
+  "id": "d2ab5ce72a",
+  "title": "Orlando Health wrestles with cyberattack",
+  "source": "Chief Healthcare Executive",
+  "date": "14 hours ago",
+  "first": "2026-12-28T13:26+01:00",
+  "link": "https://www.chiefhealthcareexecutive.com/view/orlando-health-wrestles-with-cyberattack",
+  "snippet": "The health system says it has been dealing with an incident impacting electronic systems. Cybersecurity experts warn that attacks can disrupt services and..."
+ },
+ {
+  "id": "4ac656143e",
+  "title": "UK Vodafone hit by cyberattack",
+  "source": "Bedford Gazette",
+  "date": "2 hours ago",
+  "first": "2026-12-28T13:26+01:00",
+  "link": "https://www.bedfordgazette.com/ap/business/uk-vodafone-hit-by-cyberattack/article_6f5fa938-fc81-5967-a3d8-0790d332df07.html",
+  "snippet": "British telecommunications company Vodafone says some parts of its digital activities were hit by a cyberattack last week but that its communications..."
+ },
+ {
+  "id": "00cc95403b",
+  "title": "Vodafone Reportedly Hit By Cyberattack Affecting Fewer Than 25,000 Customers",
+  "source": "Nasdaq",
+  "date": "3 hours ago",
+  "first": "2026-12-28T13:26+01:00",
+  "link": "https://www.nasdaq.com/articles/vodafone-reportedly-hit-cyberattack-affecting-fewer-25000-customers",
+  "snippet": "(RTTNews) - British telecom major Vodafone Group Plc (VOD, VOD.L, VODE.DE) has been hit by a cyberattack, in which limited information about fewer than..."
+ },
+ {
   "id": "36d678e7e2",
   "title": "Vodafone says it was hit by cyberattack before Christmas",
   "source": "Reuters",
@@ -403,176 +484,5 @@
   "first": "2026-12-25T21:51+01:00",
   "link": "https://www.middleeastmonitor.com/20261225-iran-disputes-french-account-of-macron-pezeshkian-call-rejects-cyberattack-allegations/",
   "snippet": "An Iranian presidential official on Friday disputed France's account of a phone call between Presidents Masoud Pezeshkian and Emmanuel Macron,..."
- },
- {
-  "id": "b2487d5623",
-  "title": "Bank of India Halts Fund Transfers After Suspected Data Breach",
-  "source": "Bloomberg.com",
-  "date": "7 hours ago",
-  "first": "2026-12-25T12:05+01:00",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-25/bank-of-india-halts-fund-transfers-after-suspected-data-breach",
-  "snippet": "Bank of India temporarily halted fund transfers and beneficiary additions after detecting an attempted data breach as lenders globally grapple with a wave..."
- },
- {
-  "id": "7e1918ea1f",
-  "title": "Orlando Health confirms cyberattack from A.I.-powered hacking tool",
-  "source": "WKMG",
-  "date": "7 hours ago",
-  "first": "2026-12-25T12:05+01:00",
-  "link": "https://www.clickorlando.com/news/local/2026/12/25/orlando-health-confirms-cyberattack-from-ai-powered-hacking-tool/",
-  "snippet": "Orlando Health has confirmed that what it's been calling a “Cyber Event” is in fact a cyberattack."
- },
- {
-  "id": "597f54c653",
-  "title": "South Korea: Suspected AI-assisted cyberattack may have exposed 860,000 travelers’ data",
-  "source": "Anadolu Ajansı",
-  "date": "1 hour ago",
-  "first": "2026-12-25T12:05+01:00",
-  "link": "https://www.aa.com.tr/en/economy/south-korea-suspected-ai-assisted-cyberattack-may-have-exposed-860-000-travelers-data/4170814",
-  "snippet": "Potentially compromised information includes names, dates of birth, partial passport numbers and customs declaration records / Anadolu."
- },
- {
-  "id": "af7e5a595d",
-  "title": "Orlando Health acknowledges ‘AI-enabled’ cyberattack on health system",
-  "source": "Orlando Sentinel",
-  "date": "9 hours ago",
-  "first": "2026-12-25T12:05+01:00",
-  "link": "https://www.orlandosentinel.com/2026/12/24/orlando-health-acknowledges-ai-enabled-cyberattack-on-health-system/",
-  "snippet": "\"We are actively defending select systems against Artex, an AI-enabled hacking tool,\" the hospital system said on Christmas Eve."
- },
- {
-  "id": "19db58be95",
-  "title": "Orlando Health cyberattack disrupts care, patient claims, as lawsuits allege data theft",
-  "source": "FOX 35 Orlando",
-  "date": "9 hours ago",
-  "first": "2026-12-25T12:05+01:00",
-  "link": "https://www.fox35orlando.com/news/orlando-health-cyberattack-disrupts-care-patient-claims-lawsuits-allege-data-theft",
-  "snippet": "A cyber incident at Orlando Health is entering its fourth day, disrupting access to medical services and raising concerns about the security of patient..."
- },
- {
-  "id": "0b45240440",
-  "title": "My Number data from 300,000 accounts possibly leaked in cyberattack",
-  "source": "The Japan Times",
-  "date": "2 hours ago",
-  "first": "2026-12-25T12:05+01:00",
-  "link": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/mynumber-cyberattack-personal-info/",
-  "snippet": "The government has suspended Mynaportal services following the breach with a goal of restoring digital services in the new year."
- },
- {
-  "id": "e33ca490dc",
-  "title": "Owner of multiple Alabama hospitals takes some IT systems offline after cyberattack",
-  "source": "WBRC",
-  "date": "9 hours ago",
-  "first": "2026-12-25T12:05+01:00",
-  "link": "https://www.wbrc.com/2026/12/25/owner-multiple-alabama-hospitals-takes-some-it-systems-offline-after-cyberattack/",
-  "snippet": "BIRMINGHAM, Ala. (WBRC) - Orlando Health, the owner of six Alabama hospitals, have taken some information technology systems offline after a recent..."
- },
- {
-  "id": "a23bbc384b",
-  "title": "In call with Macron, Iranian president rejects cyberattack accusations",
-  "source": "Al Jazeera",
-  "date": "11 hours ago",
-  "first": "2026-12-25T12:05+01:00",
-  "link": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations",
-  "snippet": "French president urges Tehran to stop 'hostile actions' as Paris blames the IRGC for hacks on supermarket fridges."
- },
- {
-  "id": "52629f6f02",
-  "title": "Orlando Health confirms it took systems offline to defend against cyberattack",
-  "source": "Spectrum News 13",
-  "date": "9 hours ago",
-  "first": "2026-12-25T12:05+01:00",
-  "link": "https://mynews13.com/fl/orlando/news/2026/12/25/orlando-health-confirms-it-defended-against-cyberattack",
-  "snippet": "In a statement, a spokesperson said the decision was made \"out of an abundance of caution to protect our patients, team members and organization.\""
- },
- {
-  "id": "229f29faba",
-  "title": "Ransomware group claims responsibility for Omaha cyberattack, demands payment deadline",
-  "source": "KMTV 3 News Now",
-  "date": "14 hours ago",
-  "first": "2026-12-25T12:05+01:00",
-  "link": "https://www.3newsnow.com/central-omaha/ransomware-group-claims-responsibility-for-omaha-cyberattack-demands-payment-deadline",
-  "snippet": "INC Ransom claims it hacked Omaha and Douglas County's IT system and is demanding a ransom or it will release stolen data publicly."
- },
- {
-  "id": "6b941314f5",
-  "title": "Before Orlando Health cyber event, extortion group executed data breach, lawsuit says",
-  "source": "WKMG",
-  "date": "2 hours ago",
-  "first": "2026-12-24T21:51+01:00",
-  "link": "https://www.clickorlando.com/news/local/2026/12/24/before-orlando-health-cyber-event-extortion-group-executed-data-breach-lawsuit-says/",
-  "snippet": "A ransomware and data extortion group claimed responsibility for a data breach of Orlando Health in November — a month before the hospital system released a..."
- },
- {
-  "id": "f8107ebb8c",
-  "title": "Customers hit Chicago bank with class action over data breach",
-  "source": "Courthouse News",
-  "date": "2 hours ago",
-  "first": "2026-12-24T21:51+01:00",
-  "link": "https://www.courthousenews.com/customers-hit-chicago-bank-with-class-action-over-data-breach/",
-  "snippet": "CIBC's clients say they weren't notified for a month after their social security numbers were compromised, robbing them of precious time to brace against..."
- },
- {
-  "id": "ed8b646e84",
-  "title": "Concern over growing AI cyberattack threats",
-  "source": "ABC7 New York",
-  "date": "3 hours ago",
-  "first": "2026-12-24T21:51+01:00",
-  "link": "https://abc7ny.com/technology/concern-over-growing-ai-cyberattack-threats/20193428/",
-  "snippet": "NYC Comptroller Mark Levine is sounding the alarm over AI-powered cyberattacks, warning that recent breaches could be just the beginning."
- },
- {
-  "id": "d8712e868c",
-  "title": "Cyberattack on France’s Interior Ministry Exposes Sensitive Police Data",
-  "source": "Security Affairs",
-  "date": "6 hours ago",
-  "first": "2026-12-24T21:51+01:00",
-  "link": "https://securityaffairs.com/206335/data-breach/cyberattack-on-frances-interior-ministry-exposes-sensitive-police-data.html",
-  "snippet": "France's Interior Ministry confirms a cyberattack exposed sensitive police data, allowing attackers to reach sensitive files."
- },
- {
-  "id": "485b1a6651",
-  "title": "Erie Insurance cyberattack spurs three lawsuits within a week",
-  "source": "Erie Times-News",
-  "date": "1 hour ago",
-  "first": "2026-12-24T21:51+01:00",
-  "link": "https://www.goerie.com/story/news/local/2026/12/24/erie-insurance-faces-lawsuits-after-second-data-breach/93371099007/",
-  "snippet": "Erie Insurance faces lawsuits after a second cybersecurity breach in 18 months exposed customers' personal data."
- },
- {
-  "id": "5479da32ee",
-  "title": "Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached",
-  "source": "Reuters",
-  "date": "4 hours ago",
-  "first": "2026-12-24T21:51+01:00",
-  "link": "https://www.reuters.com/legal/litigation/singapore-healthcare-group-targeted-suspected-ai-hack-over-1-million-residents-2026-12-24/",
-  "snippet": "Singapore public healthcare group NHG Health was the target of a suspected cyberattack perpetrated using AI tools, ​and could potentially have leaked the..."
- },
- {
-  "id": "d0950f9d58",
-  "title": "Electric Plant Board of Russellville’s printing vendor experiences cyberattack",
-  "source": "WBKO",
-  "date": "2 hours ago",
-  "first": "2026-12-24T21:51+01:00",
-  "link": "https://www.wbko.com/video/2026/12/24/electric-plant-board-russellvilles-printing-vendor-experiences-cyberattack/",
-  "snippet": "All electric bills for the week of Dec. 21 with a due date of Jan. 12 are being printed in-house and mailed directly to the EPB office."
- },
- {
-  "id": "0bdc250cea",
-  "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-  "source": "BleepingComputer",
-  "date": "7 hours ago",
-  "first": "2026-12-24T21:51+01:00",
-  "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-  "snippet": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to..."
- },
- {
-  "id": "ed302db685",
-  "title": "Iran president 'strongly rejects' French cyberattack accusations",
-  "source": "Middle East Eye",
-  "date": "3 hours ago",
-  "first": "2026-12-24T21:51+01:00",
-  "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-president-strongly-rejects-french-cyberattack-accusations",
-  "snippet": "Iranian President Masoud Pezeshkian denied his country's involvement in any cyberattack targeting France during a conversation with his French counterpart,..."
  }
 ]
