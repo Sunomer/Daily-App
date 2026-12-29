@@ -1,5 +1,86 @@
 [
  {
+  "id": "248e80a20b",
+  "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+  "source": "The Hacker News",
+  "date": "6 hours ago",
+  "first": "2026-12-29T22:55+01:00",
+  "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+  "snippet": "Google says an attacker exploited an employee credential flaw to steal Gemini 4 Hydrogen and Carbon code from a cloud testing environment."
+ },
+ {
+  "id": "a4b51844a0",
+  "title": "Cyberattack on Publisher of the Journal Nature Stymies Scientific Research",
+  "source": "The New York Times",
+  "date": "6 hours ago",
+  "first": "2026-12-29T22:55+01:00",
+  "link": "https://www.nytimes.com/2026/12/29/science/cyberattack-springer-nature-journal.html",
+  "snippet": "The academic publisher's websites are down after a cybersecurity incident on Dec. 24."
+ },
+ {
+  "id": "9187baae93",
+  "title": "Eddie Willems: World’s First Known Recipient Of A Ransomware Attack (1989)",
+  "source": "Cybercrime Magazine",
+  "date": "7 hours ago",
+  "first": "2026-12-29T22:55+01:00",
+  "link": "https://cybersecurityventures.com/eddie-willems-worlds-first-known-recipient-of-a-ransomware-attack-1989/",
+  "snippet": "This week in cybersecurity from the editors at Cybercrime Magazine."
+ },
+ {
+  "id": "df8266cd86",
+  "title": "Google is the latest victim of a cyberattack",
+  "source": "The Washington Post",
+  "date": "4 minutes ago",
+  "first": "2026-12-29T22:55+01:00",
+  "link": "https://www.washingtonpost.com/technology/2026/12/29/google-is-latest-victim-cyberattack/",
+  "snippet": "The disclosure comes as cybersecurity experts are sounding the alarm about AI-powered digital attacks."
+ },
+ {
+  "id": "729556d1f3",
+  "title": "Google says hacker stole code of two Gemini AI models in data breach",
+  "source": "Reuters",
+  "date": "3 hours ago",
+  "first": "2026-12-29T22:55+01:00",
+  "link": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+  "snippet": "A hacker stole software code from two ​of Google's recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, the Alphabet-owned company said on..."
+ },
+ {
+  "id": "77553f67aa",
+  "title": "Two more patients sue East Tennessee hospital over alleged data breach",
+  "source": "WVLT",
+  "date": "2 hours ago",
+  "first": "2026-12-29T22:55+01:00",
+  "link": "https://www.wvlt.tv/2026/12/29/two-more-patients-sue-east-tennessee-hospital-over-alleged-data-breach/",
+  "snippet": "Two former patients have filed separate lawsuits against Big South Fork Medical Center's operator, alleging their private information was exposed in a..."
+ },
+ {
+  "id": "6af14fd576",
+  "title": "Town of Clarence warns employees of potential data breach following ransomware attack",
+  "source": "WKBW",
+  "date": "2 hours ago",
+  "first": "2026-12-29T22:55+01:00",
+  "link": "https://www.wkbw.com/news/local-news/northtowns/town-of-clarence-warns-employees-of-potential-data-breach-following-ransomware-attack",
+  "snippet": "The Town of Clarence is warning current and former employees that their personal information may have been compromised following a ransomware attack over..."
+ },
+ {
+  "id": "e653f604fe",
+  "title": "Shawnee, Oklahoma, confirms ransomware attack on city systems",
+  "source": "Hacked.com",
+  "date": "3 hours ago",
+  "first": "2026-12-29T22:55+01:00",
+  "link": "https://hacked.com/news/shawnee-oklahoma-ransomware-city-services/",
+  "snippet": "Shawnee, Oklahoma, says water, wastewater and emergency services kept running as the city worked with investigators to restore affected systems."
+ },
+ {
+  "id": "34f53eb55d",
+  "title": "Shields Health to Pay $500,000 to Settle Massachusetts AG Data Breach Investigation",
+  "source": "The HIPAA Journal",
+  "date": "4 hours ago",
+  "first": "2026-12-29T22:55+01:00",
+  "link": "https://www.hipaajournal.com/shields-health-settlement-massachusetts-ag/",
+  "snippet": "The Massachusetts Attorney General's Office reached a settlement with Shields Health Care Group, Inc. (now known as Shields Health) over its alleged The..."
+ },
+ {
   "id": "4d9908f3ea",
   "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
   "source": "SecurityWeek",
@@ -394,95 +475,5 @@
   "first": "2026-12-27T11:43+01:00",
   "link": "https://www.notebookcheck.net/HelloFresh-data-breach-What-was-exposed-and-what-to-do-now.1489216.0.html",
   "snippet": "HelloFresh has confirmed that attackers used AI-powered methods to access customer information across its brands. Names, addresses, phone numbers and order..."
- },
- {
-  "id": "cbf7c09251",
-  "title": "Rogers tells customers 'never click on suspicious links' after breach",
-  "source": "The Next Web",
-  "date": "1 hour ago",
-  "first": "2026-12-26T20:42+01:00",
-  "link": "https://thenextweb.com/news/rogers-data-breach-internet-tv-customers-canada",
-  "snippet": "The Rogers data breach may have exposed names, addresses, and account numbers of internet and TV customers in three Canadian provinces."
- },
- {
-  "id": "39b9871de0",
-  "title": "Orlando Health says cyberattack contained, prepares for system restoration",
-  "source": "WESH",
-  "date": "5 minutes ago",
-  "first": "2026-12-26T20:42+01:00",
-  "link": "https://www.wesh.com/article/orlando-health-cyberattack-contained-system-restoration/74796422",
-  "snippet": "Orlando Health said Saturday that it believes a cyberattack that disrupted its technology systems has been contained and that it is preparing to plan the..."
- },
- {
-  "id": "db9760631c",
-  "title": "Orlando Health says cyberattack is contained, begins planning system restoration",
-  "source": "WFTV",
-  "date": "1 hour ago",
-  "first": "2026-12-26T20:42+01:00",
-  "link": "https://www.wftv.com/news/local/orlando-health-says-cyberattack-is-contained-begins-planning-system-restoration/PQJJ54ZRPBGVLFUNTTWK7VEEXY/",
-  "snippet": "ORLANDO, Fla. — Orlando Health released new information on its website today, saying the cyberattack has been contained. The company posted, “Based on our..."
- },
- {
-  "id": "ada30f1d43",
-  "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
-  "source": "BleepingComputer",
-  "date": "3 hours ago",
-  "first": "2026-12-26T20:42+01:00",
-  "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-  "snippet": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the..."
- },
- {
-  "id": "1b0d77184d",
-  "title": "Orlando Health acknowledges ‘AI-enabled’ cyberattack on health system",
-  "source": "Tampa Bay Times",
-  "date": "4 hours ago",
-  "first": "2026-12-26T20:42+01:00",
-  "link": "https://www.tampabay.com/news/health/2026/12/26/orlando-health-ai-cyberattack-hospital-hack/",
-  "snippet": "The incident is impacting facilities across 28 hospitals and 15 free-standing emergency rooms in Florida, Alabama and Puerto Rico."
- },
- {
-  "id": "20b14fb17a",
-  "title": "At least 30 people’s information was accessed in data breach, Des Plaines police say",
-  "source": "Daily Herald",
-  "date": "3 hours ago",
-  "first": "2026-12-26T20:42+01:00",
-  "link": "https://www.dailyherald.com/2026/12/26/at-least-30-peoples-information-was-accessed-in-data-breach-des-plaines-police-say/",
-  "snippet": "Months after discovering personal information from police databases had been inappropriately gathered using a now-former Des Plaines police sergeant's..."
- },
- {
-  "id": "b6f713b0f2",
-  "title": "Rogers says customer data may have been accessed in cyberattack",
-  "source": "Global News",
-  "date": "2 hours ago",
-  "first": "2026-12-26T20:42+01:00",
-  "link": "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/",
-  "snippet": "Rogers says a third party gained unauthorized access to an internal system used by employees serving customers in Ontario, New Brunswick and Newfoundland..."
- },
- {
-  "id": "33b2ca8a01",
-  "title": "Who is responsible when a private company carries out a cyberattack on behalf of the Pentagon?",
-  "source": "Tomorrow's Affairs",
-  "date": "1 hour ago",
-  "first": "2026-12-26T20:42+01:00",
-  "link": "https://tomorrowsaffairs.com/who-is-responsible-when-a-private-company-carries-out-a-cyberattack-on-behalf-of-the-pentagon",
-  "snippet": "Since September 2025, the Trump administration has referred to the Department of Defense as the Department of War. On 24 December, it published a public..."
- },
- {
-  "id": "3fdd5158c7",
-  "title": "Cyberattack targets dozens of Polish parish websites on Christmas Eve",
-  "source": "Anadolu Ajansı",
-  "date": "5 hours ago",
-  "first": "2026-12-26T20:42+01:00",
-  "link": "https://www.aa.com.tr/en/europe/cyberattack-targets-dozens-of-polish-parish-websites-on-christmas-eve/4171903",
-  "snippet": "Attackers demand half a bitcoin to decrypt data, claim access to personal information / Anadolu."
- },
- {
-  "id": "b83cf273e4",
-  "title": "Andover Cyberattack Affected 7,745, Ranks Among State’s Largest Municipal Breaches",
-  "source": "Andover News",
-  "date": "27 minutes ago",
-  "first": "2026-12-26T20:42+01:00",
-  "link": "https://andovermanews.com/andover-cyberattack-affected-7745-ranks-among-states-largest-municipal-breaches/",
-  "snippet": "Social Security numbers and driver's license information were among the personal data stolen in the August cyberattack, which ranks as the fourth-largest..."
  }
 ]
