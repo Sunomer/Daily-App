@@ -1,5 +1,77 @@
 [
  {
+  "id": "4d9908f3ea",
+  "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+  "source": "SecurityWeek",
+  "date": "3 hours ago",
+  "first": "2026-12-29T12:39+01:00",
+  "link": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+  "snippet": "Phoenix Contact says hackers stole data in a cyberattack that shows signs of ransomware preparation and hit operations."
+ },
+ {
+  "id": "dc8594ae98",
+  "title": "Maybank Singapore restricts web banking after cyberattack",
+  "source": "Reuters",
+  "date": "4 hours ago",
+  "first": "2026-12-29T12:39+01:00",
+  "link": "https://www.reuters.com/world/asia-pacific/malaysias-maybank-restricts-web-banking-singapore-after-cyberattack-2026-12-28/",
+  "snippet": "Maybank Singapore said it has ‌restricted web banking access for its clients in Singapore after a cybersecurity incident led to unauthorised money transfers..."
+ },
+ {
+  "id": "7028a897e0",
+  "title": "Britain’s Vodafone hit by cyberattack",
+  "source": "The Arkansas Democrat-Gazette",
+  "date": "4 hours ago",
+  "first": "2026-12-29T12:39+01:00",
+  "link": "https://www.arkansasonline.com/news/2026/dec/29/britains-vodafone-hit-by-cyberattack/",
+  "snippet": "LONDON -- British telecommunications company Vodafone said Sunday that some parts of its digital activities were hit by a cyberattack last week but that its..."
+ },
+ {
+  "id": "98a69ba58b",
+  "title": "U of A working to meet payroll on time, can't say if personal data stolen in cyberattack",
+  "source": "Arizona Daily Star",
+  "date": "9 hours ago",
+  "first": "2026-12-29T12:39+01:00",
+  "link": "https://tucson.com/news/local/education/college/article_f6b7236c-c7d9-4db0-a454-e848e8c9def2.html",
+  "snippet": "The University of Arizona faces a cybersecurity incident that disrupted IT systems and briefly delayed winter classes after more than a year of state audit..."
+ },
+ {
+  "id": "5c76ecea6d",
+  "title": "Cyberattack keeps Maine unemployment system offline; payments begin reaching claimants",
+  "source": "WGME",
+  "date": "6 hours ago",
+  "first": "2026-12-29T12:39+01:00",
+  "link": "https://wgme.com/news/local/cyberattack-keeps-maine-unemployment-system-offline-payments-begin-reaching-claimants",
+  "snippet": "WGME CBS 13 provides news, sports, weather and local event coverage in the Portland, Maine area including Lewiston, Augusta, Brunswick, Westbrook,..."
+ },
+ {
+  "id": "aa94144e62",
+  "title": "Nexi data breach exposes card details from 42,000 transactions",
+  "source": "Bitdefender",
+  "date": "2 hours ago",
+  "first": "2026-12-29T12:39+01:00",
+  "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/nexi-data-breach",
+  "snippet": "A cyberattack on European payment processor Nexi exposed card information associated with 42,000 transactions, including some card security codes."
+ },
+ {
+  "id": "04a67d79bf",
+  "title": "Florida wildlife agency confirms recent data breach",
+  "source": "Tallahassee Democrat",
+  "date": "11 hours ago",
+  "first": "2026-12-29T12:39+01:00",
+  "link": "https://www.tallahassee.com/story/news/state/2026/12/28/florida-wildlife-agency-confirms-recent-data-breach/93403211007/",
+  "snippet": "The Florida Fish and Wildlife Conservation Commission reports a data breach affecting customer information. Here's what we know."
+ },
+ {
+  "id": "9b1d626a06",
+  "title": "Nestlé Cyberattack: A Close Call for Food Manufacturing",
+  "source": "The Food Institute",
+  "date": "7 hours ago",
+  "first": "2026-12-29T12:39+01:00",
+  "link": "https://foodinstitute.com/focus/nestle-cyberattack-close-call-food-manufacturing/",
+  "snippet": "Nestlé's recent cybersecurity breach exposed nearly 1 million employee and guest records, prompting an $80M ransom demand."
+ },
+ {
   "id": "8fc898b2f5",
   "title": "University of Arizona delays classes after cyberattack",
   "source": "The Record from Recorded Future News",
@@ -412,95 +484,5 @@
   "first": "2026-12-26T20:42+01:00",
   "link": "https://andovermanews.com/andover-cyberattack-affected-7745-ranks-among-states-largest-municipal-breaches/",
   "snippet": "Social Security numbers and driver's license information were among the personal data stolen in the August cyberattack, which ranks as the fourth-largest..."
- },
- {
-  "id": "c3c7e73698",
-  "title": "Booba Project Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-  "source": "SOCRadar",
-  "date": "4 hours ago",
-  "first": "2026-12-26T11:36+01:00",
-  "link": "https://socradar.io/free-tools/ransomware-intelligence/groups/booba-project",
-  "snippet": "Ransomware group profile: Booba Project. 122 victims in the last 12 months. TTPs, tools, industries and countries, IOCs."
- },
- {
-  "id": "979f5aa9d6",
-  "title": "Fujicco data breach reached customers who ordered by phone",
-  "source": "Hacked.com",
-  "date": "3 hours ago",
-  "first": "2026-12-26T11:36+01:00",
-  "link": "https://hacked.com/news/fujicco-data-breach-phone-orders/",
-  "snippet": "Japan's Fujicco confirmed 2434597 records leaked. Its online store shared a customer database with the system used to process telephone orders."
- },
- {
-  "id": "2ffa18c7ba",
-  "title": "Orlando Health restores some patient portal services after cyberattack",
-  "source": "FOX 35 Orlando",
-  "date": "10 hours ago",
-  "first": "2026-12-26T11:36+01:00",
-  "link": "https://www.fox35orlando.com/news/orlando-health-restores-some-patient-portal-services-after-cyberattack",
-  "snippet": "Orlando Health has begun restoring some online patient services following a cyberattack that prompted the health care organization to take select technology..."
- },
- {
-  "id": "100f16fc37",
-  "title": "Security expert says companies need to address AI threat as Orlando Health handles cyberattack",
-  "source": "WESH",
-  "date": "13 hours ago",
-  "first": "2026-12-26T11:36+01:00",
-  "link": "https://www.wesh.com/article/security-expert-talks-ai-threat-orlando-health-defends-cyberattack/74794513",
-  "snippet": "Orlando Health announced on Christmas Eve it is actively defending select systems from a cyberattack by the AI enabled hacking tool called Artex."
- },
- {
-  "id": "6ad3fe5923",
-  "title": "Poland Data Breach Reports Hit Record 90,000 After Supplier Hacks",
-  "source": "ClashReport",
-  "date": "3 hours ago",
-  "first": "2026-12-26T11:36+01:00",
-  "link": "https://clashreport.com/world/articles/poland-faces-record-90-000-data-breach-reports-as-supplier-hacks-spread-nkv7wkxq1wl",
-  "snippet": "Poland's data protection office has received about 90000 breach reports in 2026, many of them duplicates triggered by hacks on software suppliers."
- },
- {
-  "id": "fa7dc53991",
-  "title": "When Product Reviews Become a Cyber Risk: Kathmandu and Rip Curl Data Breach",
-  "source": "HackerNoon",
-  "date": "24 minutes ago",
-  "first": "2026-12-26T11:36+01:00",
-  "link": "https://hackernoon.com/when-product-reviews-become-a-cyber-risk-kathmandu-and-rip-curl-data-breach",
-  "snippet": "Buying a jacket shouldn't expose your data across third-party apps. Why the Yotpo breach across Kathmandu and Rip Curl is a wake-up call on supply-chain..."
- },
- {
-  "id": "9e62bbc972",
-  "title": "Cyberattack at SUEZ: 27 water service sites down, is your municipality affected?",
-  "source": "FrenchBreaches",
-  "date": "7 hours ago",
-  "first": "2026-12-26T11:36+01:00",
-  "link": "https://frenchbreaches.com/en/blog/suez-cyberattack-list-affected-cities-water-sites",
-  "snippet": "SUEZ cyberattack: 27 water service sites down and 77 more municipalities potentially affected. Discover the updated list of cities in France."
- },
- {
-  "id": "ef00ae0b8c",
-  "title": "Orlando Health cyberattack disrupts patient services as hospital system battles AI-enabled threat",
-  "source": "Caribbean National Weekly",
-  "date": "3 hours ago",
-  "first": "2026-12-26T11:36+01:00",
-  "link": "https://www.caribbeannationalweekly.com/posts/orlando-health-cyberattack-disrupts-patient-services-as-hospital-system-battles-ai-enabled-threat",
-  "snippet": "Orlando Health is working to restore critical computer systems following a cyberattack that disrupted electronic medical records, communications and patient..."
- },
- {
-  "id": "2a1019d861",
-  "title": "A cyberattack, a Russian connection, and a lesson for Orlen. An expert assesses the company’s response",
-  "source": "Defence24.com",
-  "date": "6 hours ago",
-  "first": "2026-12-26T11:36+01:00",
-  "link": "https://defence24.com/industry/a-cyberattack-a-russian-connection-and-a-lesson-for-orlen-an-expert-assesses-the-companys-response",
-  "snippet": "Although Orlen has already managed to bring the problems under control and repair the damage caused by the December 17 cyberattack, the incident has raised..."
- },
- {
-  "id": "1076b51d4a",
-  "title": "Japan Investigates Data Breach Affecting 300,000 Mynaportal Users",
-  "source": "اسلام تايمز",
-  "date": "5 hours ago",
-  "first": "2026-12-26T11:36+01:00",
-  "link": "https://www.islamtimes.com/en/news/1320310/japan-investigates-data-breach-affecting-300-000-mynaportal-users",
-  "snippet": "Islam Times - Japan has reported a major cybersecurity breach involving its government services platform Mynaportal, with the personal information of..."
  }
 ]
