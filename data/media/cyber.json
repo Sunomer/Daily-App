@@ -1,5 +1,77 @@
 [
  {
+  "id": "f77fff4c21",
+  "title": "Vendor Data Breach Early Detection Guide",
+  "source": "Recorded Future",
+  "date": "2 hours ago",
+  "first": "2026-12-30T12:15+01:00",
+  "link": "https://www.recordedfuture.com/blog/vendor-data-breach",
+  "snippet": "Discover how to spot a vendor data breach early, assess third-party risk signals, and reduce response time with threat intelligence."
+ },
+ {
+  "id": "984e0f749f",
+  "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+  "source": "SecurityWeek",
+  "date": "4 hours ago",
+  "first": "2026-12-30T12:15+01:00",
+  "link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+  "snippet": "A data breach at US tax preparation service ezTaxReturn affects 2.6 million people, with SSNs and sensitive tax records exposed."
+ },
+ {
+  "id": "6c1ce2972e",
+  "title": "U of A hit by ‘sophisticated cyberattack,’ will take months to fully resolve, dean was told",
+  "source": "Arizona Daily Star",
+  "date": "12 hours ago",
+  "first": "2026-12-30T12:15+01:00",
+  "link": "https://tucson.com/news/local/education/college/article_6d4bd58a-008e-4ad1-82d1-7baf1438cdec.html",
+  "snippet": "A University of Arizona college dean wrote to his staff that UA says it was hit by a “very sophisticated cyberattack” of universities, and that it will take..."
+ },
+ {
+  "id": "7400c4ec4b",
+  "title": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+  "source": "Reuters",
+  "date": "55 minutes ago",
+  "first": "2026-12-30T12:15+01:00",
+  "link": "https://www.reuters.com/world/india/india-asks-banks-simulate-cyberattacks-ai-powered-threats-mount-sources-say-2026-12-30/",
+  "snippet": "India's ​central bank has asked banks to simulate more than two dozen cyberattack and fraud scenarios to test their defences ‌as financial firms worldwide..."
+ },
+ {
+  "id": "79ef49e441",
+  "title": "French National Assembly, election websites hit by cyberattack",
+  "source": "TRT World",
+  "date": "2 hours ago",
+  "first": "2026-12-30T12:15+01:00",
+  "link": "https://www.trtworld.com/article/b96948a3ecfa",
+  "snippet": "Hackers defaced parliamentary and election platforms days after a separate data breach at France's land registry potentially exposed information on nearly..."
+ },
+ {
+  "id": "f72c8eb747",
+  "title": "French National Assembly and legislative election websites hit by overnight cyberattack",
+  "source": "Euronews",
+  "date": "51 minutes ago",
+  "first": "2026-12-30T12:15+01:00",
+  "link": "https://www.euronews.com/2026/12/30/french-national-assembly-and-legislative-election-websites-hit-by-overnight-cyberattack",
+  "snippet": "Both official websites were hit by a cyberattack between Tuesday night and Wednesday. A message from the hacker now appears instead of the home pages."
+ },
+ {
+  "id": "7a8bfdc7da",
+  "title": "Cyberattack on French land registry potentially exposes data of 35M property owners",
+  "source": "Anadolu Ajansı",
+  "date": "13 minutes ago",
+  "first": "2026-12-30T12:15+01:00",
+  "link": "https://aa.com.tr/en/europe/cyberattack-on-french-land-registry-potentially-exposes-data-of-35m-property-owners/4175697",
+  "snippet": "Government website remains inaccessible as hacker claims theft of 81M land registry records / Anadolu."
+ },
+ {
+  "id": "b095f8b097",
+  "title": "Ministry launches lookup service after MyData data breach",
+  "source": "Focus Taiwan",
+  "date": "2 hours ago",
+  "first": "2026-12-30T12:15+01:00",
+  "link": "https://focustaiwan.tw/society/202612300015",
+  "snippet": "The Ministry of Digital Affairs (MODA) launched an online lookup service Wednesday to help people check whether their household registration data was..."
+ },
+ {
   "id": "248e80a20b",
   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
   "source": "The Hacker News",
@@ -403,77 +475,5 @@
   "first": "2026-12-27T21:00+01:00",
   "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
   "snippet": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing..."
- },
- {
-  "id": "6b522b85e0",
-  "title": "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage",
-  "source": "Security Affairs",
-  "date": "2 hours ago",
-  "first": "2026-12-27T11:43+01:00",
-  "link": "https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html",
-  "snippet": "Orlando Health confirms an Artex AI attack forced hospitals to use paper records as it works to restore systems and contain the breach."
- },
- {
-  "id": "81764bc5ba",
-  "title": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
-  "source": "Reuters",
-  "date": "3 hours ago",
-  "first": "2026-12-27T11:43+01:00",
-  "link": "https://www.reuters.com/legal/government/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers-2026-12-27/",
-  "snippet": "Swedish home appliance maker Electrolux Group said on Sunday that around 18000 customers may be impacted ​by a cyberattack that could have stolen data..."
- },
- {
-  "id": "a07ba43917",
-  "title": "Banks reel from cyberattack threat",
-  "source": "The Business Standard",
-  "date": "2 hours ago",
-  "first": "2026-12-27T11:43+01:00",
-  "link": "https://www.tbsnews.net/economy/banking/banks-reel-cyberattack-threat-1639546",
-  "snippet": "Lenders assessing cybersecurity risks amid uncertainty over their readiness to defend against AI-driven attacks."
- },
- {
-  "id": "f8ac279771",
-  "title": "Electrolux Cyberattack: 18,000 Customers May Be Hit",
-  "source": "shattered.io",
-  "date": "3 hours ago",
-  "first": "2026-12-27T11:43+01:00",
-  "link": "https://shattered.io/electrolux-cyberattack-18000-australian-customers-malicious-script-dec-27/",
-  "snippet": "Electrolux says a malicious script on five Australian online stores may have exposed 18000 customers from Sept. 1 to Dec. 25. Fixed Dec. 26."
- },
- {
-  "id": "ad34ce53ba",
-  "title": "Orlando Health says cyberattack contained",
-  "source": "WKMG",
-  "date": "13 hours ago",
-  "first": "2026-12-27T11:43+01:00",
-  "link": "https://www.clickorlando.com/news/local/2026/12/26/orlando-health-says-cyberattack-contained/",
-  "snippet": "Orlando Health says it is actively defending some of its systems against Artex, an AI-enabled hacking tool, after taking certain systems offline to protect..."
- },
- {
-  "id": "77efbd88d9",
-  "title": "'Cyberattack' contained at Orlando Health, Baptist Health",
-  "source": "WVTM Channel 13",
-  "date": "9 hours ago",
-  "first": "2026-12-27T11:43+01:00",
-  "link": "https://www.wvtm13.com/article/orlando-health-baptist-health-cyber-attack-contained-hospital-alabama/74797000",
-  "snippet": "Orlando Health says a cyberattack has been contained and patient care continues in Central Alabama as it prepares for the next steps in restoring systems."
- },
- {
-  "id": "53565b7eef",
-  "title": "Orlando Health confirms cyberattack involving ARTEX AI framework",
-  "source": "SC Media",
-  "date": "9 hours ago",
-  "first": "2026-12-27T11:43+01:00",
-  "link": "https://www.scworld.com/brief/orlando-health-confirms-cyberattack-involving-artex-ai-framework",
-  "snippet": "Orlando Health, a Florida healthcare system, recently confirmed that its IT systems were disrupted by a cyberattack utilizing the ARTEX AI-powered framework..."
- },
- {
-  "id": "3ef893d8b5",
-  "title": "HelloFresh data breach: What was exposed and what to do now",
-  "source": "Notebookcheck",
-  "date": "2 hours ago",
-  "first": "2026-12-27T11:43+01:00",
-  "link": "https://www.notebookcheck.net/HelloFresh-data-breach-What-was-exposed-and-what-to-do-now.1489216.0.html",
-  "snippet": "HelloFresh has confirmed that attackers used AI-powered methods to access customer information across its brands. Names, addresses, phone numbers and order..."
  }
 ]
