@@ -1,5 +1,86 @@
 [
  {
+  "id": "5e25ed7bd8",
+  "title": "Wyoming's cyberattack emergency puts cybersecurity stocks in the spotlight",
+  "source": "Yahoo Finance",
+  "date": "5 hours ago",
+  "first": "2026-12-30T22:40+01:00",
+  "link": "https://finance.yahoo.com/markets/article/wyomings-cyberattack-emergency-puts-cybersecurity-stocks-in-the-spotlight-122933664.html",
+  "snippet": "The hackers are getting faster, leaving governments to serve up reality checks to their constituents. Wyoming governor Mark Gordon declared a state of..."
+ },
+ {
+  "id": "a16e28f8ae",
+  "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
+  "source": "The New York Times",
+  "date": "1 hour ago",
+  "first": "2026-12-30T22:40+01:00",
+  "link": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
+  "snippet": "Officials denied that any data was stolen in a cyberattack that halted Ecuador's ID and passport services. But amid a surge in A.I.-driven hacks,..."
+ },
+ {
+  "id": "4fbc249595",
+  "title": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say",
+  "source": "Reuters",
+  "date": "3 hours ago",
+  "first": "2026-12-30T22:40+01:00",
+  "link": "https://www.reuters.com/world/cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-2026-12-30/",
+  "snippet": "Dozens of Italian financial firms were hit by a cyberattack on a shared IT services provider months ‌ago, but have only recently notified customers that..."
+ },
+ {
+  "id": "b3f8783dad",
+  "title": "Data breach exposes Oregon behavioral health records",
+  "source": "KPTV",
+  "date": "2 hours ago",
+  "first": "2026-12-30T22:40+01:00",
+  "link": "https://www.kptv.com/2026/12/30/data-breach-exposes-oregon-behavioral-health-records/",
+  "snippet": "Greater Oregon Behavioral Health says a data breach at a software vendor exposed sensitive information about some clients receiving behavioral..."
+ },
+ {
+  "id": "a0d692c871",
+  "title": "Rhode Island cancels New Year court dates after cyberattack",
+  "source": "The Record from Recorded Future News",
+  "date": "2 hours ago",
+  "first": "2026-12-30T22:40+01:00",
+  "link": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+  "snippet": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court's Chief Justice to issue an executive order suspending court..."
+ },
+ {
+  "id": "61fec73a75",
+  "title": "FWC data breach: What Florida law requires agencies to tell you after a hack",
+  "source": "WPEC",
+  "date": "2 hours ago",
+  "first": "2026-12-30T22:40+01:00",
+  "link": "https://cbs12.com/news/local/fwc-data-breach-what-florida-law-requires-agencies-to-tell-you-after-a-hack-december-30-2026-florida-nws-local-news",
+  "snippet": "WEST PALM BEACH, Fla. (CBS12) — A data breach involving Florida's fishing and hunting licensing system is putting the state's data breach notification laws..."
+ },
+ {
+  "id": "8720756458",
+  "title": "Nearly 8 million Texans' information exposed in Baylor Scott & White data breach",
+  "source": "CBS News",
+  "date": "2 hours ago",
+  "first": "2026-12-30T22:40+01:00",
+  "link": "https://www.cbsnews.com/texas/news/baylor-scott-white-data-breach-12-30-2026/",
+  "snippet": "Baylor Scott & White Health said it is reaching out to individuals who may have had personal information exposed in a recent data breach."
+ },
+ {
+  "id": "97f73da748",
+  "title": "Third Judicial Circuit of Michigan targeted by cyberattack",
+  "source": "ClickOnDetroit / WDIV Local 4",
+  "date": "45 minutes ago",
+  "first": "2026-12-30T22:40+01:00",
+  "link": "https://www.clickondetroit.com/news/local/2026/12/30/third-judicial-circuit-of-michigan-targeted-by-cyberattack/",
+  "snippet": "The Third Judicial Circuit of Michigan was targeted by a cyberattack, the court said on Wednesday."
+ },
+ {
+  "id": "50a06369a8",
+  "title": "Orlando Health cyberattack: MyChart patient portals set to return Thursday amid federal lawsuit",
+  "source": "FOX 13 Tampa Bay",
+  "date": "10 hours ago",
+  "first": "2026-12-30T22:40+01:00",
+  "link": "https://www.fox13news.com/news/orlando-health-cyberattack-mychart-patient-portals-set-return-thursday-amid-federal-lawsuit",
+  "snippet": "Orlando Health is preparing to restore its electronic records and online patient portals Thursday, offering relief to patients after a nearly two-week..."
+ },
+ {
   "id": "f77fff4c21",
   "title": "Vendor Data Breach Early Detection Guide",
   "source": "Recorded Future",
@@ -385,95 +466,5 @@
   "first": "2026-12-28T13:26+01:00",
   "link": "https://www.nasdaq.com/articles/vodafone-reportedly-hit-cyberattack-affecting-fewer-25000-customers",
   "snippet": "(RTTNews) - British telecom major Vodafone Group Plc (VOD, VOD.L, VODE.DE) has been hit by a cyberattack, in which limited information about fewer than..."
- },
- {
-  "id": "36d678e7e2",
-  "title": "Vodafone says it was hit by cyberattack before Christmas",
-  "source": "Reuters",
-  "date": "4 hours ago",
-  "first": "2026-12-27T21:00+01:00",
-  "link": "https://www.reuters.com/business/media-telecom/vodafone-hit-by-cyberattack-before-christmas-times-reports-2026-12-27/",
-  "snippet": "Vodafone said on Sunday thay ​it was hit by a cyberattack ‌on 22 December."
- },
- {
-  "id": "740459231b",
-  "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-  "source": "TechCrunch",
-  "date": "3 hours ago",
-  "first": "2026-12-27T21:00+01:00",
-  "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-  "snippet": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\""
- },
- {
-  "id": "759ccc3e21",
-  "title": "Blood lab data breach may have exposed private test results data of more than 2M patients",
-  "source": "FOX 5 New York",
-  "date": "2 hours ago",
-  "first": "2026-12-27T21:00+01:00",
-  "link": "https://www.fox5ny.com/news/quest-diagnostics-data-breach-2-million-patients",
-  "snippet": "A blood testing giant says a data breach in October may have exposed private data for millions of patients, including private test results and Social..."
- },
- {
-  "id": "62577d5f6d",
-  "title": "Cancer patient struggles with Orlando Health patient portal after cyberattack",
-  "source": "WFTV",
-  "date": "4 hours ago",
-  "first": "2026-12-27T21:00+01:00",
-  "link": "https://www.wftv.com/news/local/cancer-patient-struggles-with-orlando-health-patient-portal-after-cyberattack/5QZR335RZBAUTFUGMTY3TXLZPE/",
-  "snippet": "A cancer patient faces delays after Orlando Health's cyber-attack disrupted critical blood tests and medical services."
- },
- {
-  "id": "376871dd77",
-  "title": "Vodafone hit by cyberattack before Christmas",
-  "source": "The Times",
-  "date": "3 hours ago",
-  "first": "2026-12-27T21:00+01:00",
-  "link": "https://www.thetimes.com/business/companies-markets/article/vodafone-cyberattack-hack-uk-customer-data-accessed-sdkd3cpqx",
-  "snippet": "The telecoms giant said it immediately took the affected systems offline after a breach on December 22 accessed 'limited information about some customers'"
- },
- {
-  "id": "44edcabdf2",
-  "title": "UK mobile giant Vodafone says its digital business was hit by a cyberattack",
-  "source": "South China Morning Post",
-  "date": "3 hours ago",
-  "first": "2026-12-27T21:00+01:00",
-  "link": "https://www.scmp.com/news/world/europe/article/3379466/uk-mobile-giant-vodafone-says-its-digital-business-was-hit-cyberattack",
-  "snippet": "The company said 'limited information' about some customers was accessed and that affected users were told by email on Sunday."
- },
- {
-  "id": "493f2cd2b7",
-  "title": "VodafoneThree UK customers affected by cyberattack",
-  "source": "Euronews.com",
-  "date": "2 hours ago",
-  "first": "2026-12-27T21:00+01:00",
-  "link": "https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches",
-  "snippet": "The attack comes as Britain's cyber chief warns that artificial intelligence could help criminals and hostile states target critical infrastructure within..."
- },
- {
-  "id": "8ff11ecc11",
-  "title": "Springer Nature cyberattack disrupts access to scientific research worldwide",
-  "source": "TRT World",
-  "date": "1 hour ago",
-  "first": "2026-12-27T21:00+01:00",
-  "link": "https://www.trtworld.com/article/1d7712ec4ad8",
-  "snippet": "The publisher taken several platforms offline, affecting access to journals, manuscript submissions and peer reviews, as it investigates the incident and..."
- },
- {
-  "id": "a1e41ff4e4",
-  "title": "Cyberattack targets Europe's largest hacker association ahead of annual conference",
-  "source": "Anadolu Ajansı",
-  "date": "2 hours ago",
-  "first": "2026-12-27T21:00+01:00",
-  "link": "https://www.aa.com.tr/en/europe/cyberattack-targets-europes-largest-hacker-association-ahead-of-annual-conference/4172674",
-  "snippet": "Unauthorized emails sent to over 5100 addresses urge recipients not to attend event in Hamburg; organizers dismiss warnings as unfounded / Anadolu."
- },
- {
-  "id": "5b681e89c9",
-  "title": "Rogers warns of data breach impacting internet and TV customers",
-  "source": "BleepingComputer",
-  "date": "4 hours ago",
-  "first": "2026-12-27T21:00+01:00",
-  "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-  "snippet": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing..."
  }
 ]
