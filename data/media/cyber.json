@@ -1,5 +1,86 @@
 [
  {
+  "id": "8de3254ae6",
+  "title": "After AI cyberattack, Orlando Health's medical record system moves toward recovery",
+  "source": "WUSF",
+  "date": "6 hours ago",
+  "first": "2026-12-31T22:32+01:00",
+  "link": "https://www.wusf.org/health-news-florida/2026-12-31/after-ai-cyberattack-orlando-healths-medical-record-system-moves-toward-recovery",
+  "snippet": "Orlando Health says its plans to begin restoring use of its electronic medical records system across the organization Thursday morning, after completing..."
+ },
+ {
+  "id": "fd46303eba",
+  "title": "Basecamp Just Had a Data Breach. I Wish More Companies Would Respond This Way",
+  "source": "Inc.com",
+  "date": "3 hours ago",
+  "first": "2026-12-31T22:32+01:00",
+  "link": "https://www.inc.com/jason-aten/basecamp-just-had-a-data-breach-i-wish-more-companies-would-respond-this-way/91460716",
+  "snippet": "The company sent an email to its customers sharing the bad news. It got the hard part right."
+ },
+ {
+  "id": "90366196ef",
+  "title": "Apache Software Foundation data breach exposed backups and credentials",
+  "source": "CSO Online",
+  "date": "47 minutes ago",
+  "first": "2026-12-31T22:32+01:00",
+  "link": "https://www.csoonline.com/article/4265857/apache-software-foundation-data-breach-exposed-backups-and-credentials.html",
+  "snippet": "A public demo of Apache's open source identity management project, Syncope, let attackers gain access to internal systems. data breach finger moving data."
+ },
+ {
+  "id": "06cc3081df",
+  "title": "Baylor Scott and White Health data breach affects almost 8 million Texans",
+  "source": "KERA News Breakthroughs",
+  "date": "7 hours ago",
+  "first": "2026-12-31T22:32+01:00",
+  "link": "https://www.kera.org/2026/12/31/baylor-scott-white-health-data-breach-affects-almost-8-million-texans/",
+  "snippet": "Dallas-based Baylor Scott & White Health announced a data breach has affected 7,972,996 Texans. Compromised information includes names, addresses,..."
+ },
+ {
+  "id": "3d95e3369a",
+  "title": "Baptist Health parent company restores health records system after cyberattack",
+  "source": "wvtm",
+  "date": "53 minutes ago",
+  "first": "2026-12-31T22:32+01:00",
+  "link": "https://www.wvtm13.com/article/orlando-health-restores-health-records-cyberattack/74824622",
+  "snippet": "A health system serving central Alabama says it has restored a key system after a cyberattack, with other services being reconnected."
+ },
+ {
+  "id": "ef9e525d9e",
+  "title": "Vermont police records stolen in cyberattack",
+  "source": "WCAX",
+  "date": "10 minutes ago",
+  "first": "2026-12-31T22:32+01:00",
+  "link": "https://www.wcax.com/2026/12/31/vermont-police-records-stolen-cyberattack/",
+  "snippet": "The breach forced the statewide first-responder records management system Valcour offline."
+ },
+ {
+  "id": "f628ab67a6",
+  "title": "Data breach hits platform running Colorado Springs data center survey",
+  "source": "Colorado Springs Gazette",
+  "date": "53 minutes ago",
+  "first": "2026-12-31T22:32+01:00",
+  "link": "https://gazette.com/2026/12/31/data-breach-hits-platform-running-colorado-springs-data-center-survey/",
+  "snippet": "Roughly 161 of the nearly 1800 residents who took the data center survey may have had information affected by the incident, Colorado Springs said."
+ },
+ {
+  "id": "4fa8561054",
+  "title": "Baylor Scott & White data breach exposes personal info of nearly 8 million Texans",
+  "source": "FOX 4 News Dallas-Fort Worth",
+  "date": "1 hour ago",
+  "first": "2026-12-31T22:32+01:00",
+  "link": "https://www.fox4news.com/news/baylor-scott-white-data-breach-exposes-personal-info-nearly-8-million-texans",
+  "snippet": "Dallas-based healthcare system Baylor Scott & White is notifying 8.7 million people, including 7.9 million Texans, about a data breach that exposed names,..."
+ },
+ {
+  "id": "d16b2ade6a",
+  "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+  "source": "The Record from Recorded Future News",
+  "date": "8 hours ago",
+  "first": "2026-12-31T22:32+01:00",
+  "link": "https://therecord.media/spain-football-rfef-cyberattack",
+  "snippet": "Spain's national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses."
+ },
+ {
   "id": "e18599940c",
   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
   "source": "The Hacker News",
@@ -466,86 +547,5 @@
   "first": "2026-12-29T01:17+01:00",
   "link": "https://hartfordbusiness.com/article/yale-new-haven-health-to-pay-7m-to-settle-multistate-data-breach-investigation/",
   "snippet": "Connecticut will receive $4.43 million under a multistate settlement over Yale New Haven Health's March 2025 data breach. Already a Subscriber?"
- },
- {
-  "id": "ef82767c86",
-  "title": "AI firm Mistral hit by cyberattack, underscoring hacking threats",
-  "source": "Semafor",
-  "date": "1 hour ago",
-  "first": "2026-12-28T13:26+01:00",
-  "link": "https://www.semafor.com/article/12/28/2026/ai-firm-mistral-hit-by-cyberattack-underscoring-hacking-threats",
-  "snippet": "The attacks highlight the risk facing firms including those at the forefront of AI."
- },
- {
-  "id": "92107bb764",
-  "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
-  "source": "SecurityWeek",
-  "date": "7 hours ago",
-  "first": "2026-12-28T13:26+01:00",
-  "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
-  "snippet": "Rogers is warning internet and TV customers in three provinces that hackers may have accessed their contact details and account numbers."
- },
- {
-  "id": "a36a4dfe91",
-  "title": "Samsung suffers data breach after cyberattack on semiconductor partner",
-  "source": "Anadolu Ajansı",
-  "date": "48 minutes ago",
-  "first": "2026-12-28T13:26+01:00",
-  "link": "https://www.aa.com.tr/en/asia-pacific/samsung-suffers-data-breach-after-cyberattack-on-semiconductor-partner/4173442",
-  "snippet": "South Korean technology giant Samsung Electronics suffered a data breach following a cyberattack on a partner company of its semiconductor division,..."
- },
- {
-  "id": "958f4c2faf",
-  "title": "Bank of India Halts Fund Transfers After Suspected Data Breach",
-  "source": "Insurance Journal",
-  "date": "55 minutes ago",
-  "first": "2026-12-28T13:26+01:00",
-  "link": "https://www.insurancejournal.com/news/international/2026/12/28/897128.htm",
-  "snippet": "Bank of India temporarily halted fund transfers and beneficiary additions after detecting an attempted data breach as lenders globally grapple with a wave..."
- },
- {
-  "id": "0ba2521527",
-  "title": "GC Biopharma confirms internal documents leaked after cyberattack",
-  "source": "Hacked.com",
-  "date": "3 hours ago",
-  "first": "2026-12-28T13:26+01:00",
-  "link": "https://hacked.com/news/gc-biopharma-confirms-document-leak-inc-ransom/",
-  "snippet": "The South Korean drugmaker says it found no sign that personal data or core technology leaked. INC Ransom claims it took 1.72 terabytes of files."
- },
- {
-  "id": "81efd23144",
-  "title": "Cybersecurity News: Orlando Health cyberattack, Pentagon’s corporate offensive, government servers exposed",
-  "source": "CISO Series",
-  "date": "1 hour ago",
-  "first": "2026-12-28T13:26+01:00",
-  "link": "https://cisoseries.com/cybersecurity-news-orlando-health-cyberattack-pentagons-corporate-offensive-government-servers-exposed/",
-  "snippet": "Orlando Health confirms ARTEX cyberattack, Pentagon turns to private sector for offensive cyber, Exposed servers reveal AI agent activity."
- },
- {
-  "id": "d2ab5ce72a",
-  "title": "Orlando Health wrestles with cyberattack",
-  "source": "Chief Healthcare Executive",
-  "date": "14 hours ago",
-  "first": "2026-12-28T13:26+01:00",
-  "link": "https://www.chiefhealthcareexecutive.com/view/orlando-health-wrestles-with-cyberattack",
-  "snippet": "The health system says it has been dealing with an incident impacting electronic systems. Cybersecurity experts warn that attacks can disrupt services and..."
- },
- {
-  "id": "4ac656143e",
-  "title": "UK Vodafone hit by cyberattack",
-  "source": "Bedford Gazette",
-  "date": "2 hours ago",
-  "first": "2026-12-28T13:26+01:00",
-  "link": "https://www.bedfordgazette.com/ap/business/uk-vodafone-hit-by-cyberattack/article_6f5fa938-fc81-5967-a3d8-0790d332df07.html",
-  "snippet": "British telecommunications company Vodafone says some parts of its digital activities were hit by a cyberattack last week but that its communications..."
- },
- {
-  "id": "00cc95403b",
-  "title": "Vodafone Reportedly Hit By Cyberattack Affecting Fewer Than 25,000 Customers",
-  "source": "Nasdaq",
-  "date": "3 hours ago",
-  "first": "2026-12-28T13:26+01:00",
-  "link": "https://www.nasdaq.com/articles/vodafone-reportedly-hit-cyberattack-affecting-fewer-25000-customers",
-  "snippet": "(RTTNews) - British telecom major Vodafone Group Plc (VOD, VOD.L, VODE.DE) has been hit by a cyberattack, in which limited information about fewer than..."
  }
 ]
