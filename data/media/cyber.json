@@ -1,5 +1,86 @@
 [
  {
+  "id": "e18599940c",
+  "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+  "source": "The Hacker News",
+  "date": "3 hours ago",
+  "first": "2026-12-31T12:34+01:00",
+  "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+  "snippet": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week."
+ },
+ {
+  "id": "9ac6826aa1",
+  "title": "After 2026, year marked by growing digital security threats from AI, cyberattack threats expected to intensify in 2027: expert",
+  "source": "ABC7 Chicago",
+  "date": "11 hours ago",
+  "first": "2026-12-31T12:34+01:00",
+  "link": "https://abc7chicago.com/post/2026-year-marked-growing-digital-security-threats-ai-cyberattack-expected-intensify-2027-expert/20210158/",
+  "snippet": "After 2026, a year marked by growing digital security threats from AI, cyberattack threats are expected to intensify in 2027, an expert warned."
+ },
+ {
+  "id": "0e97f8f5f5",
+  "title": "Many questions, few answers following Orlando Health’s alarming cyberattack",
+  "source": "Vero News",
+  "date": "1 hour ago",
+  "first": "2026-12-31T12:34+01:00",
+  "link": "https://veronews.com/2026/12/31/many-questions-few-answers-following-orlando-healths-alarming-cyberattack/",
+  "snippet": "Orlando Health claims it has contained a company-wide cyberattack that threatened computer systems at its Sebastian River hospital, but the hospital's..."
+ },
+ {
+  "id": "daf7369266",
+  "title": "Data breach at Baylor Scott & White affects 8.8 million people",
+  "source": "Bitdefender",
+  "date": "1 hour ago",
+  "first": "2026-12-31T12:34+01:00",
+  "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/baylor-scott-white-data-breach",
+  "snippet": "Baylor Scott & White Health reportedly suffered a breach affecting 8.8 million people, including nearly 8 million Texans. Learn what to do."
+ },
+ {
+  "id": "2472538c31",
+  "title": "Anthropic blocks attempted cyberattack following Google AI code theft",
+  "source": "Euronews.com",
+  "date": "3 hours ago",
+  "first": "2026-12-31T12:34+01:00",
+  "link": "https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft",
+  "snippet": "Anthropic has urged AI companies to increase investment in cybersecurity, even if it means slowing down model development."
+ },
+ {
+  "id": "ba93770949",
+  "title": "How North Dakota would respond to a major cyberattack",
+  "source": "KFYR-TV",
+  "date": "5 hours ago",
+  "first": "2026-12-31T12:34+01:00",
+  "link": "https://www.kfyrtv.com/video/2026/12/31/how-north-dakota-would-respond-major-cyberattack/",
+  "snippet": "First News at Six."
+ },
+ {
+  "id": "4f3a1696ab",
+  "title": "Cyberattack shuts down Wayne County court's website, communication systems",
+  "source": "Michigan Public",
+  "date": "13 hours ago",
+  "first": "2026-12-31T12:34+01:00",
+  "link": "https://www.michiganpublic.org/politics-government/2026-12-30/cyberattack-shuts-down-wayne-county-courts-website-communication-systems",
+  "snippet": "The Third Judicial Circuit Court in Wayne County announced Wednesday the court system is \"inaccessible,\" but is working to identify a solution."
+ },
+ {
+  "id": "a3308152d6",
+  "title": "Orlando Health is fending off an AI cyberattack. What does that mean?",
+  "source": "Tampa Bay Times",
+  "date": "33 minutes ago",
+  "first": "2026-12-31T12:34+01:00",
+  "link": "https://www.tampabay.com/news/health/2026/12/31/orlando-health-ai-cyberattack-bayfront-hospital/",
+  "snippet": "An 'AI-enabled' cyberattack forced Orlando Health to take some systems offline. Experts recommend patients run credit checks and be wary of scam messages."
+ },
+ {
+  "id": "aab6460563",
+  "title": "Baylor Scott & White data breach impacts nearly 8 million Texans",
+  "source": "KHOU",
+  "date": "17 minutes ago",
+  "first": "2026-12-31T12:34+01:00",
+  "link": "https://www.khou.com/video/news/baylor-scott-white-data-breach-impacts-nearly-8-million-texans/285-cf7ad515-1ed1-41d4-8248-4c7cd7944f15",
+  "snippet": "Nearly 8 million Texans had personal information exposed in a Baylor Scott & White data breach. Medical records were not affected, the report says."
+ },
+ {
   "id": "5e25ed7bd8",
   "title": "Wyoming's cyberattack emergency puts cybersecurity stocks in the spotlight",
   "source": "Yahoo Finance",
