@@ -1,36 +1,11 @@
 # Kandydaci – radar ofert logistyki
 
-Ostatni przebieg: 2026-12-30 13:36 (Europe/Warsaw), 2026-12-30T12:43Z UTC
-LinkedIn: 27 kandydatów, 8 zapytań, błędy: „continuous improvement logistics”: HTTP 429
-SerpAPI: 0 kandydatów, 2 wyszukiwań Google (Google Jobs wyłączony), błędy: brak
-Łącznie: 27 kandydatów
+Ostatni przebieg: 2026-12-31 13:54 (Europe/Warsaw), 2026-12-31T12:57Z UTC
+LinkedIn: 0 kandydatów, 1 zapytań, błędy: „optymalizacja procesów logistycznych”: HTTP 429
+SerpAPI: 2 kandydatów, 2 wyszukiwań Google (Google Jobs wyłączony), błędy: brak
+Łącznie: 2 kandydatów
 
 Format: id | stanowisko | firma | lokalizacja | data | wynagrodzenie | źródło | pierwszy raz | treść: tak/nie | link
 
-linkedin-4505192801 | Ekspert / Ekspertka ds. Kontroli Operacyjnej Sieci (K/M) 16054 | DHL eCommerce Polska | Warszawa | 2026-12-29 | - | LinkedIn | 2026-12-23 | treść: tak | https://pl.linkedin.com/jobs/view/ekspert-ekspertka-ds-kontroli-operacyjnej-sieci-k-m-16054-at-dhl-ecommerce-polska-4505192801
-linkedin-4438654293 | Logistics Manager | Red Bull | Warszawa | 2026-12-29 | - | LinkedIn | 2026-12-07 | treść: tak | https://pl.linkedin.com/jobs/view/logistics-manager-at-red-bull-4438654293
-linkedin-4505096504 | Specjalista / Specjalistka ds. Logistyki Międzynarodowej | ILS Sp. z o.o. | Zakroczym | 2026-12-29 | - | LinkedIn | 2026-12-30 | treść: nie | https://pl.linkedin.com/jobs/view/specjalista-specjalistka-ds-logistyki-mi%C4%99dzynarodowej-at-ils-sp-z-o-o-4505096504
-linkedin-4507094411 | Specjalistka / Specjalista ds. Koordynacji Transportu | Praca.pl | Wołomin | 2026-12-29 | - | LinkedIn | 2026-12-30 | treść: tak | https://pl.linkedin.com/jobs/view/specjalistka-specjalista-ds-koordynacji-transportu-at-praca-pl-4507094411
-linkedin-4499852428 | Supply Customer Service Systems and Capability Senior Manager | Reckitt | Warszawa | 2026-12-30 | - | LinkedIn | 2026-12-08 | treść: tak | https://pl.linkedin.com/jobs/view/supply-customer-service-systems-and-capability-senior-manager-at-reckitt-4499852428
-linkedin-4481463734 | Future Supply Chain Leader Program | Procter & Gamble | Warszawa | 2026-12-29 | - | LinkedIn | 2026-12-30 | treść: tak | https://pl.linkedin.com/jobs/view/future-supply-chain-leader-program-at-procter-gamble-4481463734
-linkedin-4507325283 | Junior Transport Specialist | Nestlé | Warszawa | 2026-12-30 | - | LinkedIn | 2026-12-30 | treść: nie | https://pl.linkedin.com/jobs/view/junior-transport-specialist-at-nestl%C3%A9-4507325283
-linkedin-4507086876 | Pracownik do spraw koordynacji transportu (K/M) | Candellux Lighting Spółka z o.o. | Wołomin | 2026-12-29 | - | LinkedIn | 2026-12-30 | treść: tak | https://pl.linkedin.com/jobs/view/pracownik-do-spraw-koordynacji-transportu-k-m-at-candellux-lighting-sp%C3%B3%C5%82ka-z-o-o-4507086876
-linkedin-4499844592 | Supply Customer Operations Senior Manager with additional languages | Reckitt | Warszawa | 2026-12-30 | - | LinkedIn | 2026-12-08 | treść: tak | https://pl.linkedin.com/jobs/view/supply-customer-operations-senior-manager-with-additional-languages-at-reckitt-4499844592
-linkedin-4506225760 | Analityk Biznesowy/Biznesowo-systemowy - retail/e-commerce (k/m/n) | Nexio Management | Warszawa | 2026-12-29 | - | LinkedIn | 2026-12-30 | treść: nie | https://pl.linkedin.com/jobs/view/analityk-biznesowy-biznesowo-systemowy-retail-e-commerce-k-m-n-at-nexio-management-4506225760
-linkedin-4505373065 | Kierowniczka/Kierownik Działu Utrzymania Ruchu Magazynu Automatycznego | Żabka Polska | Małopole | 2026-12-30 | - | LinkedIn | 2026-12-30 | treść: tak | https://pl.linkedin.com/jobs/view/kierowniczka-kierownik-dzia%C5%82u-utrzymania-ruchu-magazynu-automatycznego-at-%C5%BCabka-polska-4505373065
-linkedin-4506228968 | Kierownik działu produkcji (k/m) | TRUMPF w Polsce | Zielonka | 2026-12-29 | - | LinkedIn | 2026-12-30 | treść: tak | https://pl.linkedin.com/jobs/view/kierownik-dzia%C5%82u-produkcji-k-m-at-trumpf-w-polsce-4506228968
-linkedin-4498495490 | Technik Magazynier / Techniczka Magazynierka – wózki widłowe - Dawidy / Warszawa | STILL | Warszawa | 2026-12-29 | - | LinkedIn | 2026-12-08 | treść: tak | https://pl.linkedin.com/jobs/view/technik-magazynier-techniczka-magazynierka-%E2%80%93-w%C3%B3zki-wid%C5%82owe-dawidy-warszawa-at-still-4498495490
-linkedin-4499851540 | Manufacturing Process Engineer - Injection Moulding (m/f/d) | Lear Corporation | Pruszków | 2026-12-29 | - | LinkedIn | 2026-12-08 | treść: nie | https://pl.linkedin.com/jobs/view/manufacturing-process-engineer-injection-moulding-m-f-d-at-lear-corporation-4499851540
-linkedin-4505369554 | Magazynier/-ka (k/m/d) | Diebold Nixdorf | Warszawa | 2026-12-30 | - | LinkedIn | 2026-12-30 | treść: nie | https://pl.linkedin.com/jobs/view/magazynier-ka-k-m-d-at-diebold-nixdorf-4505369554
-linkedin-4500026845 | Technology Transformation Project Coordinator | HAVI | Warszawa | 2026-12-30 | - | LinkedIn | 2026-12-30 | treść: tak | https://pl.linkedin.com/jobs/view/technology-transformation-project-coordinator-at-havi-4500026845
-linkedin-4505087618 | Specjalista ds. Systemu Zarządzania Jakością i Kontroli Wewnętrznej - ISO 9001:2015 & AQAP 2110 | PROGUNS GROUP | Warszawa | 2026-12-29 | - | LinkedIn | 2026-12-30 | treść: nie | https://pl.linkedin.com/jobs/view/specjalista-ds-systemu-zarz%C4%85dzania-jako%C5%9Bci%C4%85-i-kontroli-wewn%C4%99trznej-iso-9001-2015-aqap-2110-at-proguns-group-4505087618
-linkedin-4499828015 | Senior Manager, Innovation & Implementation | Takeda | Warszawa | 2026-12-29 | - | LinkedIn | 2026-12-08 | treść: tak | https://pl.linkedin.com/jobs/view/senior-manager-innovation-implementation-at-takeda-4499828015
-linkedin-4506277102 | Specjalista ds. szkoleń produktowych (k/m) | PIT-RADWAR S.A. | Warszawa | 2026-12-29 | - | LinkedIn | 2026-12-30 | treść: tak | https://pl.linkedin.com/jobs/view/specjalista-ds-szkole%C5%84-produktowych-k-m-at-pit-radwar-s-a-4506277102
-linkedin-4505308075 | Specjalista / Specjalistka ds. Zgodności Produktowej (Compliance) | Inter Cars S.A. | Warszawa | 2026-12-29 | - | LinkedIn | 2026-12-30 | treść: nie | https://pl.linkedin.com/jobs/view/specjalista-specjalistka-ds-zgodno%C5%9Bci-produktowej-compliance-at-inter-cars-s-a-4505308075
-linkedin-4506288230 | specjalista/specjalistka | TOP 100 KANCELARII | Warszawa | 2026-12-30 | - | LinkedIn | 2026-12-30 | treść: nie | https://pl.linkedin.com/jobs/view/specjalista-specjalistka-at-top-100-kancelarii-4506288230
-linkedin-4507332065 | Production & Supply Planner (Planning Service Center) for Zone Europe | Nestlé | Warszawa | 2026-12-30 | - | LinkedIn | 2026-12-30 | treść: tak | https://pl.linkedin.com/jobs/view/production-supply-planner-planning-service-center-for-zone-europe-at-nestl%C3%A9-4507332065
-linkedin-4500083023 | Specjalista / ka ds. Planowania Materiałowego | Bunge | Karczew | 2026-12-30 | - | LinkedIn | 2026-12-09 | treść: tak | https://pl.linkedin.com/jobs/view/specjalista-ka-ds-planowania-materia%C5%82owego-at-bunge-4500083023
-linkedin-4507373124 | Demand Planning & Fulfillment Analyst, EEB (F/M/X) | Mondelēz International | Warszawa | 2026-12-30 | - | LinkedIn | 2026-12-30 | treść: nie | https://pl.linkedin.com/jobs/view/demand-planning-fulfillment-analyst-eeb-f-m-x-at-mondel%C4%93z-international-4507373124
-linkedin-4507304013 | Specjalista / Specjalistka ds. sprzedaży usług fulfillment | Praca.pl | Ożarów Mazowiecki | 2026-12-29 | - | LinkedIn | 2026-12-30 | treść: tak | https://pl.linkedin.com/jobs/view/specjalista-specjalistka-ds-sprzeda%C5%BCy-us%C5%82ug-fulfillment-at-praca-pl-4507304013
-linkedin-4505358484 | Spanish-Speaking Customer & Logistics Opportunities | A.P. Moller - Maersk | Warszawa | 2026-12-30 | - | LinkedIn | 2026-12-30 | treść: tak | https://pl.linkedin.com/jobs/view/spanish-speaking-customer-logistics-opportunities-at-a-p-moller-maersk-4505358484
-linkedin-4499898505 | Logistics Technician | Microsoft | Warszawa | 2026-12-29 | - | LinkedIn | 2026-12-08 | treść: tak | https://pl.linkedin.com/jobs/view/logistics-technician-at-microsoft-4499898505
+praca-11805810 | Specjalista w dziale control room / Waiver (K/M) | ? | ? | 21 godzin temu | - | Google (SerpAPI) | 2026-12-31 | treść: tak | https://www.praca.pl/specjalista-w-dziale-control-room-waiver-k-m_11805810.html
+jobs-smartrecruiters-7953a6c0e8 | Netcompany Senior Mobile App Developer (Kotlin) | ? | ? | 12 godzin temu | - | Google (SerpAPI) | 2026-12-31 | treść: tak | https://jobs.smartrecruiters.com/Netcompany1/744000169400649-senior-mobile-app-developer-kotlin-
