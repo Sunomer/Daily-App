@@ -1,11 +1,12 @@
 # Kandydaci – radar ofert logistyki
 
-Ostatni przebieg: 2026-12-31 13:54 (Europe/Warsaw), 2026-12-31T12:57Z UTC
+Ostatni przebieg: 2027-01-01 14:27 (Europe/Warsaw), 2027-01-01T13:30Z UTC
 LinkedIn: 0 kandydatów, 1 zapytań, błędy: „optymalizacja procesów logistycznych”: HTTP 429
-SerpAPI: 2 kandydatów, 2 wyszukiwań Google (Google Jobs wyłączony), błędy: brak
-Łącznie: 2 kandydatów
+SerpAPI: 3 kandydatów, 2 wyszukiwań Google (Google Jobs wyłączony), błędy: brak
+Łącznie: 3 kandydatów
 
 Format: id | stanowisko | firma | lokalizacja | data | wynagrodzenie | źródło | pierwszy raz | treść: tak/nie | link
 
-praca-11805810 | Specjalista w dziale control room / Waiver (K/M) | ? | ? | 21 godzin temu | - | Google (SerpAPI) | 2026-12-31 | treść: tak | https://www.praca.pl/specjalista-w-dziale-control-room-waiver-k-m_11805810.html
-jobs-smartrecruiters-7953a6c0e8 | Netcompany Senior Mobile App Developer (Kotlin) | ? | ? | 12 godzin temu | - | Google (SerpAPI) | 2026-12-31 | treść: tak | https://jobs.smartrecruiters.com/Netcompany1/744000169400649-senior-mobile-app-developer-kotlin-
+theprotocol-it-4830ec2a65 | Specjalista ds. Operacji Systemowych (K/M/N) | ? | ? | 24 godziny temu | - | Google (SerpAPI) | 2027-01-01 | treść: nie | https://theprotocol.it/szczegoly/praca/specjalista-ds-operacji-systemowych-k-m-n-warszawa,oferta,01000000-6dc1-ac86-f4c1-08df673bb6aa
+jobs-smartrecruiters-9d260f9159 | NielsenIQ Data Operations Analyst | ? | ? | 23 godziny temu | - | Google (SerpAPI) | 2027-01-01 | treść: tak | https://jobs.smartrecruiters.com/NielsenIQ/744000169526269-data-operations-analyst
+jobs-smartrecruiters-d23376f1df | Netcompany Senior Security Consultant | ? | ? | 24 godziny temu | - | Google (SerpAPI) | 2027-01-01 | treść: tak | https://jobs.smartrecruiters.com/Netcompany1/744000169236449-senior-security-consultant
