@@ -1,5 +1,77 @@
 [
  {
+  "id": "d604771f62",
+  "title": "Michigan’s largest circuit court disrupted by cyberattack, jury trials postponed",
+  "source": "NBC News",
+  "date": "6 hours ago",
+  "first": "2027-01-01T22:49+01:00",
+  "link": "https://www.nbcnews.com/news/us-news/michigan-circuit-court-cyber-attack-jury-trials-rcna617353",
+  "snippet": "A cyberattack targeting Michigan's Third Judicial Circuit Court has disrupted court operations in Wayne County, forcing officials to postpone scheduled jury..."
+ },
+ {
+  "id": "276f2b6f0d",
+  "title": "Another US State Has Declared an AI-Powered Cyberattack Emergency",
+  "source": "Business Insider",
+  "date": "8 hours ago",
+  "first": "2027-01-01T22:49+01:00",
+  "link": "https://www.businessinsider.com/ai-cyberattack-state-of-emergency-virginia-2027-1",
+  "snippet": "Cyberattacks over Christmas affected Virginia's online platforms for applying for healthcare benefits and food assistance."
+ },
+ {
+  "id": "f75dfbf762",
+  "title": "Brutal Cyberattack Hits Coinbase, Stealing $86 Million",
+  "source": "Futurism",
+  "date": "8 hours ago",
+  "first": "2027-01-01T22:49+01:00",
+  "link": "https://futurism.com/future-society/brutal-cyberattack-hits-coinbase-stealing-86-million",
+  "snippet": "Coinbase was rattled by a hack over the Christmas holiday, with attackers stealing around $86 million worth of crypto."
+ },
+ {
+  "id": "1fe26befa2",
+  "title": "Virginia Department of Social Services responds to cyberattack; TANF benefits delayed by 1 day",
+  "source": "13newsnow.com",
+  "date": "35 minutes ago",
+  "first": "2027-01-01T22:49+01:00",
+  "link": "https://www.13newsnow.com/article/news/local/virginia/virginia-vdss-tanf-cyberattack-social-services-hack/291-95f40071-6ee8-4dae-8349-4e63e2dc52e5",
+  "snippet": "VIRGINIA, USA — A cyberattack has affected multiple systems within the Virginia Department of Social Services (VDSS) and will lead to a one-day delay in..."
+ },
+ {
+  "id": "3726ef7a99",
+  "title": "PowerSchool to pay $1.2 million after data breach exposed 1.48 million New Yorkers",
+  "source": "WGRZ",
+  "date": "8 hours ago",
+  "first": "2027-01-01T22:49+01:00",
+  "link": "https://www.wgrz.com/article/news/education/powerschool-settles-new-york-data-breach-investigation-for-12-million/71-ec21eed1-2678-4902-aac8-f12640788887",
+  "snippet": "NEW YORK — The New York Attorney General's Office has reached a $1.2 million settlement with education technology company PowerSchool after a data breach..."
+ },
+ {
+  "id": "ad3f5955ac",
+  "title": "Mainers stretched thin as state unemployment website remains down after cyberattack",
+  "source": "newscentermaine.com",
+  "date": "16 minutes ago",
+  "first": "2027-01-01T22:49+01:00",
+  "link": "https://www.newscentermaine.com/video/news/local/mainers-stretched-thin-as-state-unemployment-website-remains-down-after-cyberattack/97-c295877e-7e01-4d45-ab22-5b81c96594f6",
+  "snippet": "Mainers struggle to make ends meet as the state's unemployment benefit recovers following a cyberattack. Author: newscentermaine.com."
+ },
+ {
+  "id": "ebe9a6bad6",
+  "title": "Plaud says data breach compromised user recordings and AI transcripts",
+  "source": "9to5Google",
+  "date": "6 hours ago",
+  "first": "2027-01-01T22:49+01:00",
+  "link": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/",
+  "snippet": "Users with Plaud AI's recording hardware and a data subscription received a notice from the company stating a “cybersecurity incident” took place."
+ },
+ {
+  "id": "95608bd5e2",
+  "title": "Virginia is the 5th state this month to declare a cyber emergency",
+  "source": "Axios",
+  "date": "6 hours ago",
+  "first": "2027-01-01T22:49+01:00",
+  "link": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia",
+  "snippet": "Virginia Gov. Abigail Spanberger declared a cyber emergency after a series of attacks on state agencies, making it the fifth state this month to invoke..."
+ },
+ {
   "id": "19339d9f38",
   "title": "Unemployed Mainers frustrated as benefits site remains offline following cyberattack",
   "source": "WGME",

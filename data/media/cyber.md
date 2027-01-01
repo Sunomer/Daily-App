@@ -1,12 +1,20 @@
 # Kandydaci – Cyberataki
 
-Ostatni przebieg: 2027-01-01 12:50 (Europe/Warsaw), słot: poludnie
-SerpAPI (Google News, 24 h): 1 wyszukiwań w tym przebiegu, 7 nowych pozycji, błędy: brak
-Zużycie SerpAPI w tym miesiącu: 1 z 250
-Pozycji w pliku (ostatnie 72 h): 51
+Ostatni przebieg: 2027-01-01 22:49 (Europe/Warsaw), słot: wieczor
+SerpAPI (Google News, 24 h): 1 wyszukiwań w tym przebiegu, 8 nowych pozycji, błędy: brak
+Zużycie SerpAPI w tym miesiącu: 4 z 250
+Pozycji w pliku (ostatnie 72 h): 59
 
 Format: id | tytuł | źródło | data w Google | pierwszy raz (Europe/Warsaw) | link | fragment
 
+d604771f62 | Michigan’s largest circuit court disrupted by cyberattack, jury trials postponed | NBC News | 6 hours ago | 2027-01-01T22:49+01:00 | https://www.nbcnews.com/news/us-news/michigan-circuit-court-cyber-attack-jury-trials-rcna617353 | A cyberattack targeting Michigan's Third Judicial Circuit Court has disrupted court operations in Wayne County, forcing officials to postpone scheduled jury...
+276f2b6f0d | Another US State Has Declared an AI-Powered Cyberattack Emergency | Business Insider | 8 hours ago | 2027-01-01T22:49+01:00 | https://www.businessinsider.com/ai-cyberattack-state-of-emergency-virginia-2027-1 | Cyberattacks over Christmas affected Virginia's online platforms for applying for healthcare benefits and food assistance.
+f75dfbf762 | Brutal Cyberattack Hits Coinbase, Stealing $86 Million | Futurism | 8 hours ago | 2027-01-01T22:49+01:00 | https://futurism.com/future-society/brutal-cyberattack-hits-coinbase-stealing-86-million | Coinbase was rattled by a hack over the Christmas holiday, with attackers stealing around $86 million worth of crypto.
+1fe26befa2 | Virginia Department of Social Services responds to cyberattack; TANF benefits delayed by 1 day | 13newsnow.com | 35 minutes ago | 2027-01-01T22:49+01:00 | https://www.13newsnow.com/article/news/local/virginia/virginia-vdss-tanf-cyberattack-social-services-hack/291-95f40071-6ee8-4dae-8349-4e63e2dc52e5 | VIRGINIA, USA — A cyberattack has affected multiple systems within the Virginia Department of Social Services (VDSS) and will lead to a one-day delay in...
+3726ef7a99 | PowerSchool to pay $1.2 million after data breach exposed 1.48 million New Yorkers | WGRZ | 8 hours ago | 2027-01-01T22:49+01:00 | https://www.wgrz.com/article/news/education/powerschool-settles-new-york-data-breach-investigation-for-12-million/71-ec21eed1-2678-4902-aac8-f12640788887 | NEW YORK — The New York Attorney General's Office has reached a $1.2 million settlement with education technology company PowerSchool after a data breach...
+ad3f5955ac | Mainers stretched thin as state unemployment website remains down after cyberattack | newscentermaine.com | 16 minutes ago | 2027-01-01T22:49+01:00 | https://www.newscentermaine.com/video/news/local/mainers-stretched-thin-as-state-unemployment-website-remains-down-after-cyberattack/97-c295877e-7e01-4d45-ab22-5b81c96594f6 | Mainers struggle to make ends meet as the state's unemployment benefit recovers following a cyberattack. Author: newscentermaine.com.
+ebe9a6bad6 | Plaud says data breach compromised user recordings and AI transcripts | 9to5Google | 6 hours ago | 2027-01-01T22:49+01:00 | https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/ | Users with Plaud AI's recording hardware and a data subscription received a notice from the company stating a “cybersecurity incident” took place.
+95608bd5e2 | Virginia is the 5th state this month to declare a cyber emergency | Axios | 6 hours ago | 2027-01-01T22:49+01:00 | https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia | Virginia Gov. Abigail Spanberger declared a cyber emergency after a series of attacks on state agencies, making it the fifth state this month to invoke...
 19339d9f38 | Unemployed Mainers frustrated as benefits site remains offline following cyberattack | WGME | 17 minutes ago | 2027-01-01T12:50+01:00 | https://wgme.com/news/local/unemployed-mainers-frustrated-as-benefits-site-remains-offline-following-cyberattack | It's now been 2.5 weeks since the Maine Labor Department took down its unemployment website after detecting cyberattacks.
 82ffc47fcd | TriHealth's computer systems breached in cyberattack | WLWT | 7 hours ago | 2027-01-01T12:50+01:00 | https://www.wlwt.com/article/trihealth-targeted-in-cybersecurity-breach/74824875 | TriHealth says that it was the victim of a cyberattack this week. In a statement sent out to TriHealth patients, the hospital system says that the incident...
 2cb6c05f1c | Gunra Ransomware: Joint Advisory, CVEs and Defense | cyfirma | 4 hours ago | 2027-01-01T12:50+01:00 | https://www.cyfirma.com/cyberpedia/gunra-ransomware-group/ | Gunra ransomware explained: Fortinet CVEs in joint advisory AA26-222A, VDI and MFA bypass, the Linux variant, ATT&CK mapping and defense by stage.
