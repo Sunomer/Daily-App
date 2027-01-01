@@ -1,5 +1,68 @@
 [
  {
+  "id": "19339d9f38",
+  "title": "Unemployed Mainers frustrated as benefits site remains offline following cyberattack",
+  "source": "WGME",
+  "date": "17 minutes ago",
+  "first": "2027-01-01T12:50+01:00",
+  "link": "https://wgme.com/news/local/unemployed-mainers-frustrated-as-benefits-site-remains-offline-following-cyberattack",
+  "snippet": "It's now been 2.5 weeks since the Maine Labor Department took down its unemployment website after detecting cyberattacks."
+ },
+ {
+  "id": "82ffc47fcd",
+  "title": "TriHealth's computer systems breached in cyberattack",
+  "source": "WLWT",
+  "date": "7 hours ago",
+  "first": "2027-01-01T12:50+01:00",
+  "link": "https://www.wlwt.com/article/trihealth-targeted-in-cybersecurity-breach/74824875",
+  "snippet": "TriHealth says that it was the victim of a cyberattack this week. In a statement sent out to TriHealth patients, the hospital system says that the incident..."
+ },
+ {
+  "id": "2cb6c05f1c",
+  "title": "Gunra Ransomware: Joint Advisory, CVEs and Defense",
+  "source": "cyfirma",
+  "date": "4 hours ago",
+  "first": "2027-01-01T12:50+01:00",
+  "link": "https://www.cyfirma.com/cyberpedia/gunra-ransomware-group/",
+  "snippet": "Gunra ransomware explained: Fortinet CVEs in joint advisory AA26-222A, VDI and MFA bypass, the Linux variant, ATT&CK mapping and defense by stage."
+ },
+ {
+  "id": "b76c76e397",
+  "title": "Why the cyberattack on Maybank Singapore has security experts worried",
+  "source": "South China Morning Post",
+  "date": "12 hours ago",
+  "first": "2027-01-01T12:50+01:00",
+  "link": "https://www.scmp.com/week-asia/economics/article/3379948/beyond-phishing-what-maybank-singapore-cyberattack-reveals-about-banking-risks",
+  "snippet": "The breach exposed flaws in the bank's security checks as experts warn that AI could make it easier to find and exploit such weaknesses."
+ },
+ {
+  "id": "69a6649831",
+  "title": "South Korea's Seoul National University hit by cyberattack, personal data leaked",
+  "source": "Anadolu Ajansı",
+  "date": "2 hours ago",
+  "first": "2027-01-01T12:50+01:00",
+  "link": "https://aa.com.tr/en/asia-pacific/south-koreas-seoul-national-university-hit-by-cyberattack-personal-data-leaked/4177899",
+  "snippet": "Compromised data includes names, email addresses and academic majors, but passwords remain unaffected / Anadolu."
+ },
+ {
+  "id": "e31d55ac9e",
+  "title": "Critical systems restored at Orlando Health after cyberattack",
+  "source": "WESH",
+  "date": "14 hours ago",
+  "first": "2027-01-01T12:50+01:00",
+  "link": "https://www.wesh.com/article/critical-systems-restored-orlando-health-cyberattack/74823827",
+  "snippet": "Orlando Health said on Christmas Eve it was actively defending select systems from a cyberattack by the AI enabled hacking tool called Artex."
+ },
+ {
+  "id": "e113f6797b",
+  "title": "Nearly 8 million Texans affected by Baylor Scott & White data breach",
+  "source": "kcentv.com",
+  "date": "9 hours ago",
+  "first": "2027-01-01T12:50+01:00",
+  "link": "https://www.kcentv.com/article/news/local/nearly-8-million-texans-affected-baylor-scott-white-data-breach-concerns-cyber-security/500-3411a58d-d908-4533-b0da-55792b720194",
+  "snippet": "CENTRAL, Texas — Nearly eight million Texans may have had their personal information exposed in a data breach at Baylor Scott & White Health, according to..."
+ },
+ {
   "id": "8de3254ae6",
   "title": "After AI cyberattack, Orlando Health's medical record system moves toward recovery",
   "source": "WUSF",
@@ -394,158 +457,5 @@
   "first": "2026-12-29T22:55+01:00",
   "link": "https://www.hipaajournal.com/shields-health-settlement-massachusetts-ag/",
   "snippet": "The Massachusetts Attorney General's Office reached a settlement with Shields Health Care Group, Inc. (now known as Shields Health) over its alleged The..."
- },
- {
-  "id": "4d9908f3ea",
-  "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
-  "source": "SecurityWeek",
-  "date": "3 hours ago",
-  "first": "2026-12-29T12:39+01:00",
-  "link": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
-  "snippet": "Phoenix Contact says hackers stole data in a cyberattack that shows signs of ransomware preparation and hit operations."
- },
- {
-  "id": "dc8594ae98",
-  "title": "Maybank Singapore restricts web banking after cyberattack",
-  "source": "Reuters",
-  "date": "4 hours ago",
-  "first": "2026-12-29T12:39+01:00",
-  "link": "https://www.reuters.com/world/asia-pacific/malaysias-maybank-restricts-web-banking-singapore-after-cyberattack-2026-12-28/",
-  "snippet": "Maybank Singapore said it has ‌restricted web banking access for its clients in Singapore after a cybersecurity incident led to unauthorised money transfers..."
- },
- {
-  "id": "7028a897e0",
-  "title": "Britain’s Vodafone hit by cyberattack",
-  "source": "The Arkansas Democrat-Gazette",
-  "date": "4 hours ago",
-  "first": "2026-12-29T12:39+01:00",
-  "link": "https://www.arkansasonline.com/news/2026/dec/29/britains-vodafone-hit-by-cyberattack/",
-  "snippet": "LONDON -- British telecommunications company Vodafone said Sunday that some parts of its digital activities were hit by a cyberattack last week but that its..."
- },
- {
-  "id": "98a69ba58b",
-  "title": "U of A working to meet payroll on time, can't say if personal data stolen in cyberattack",
-  "source": "Arizona Daily Star",
-  "date": "9 hours ago",
-  "first": "2026-12-29T12:39+01:00",
-  "link": "https://tucson.com/news/local/education/college/article_f6b7236c-c7d9-4db0-a454-e848e8c9def2.html",
-  "snippet": "The University of Arizona faces a cybersecurity incident that disrupted IT systems and briefly delayed winter classes after more than a year of state audit..."
- },
- {
-  "id": "5c76ecea6d",
-  "title": "Cyberattack keeps Maine unemployment system offline; payments begin reaching claimants",
-  "source": "WGME",
-  "date": "6 hours ago",
-  "first": "2026-12-29T12:39+01:00",
-  "link": "https://wgme.com/news/local/cyberattack-keeps-maine-unemployment-system-offline-payments-begin-reaching-claimants",
-  "snippet": "WGME CBS 13 provides news, sports, weather and local event coverage in the Portland, Maine area including Lewiston, Augusta, Brunswick, Westbrook,..."
- },
- {
-  "id": "aa94144e62",
-  "title": "Nexi data breach exposes card details from 42,000 transactions",
-  "source": "Bitdefender",
-  "date": "2 hours ago",
-  "first": "2026-12-29T12:39+01:00",
-  "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/nexi-data-breach",
-  "snippet": "A cyberattack on European payment processor Nexi exposed card information associated with 42,000 transactions, including some card security codes."
- },
- {
-  "id": "04a67d79bf",
-  "title": "Florida wildlife agency confirms recent data breach",
-  "source": "Tallahassee Democrat",
-  "date": "11 hours ago",
-  "first": "2026-12-29T12:39+01:00",
-  "link": "https://www.tallahassee.com/story/news/state/2026/12/28/florida-wildlife-agency-confirms-recent-data-breach/93403211007/",
-  "snippet": "The Florida Fish and Wildlife Conservation Commission reports a data breach affecting customer information. Here's what we know."
- },
- {
-  "id": "9b1d626a06",
-  "title": "Nestlé Cyberattack: A Close Call for Food Manufacturing",
-  "source": "The Food Institute",
-  "date": "7 hours ago",
-  "first": "2026-12-29T12:39+01:00",
-  "link": "https://foodinstitute.com/focus/nestle-cyberattack-close-call-food-manufacturing/",
-  "snippet": "Nestlé's recent cybersecurity breach exposed nearly 1 million employee and guest records, prompting an $80M ransom demand."
- },
- {
-  "id": "8fc898b2f5",
-  "title": "University of Arizona delays classes after cyberattack",
-  "source": "The Record from Recorded Future News",
-  "date": "5 hours ago",
-  "first": "2026-12-29T01:17+01:00",
-  "link": "https://therecord.media/arizona-cyberattack-university-ai",
-  "snippet": "A cyberattack on Christmas Eve forced the University of Arizona to shut down most campus systems and delay winter classes. The incident began on December 24..."
- },
- {
-  "id": "d0b0750172",
-  "title": "Orlando Health restoring systems after AI-powered cyberattack",
-  "source": "Healthcare IT News",
-  "date": "5 hours ago",
-  "first": "2026-12-29T01:17+01:00",
-  "link": "https://www.healthcareitnews.com/news/orlando-health-restoring-systems-after-ai-powered-cyberattack",
-  "snippet": "Days after discovering unauthorized access and taking operating systems offline, the health system is working to bring its Epic electronic health records..."
- },
- {
-  "id": "391de3aaf7",
-  "title": "City of Shawnee investigating ransomware attack",
-  "source": "KOKH",
-  "date": "2 hours ago",
-  "first": "2026-12-29T01:17+01:00",
-  "link": "https://okcfox.com/news/local/city-of-shawnee-investigating-ransomware-attack",
-  "snippet": "SHAWNEE, Okla. (KOKH) — City leaders in Shawnee say they are investigating after the city became the target of a ransomware attack. Recently, the City of..."
- },
- {
-  "id": "92378ef636",
-  "title": "Wyoming governor readies National Guard under cyberattack state of emergency",
-  "source": "WyoFile",
-  "date": "6 hours ago",
-  "first": "2026-12-29T01:17+01:00",
-  "link": "https://wyofile.com/wyoming-governor-readies-national-guard-under-cyberattack-state-of-emergency/",
-  "snippet": "State agencies and servers have experienced four cybersecurity incidents since early December."
- },
- {
-  "id": "265837f88e",
-  "title": "State Confirms Data Breach, Public and Employees Affected",
-  "source": "SweetwaterNOW",
-  "date": "2 hours ago",
-  "first": "2026-12-29T01:17+01:00",
-  "link": "https://www.sweetwaternow.com/state-confirms-data-breach-public-and-employees-affected/",
-  "snippet": "CHEYENNE — A data breach tied to the December cyberattacks on Wyoming's computer systems includes information belonging to residents and state employees,..."
- },
- {
-  "id": "c4ed6a45dd",
-  "title": "Blackboard begins restoring service after cyberattack forces it to go offline",
-  "source": "PHL17.com",
-  "date": "2 hours ago",
-  "first": "2026-12-29T01:17+01:00",
-  "link": "https://phl17.com/nmw/blackboard-begins-restoring-service-after-cyberattack-forces-it-to-go-offline/",
-  "snippet": "Blackboard, a web-based learning platform, began to restore its services after a cyberattack forced it to go offline worldwide, according to multiple..."
- },
- {
-  "id": "836faa7bd7",
-  "title": "Ransomware group claims it's selling University Hospitals data from cybersecurity incident",
-  "source": "Ideastream",
-  "date": "4 hours ago",
-  "first": "2026-12-29T01:17+01:00",
-  "link": "https://www.ideastream.org/health/2026-12-28/ransomware-group-claims-its-selling-university-hospitals-data-from-cybersecurity-incident",
-  "snippet": "A ransomware group known as Rhysida is taking credit for an October cybersecurity incident at University Hospitals."
- },
- {
-  "id": "1fa9401f6c",
-  "title": "Federal judge issues preliminary approval of Blue & Co. settlement over data breach",
-  "source": "The Indiana Lawyer",
-  "date": "3 hours ago",
-  "first": "2026-12-29T01:17+01:00",
-  "link": "https://www.theindianalawyer.com/articles/federal-judge-issues-preliminary-approval-of-blue-co-settlement-over-data-breach",
-  "snippet": "A federal judge granted preliminary approval for a $3.15-million class action settlement over a data breach involving Carmel-based accounting and consulting..."
- },
- {
-  "id": "135aba3a16",
-  "title": "Yale New Haven Health to pay $7M to settle multistate data breach investigation",
-  "source": "Hartford Business Journal",
-  "date": "6 hours ago",
-  "first": "2026-12-29T01:17+01:00",
-  "link": "https://hartfordbusiness.com/article/yale-new-haven-health-to-pay-7m-to-settle-multistate-data-breach-investigation/",
-  "snippet": "Connecticut will receive $4.43 million under a multistate settlement over Yale New Haven Health's March 2025 data breach. Already a Subscriber?"
  }
 ]
