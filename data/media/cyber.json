@@ -1,5 +1,59 @@
 [
  {
+  "id": "54f1a04982",
+  "title": "Mazda Hit By Cyberattack Affecting More Than 10,000 Accounts",
+  "source": "Motor1.com",
+  "date": "2 hours ago",
+  "first": "2027-01-02T11:49+01:00",
+  "link": "https://www.motor1.com/news/820594/mazda-cyberattack-dealership-systems/",
+  "snippet": "Mazda cyberattack hit an internal authentication server, exposing up to 10831 business accounts but leaving customer personal and credit-card data..."
+ },
+ {
+  "id": "30067e93d9",
+  "title": "Italy received more data breach reports in two months than in all of 2025",
+  "source": "Hacked.com",
+  "date": "8 hours ago",
+  "first": "2027-01-02T11:49+01:00",
+  "link": "https://hacked.com/news/italy-data-breach-reports-two-months-2025/",
+  "snippet": "Italy's privacy regulator received over 2800 reports from November 1 to December 30. Even the online filings alone exceeded the previous year's total."
+ },
+ {
+  "id": "fe843391e8",
+  "title": "Spain's rail operator hit by cyberattack",
+  "source": "AFP.com",
+  "date": "2 hours ago",
+  "first": "2027-01-02T11:49+01:00",
+  "link": "https://www.afp.com/pt/node/3858869",
+  "snippet": "Spain's state rail operator Renfe said Saturday it had been hit by a cyberattack that exposed customers' personal data, adding to an expanding list of such."
+ },
+ {
+  "id": "1255130ebd",
+  "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
+  "source": "Reuters",
+  "date": "20 hours ago",
+  "first": "2027-01-02T11:49+01:00",
+  "link": "https://www.reuters.com/legal/litigation/italian-utility-a2a-says-customer-data-stolen-ai-assisted-cyberattack-2027-01-01/",
+  "snippet": "Italian utility A2A said on Friday that hackers using artificial intelligence had stolen ​personal data belonging to some of ‌its customers in a recent..."
+ },
+ {
+  "id": "be6c399852",
+  "title": "Cybersecurity: DigitalSignage.com Data Breach Affects 349,000 Users",
+  "source": "Sixteen:Nine",
+  "date": "3 hours ago",
+  "first": "2027-01-02T11:49+01:00",
+  "link": "https://invidis.com/news/2027/01/cybersecurity-digitalsignage-com-data-breach-affects-349000-users/",
+  "snippet": "Another major digital signage CMS provider has fallen victim to a cyberattack. US-based Media Signage, better known as DigitalSignage.com, suffered a data..."
+ },
+ {
+  "id": "dc4d933197",
+  "title": "Cybersecurity experts weigh in after TriHealth warns patients of recent data breach",
+  "source": "WLWT",
+  "date": "11 hours ago",
+  "first": "2027-01-02T11:49+01:00",
+  "link": "https://www.wlwt.com/article/cybersecurity-experts-weigh-in-after-trihealth-warns-of-data-breach/74828002",
+  "snippet": "TriHealth patients are waiting to learn whether their personal information was exposed after the health system reported an unauthorized intrusion into its..."
+ },
+ {
   "id": "d604771f62",
   "title": "Michigan’s largest circuit court disrupted by cyberattack, jury trials postponed",
   "source": "NBC News",
@@ -448,86 +502,5 @@
   "first": "2026-12-30T12:15+01:00",
   "link": "https://focustaiwan.tw/society/202612300015",
   "snippet": "The Ministry of Digital Affairs (MODA) launched an online lookup service Wednesday to help people check whether their household registration data was..."
- },
- {
-  "id": "248e80a20b",
-  "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-  "source": "The Hacker News",
-  "date": "6 hours ago",
-  "first": "2026-12-29T22:55+01:00",
-  "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-  "snippet": "Google says an attacker exploited an employee credential flaw to steal Gemini 4 Hydrogen and Carbon code from a cloud testing environment."
- },
- {
-  "id": "a4b51844a0",
-  "title": "Cyberattack on Publisher of the Journal Nature Stymies Scientific Research",
-  "source": "The New York Times",
-  "date": "6 hours ago",
-  "first": "2026-12-29T22:55+01:00",
-  "link": "https://www.nytimes.com/2026/12/29/science/cyberattack-springer-nature-journal.html",
-  "snippet": "The academic publisher's websites are down after a cybersecurity incident on Dec. 24."
- },
- {
-  "id": "9187baae93",
-  "title": "Eddie Willems: World’s First Known Recipient Of A Ransomware Attack (1989)",
-  "source": "Cybercrime Magazine",
-  "date": "7 hours ago",
-  "first": "2026-12-29T22:55+01:00",
-  "link": "https://cybersecurityventures.com/eddie-willems-worlds-first-known-recipient-of-a-ransomware-attack-1989/",
-  "snippet": "This week in cybersecurity from the editors at Cybercrime Magazine."
- },
- {
-  "id": "df8266cd86",
-  "title": "Google is the latest victim of a cyberattack",
-  "source": "The Washington Post",
-  "date": "4 minutes ago",
-  "first": "2026-12-29T22:55+01:00",
-  "link": "https://www.washingtonpost.com/technology/2026/12/29/google-is-latest-victim-cyberattack/",
-  "snippet": "The disclosure comes as cybersecurity experts are sounding the alarm about AI-powered digital attacks."
- },
- {
-  "id": "729556d1f3",
-  "title": "Google says hacker stole code of two Gemini AI models in data breach",
-  "source": "Reuters",
-  "date": "3 hours ago",
-  "first": "2026-12-29T22:55+01:00",
-  "link": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
-  "snippet": "A hacker stole software code from two ​of Google's recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, the Alphabet-owned company said on..."
- },
- {
-  "id": "77553f67aa",
-  "title": "Two more patients sue East Tennessee hospital over alleged data breach",
-  "source": "WVLT",
-  "date": "2 hours ago",
-  "first": "2026-12-29T22:55+01:00",
-  "link": "https://www.wvlt.tv/2026/12/29/two-more-patients-sue-east-tennessee-hospital-over-alleged-data-breach/",
-  "snippet": "Two former patients have filed separate lawsuits against Big South Fork Medical Center's operator, alleging their private information was exposed in a..."
- },
- {
-  "id": "6af14fd576",
-  "title": "Town of Clarence warns employees of potential data breach following ransomware attack",
-  "source": "WKBW",
-  "date": "2 hours ago",
-  "first": "2026-12-29T22:55+01:00",
-  "link": "https://www.wkbw.com/news/local-news/northtowns/town-of-clarence-warns-employees-of-potential-data-breach-following-ransomware-attack",
-  "snippet": "The Town of Clarence is warning current and former employees that their personal information may have been compromised following a ransomware attack over..."
- },
- {
-  "id": "e653f604fe",
-  "title": "Shawnee, Oklahoma, confirms ransomware attack on city systems",
-  "source": "Hacked.com",
-  "date": "3 hours ago",
-  "first": "2026-12-29T22:55+01:00",
-  "link": "https://hacked.com/news/shawnee-oklahoma-ransomware-city-services/",
-  "snippet": "Shawnee, Oklahoma, says water, wastewater and emergency services kept running as the city worked with investigators to restore affected systems."
- },
- {
-  "id": "34f53eb55d",
-  "title": "Shields Health to Pay $500,000 to Settle Massachusetts AG Data Breach Investigation",
-  "source": "The HIPAA Journal",
-  "date": "4 hours ago",
-  "first": "2026-12-29T22:55+01:00",
-  "link": "https://www.hipaajournal.com/shields-health-settlement-massachusetts-ag/",
-  "snippet": "The Massachusetts Attorney General's Office reached a settlement with Shields Health Care Group, Inc. (now known as Shields Health) over its alleged The..."
  }
 ]
